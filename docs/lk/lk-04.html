@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.31">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -40,10 +43,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7c69b197886ae2a34062761d21e44731.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-42db6082498c64b8158b8611e7fb4138.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,35 +76,6 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 </head>
 
@@ -182,22 +156,18 @@ window.Quarto = {
   <ul>
   <li><a href="#lembar-kerja-tugas-portofolio-terjemahan-lima-bahasa" id="toc-lembar-kerja-tugas-portofolio-terjemahan-lima-bahasa" class="nav-link active" data-scroll-target="#lembar-kerja-tugas-portofolio-terjemahan-lima-bahasa">Lembar Kerja Tugas: Portofolio Terjemahan Lima Bahasa</a>
   <ul class="collapse">
-  <li><a href="#a.-deskripsi-tugas" id="toc-a.-deskripsi-tugas" class="nav-link" data-scroll-target="#a.-deskripsi-tugas"><strong>A. Deskripsi Tugas</strong></a></li>
-  <li><a href="#b.-identitas-mahasiswa" id="toc-b.-identitas-mahasiswa" class="nav-link" data-scroll-target="#b.-identitas-mahasiswa"><strong>B. Identitas Mahasiswa</strong></a></li>
-  <li><a href="#c.-tahap-1-detoks-jargon-dekonstruksi-konsep" id="toc-c.-tahap-1-detoks-jargon-dekonstruksi-konsep" class="nav-link" data-scroll-target="#c.-tahap-1-detoks-jargon-dekonstruksi-konsep"><strong>C. Tahap 1: Detoks Jargon (Dekonstruksi Konsep)</strong></a></li>
-  <li><a href="#d.-tahap-2-matriks-terjemahan-lima-bahasa" id="toc-d.-tahap-2-matriks-terjemahan-lima-bahasa" class="nav-link" data-scroll-target="#d.-tahap-2-matriks-terjemahan-lima-bahasa"><strong>D. Tahap 2: Matriks Terjemahan Lima Bahasa</strong></a>
+  <li><a href="#b.-identitas-mahasiswa" id="toc-b.-identitas-mahasiswa" class="nav-link" data-scroll-target="#b.-identitas-mahasiswa">B. Identitas Mahasiswa</a></li>
+  <li><a href="#c.-tahap-1-detoks-jargon-dekonstruksi-konsep" id="toc-c.-tahap-1-detoks-jargon-dekonstruksi-konsep" class="nav-link" data-scroll-target="#c.-tahap-1-detoks-jargon-dekonstruksi-konsep">C. Tahap 1: Detoks Jargon (Dekonstruksi Konsep)</a></li>
+  <li><a href="#d.-tahap-2-matriks-terjemahan-lima-bahasa" id="toc-d.-tahap-2-matriks-terjemahan-lima-bahasa" class="nav-link" data-scroll-target="#d.-tahap-2-matriks-terjemahan-lima-bahasa">D. Tahap 2: Matriks Terjemahan Lima Bahasa</a>
   <ul class="collapse">
-  <li><a href="#ragam-bahasa-anak-anak-usia-10-tahun" id="toc-ragam-bahasa-anak-anak-usia-10-tahun" class="nav-link" data-scroll-target="#ragam-bahasa-anak-anak-usia-10-tahun"><strong>1. Ragam Bahasa: Anak-Anak (Usia ~10 Tahun)</strong></a></li>
-  <li><a href="#ragam-bahasa-sahabat-beda-bidang-program-studi" id="toc-ragam-bahasa-sahabat-beda-bidang-program-studi" class="nav-link" data-scroll-target="#ragam-bahasa-sahabat-beda-bidang-program-studi"><strong>2. Ragam Bahasa: Sahabat (Beda Bidang / Program Studi)</strong></a></li>
-  <li><a href="#ragam-bahasa-rekan-teknis-sesama-ahli-mahasiswa-sejurusan" id="toc-ragam-bahasa-rekan-teknis-sesama-ahli-mahasiswa-sejurusan" class="nav-link" data-scroll-target="#ragam-bahasa-rekan-teknis-sesama-ahli-mahasiswa-sejurusan"><strong>3. Ragam Bahasa: Rekan Teknis (Sesama Ahli / Mahasiswa Sejurusan)</strong></a></li>
-  <li><a href="#ragam-bahasa-manajer-atau-pengambil-keputusan-aspek-bisnis" id="toc-ragam-bahasa-manajer-atau-pengambil-keputusan-aspek-bisnis" class="nav-link" data-scroll-target="#ragam-bahasa-manajer-atau-pengambil-keputusan-aspek-bisnis"><strong>4. Ragam Bahasa: Manajer atau Pengambil Keputusan (Aspek Bisnis)</strong></a></li>
-  <li><a href="#ragam-bahasa-publik-umum-masyarakat-luas" id="toc-ragam-bahasa-publik-umum-masyarakat-luas" class="nav-link" data-scroll-target="#ragam-bahasa-publik-umum-masyarakat-luas"><strong>5. Ragam Bahasa: Publik Umum (Masyarakat Luas)</strong></a></li>
+  <li><a href="#ragam-bahasa-anak-anak-usia-10-tahun" id="toc-ragam-bahasa-anak-anak-usia-10-tahun" class="nav-link" data-scroll-target="#ragam-bahasa-anak-anak-usia-10-tahun">1. Ragam Bahasa: Anak-Anak (Usia ~10 Tahun)</a></li>
+  <li><a href="#ragam-bahasa-sahabat-beda-bidang-program-studi" id="toc-ragam-bahasa-sahabat-beda-bidang-program-studi" class="nav-link" data-scroll-target="#ragam-bahasa-sahabat-beda-bidang-program-studi">2. Ragam Bahasa: Sahabat (Beda Bidang / Program Studi)</a></li>
+  <li><a href="#ragam-bahasa-rekan-teknis-sesama-ahli-mahasiswa-sejurusan" id="toc-ragam-bahasa-rekan-teknis-sesama-ahli-mahasiswa-sejurusan" class="nav-link" data-scroll-target="#ragam-bahasa-rekan-teknis-sesama-ahli-mahasiswa-sejurusan">3. Ragam Bahasa: Rekan Teknis (Sesama Ahli / Mahasiswa Sejurusan)</a></li>
+  <li><a href="#ragam-bahasa-manajer-atau-pengambil-keputusan-aspek-bisnis" id="toc-ragam-bahasa-manajer-atau-pengambil-keputusan-aspek-bisnis" class="nav-link" data-scroll-target="#ragam-bahasa-manajer-atau-pengambil-keputusan-aspek-bisnis">4. Ragam Bahasa: Manajer atau Pengambil Keputusan (Aspek Bisnis)</a></li>
+  <li><a href="#ragam-bahasa-publik-umum-masyarakat-luas" id="toc-ragam-bahasa-publik-umum-masyarakat-luas" class="nav-link" data-scroll-target="#ragam-bahasa-publik-umum-masyarakat-luas">5. Ragam Bahasa: Publik Umum (Masyarakat Luas)</a></li>
   </ul></li>
-  <li><a href="#e.-tahap-3-refleksi-pembelajaran-intrapribadi" id="toc-e.-tahap-3-refleksi-pembelajaran-intrapribadi" class="nav-link" data-scroll-target="#e.-tahap-3-refleksi-pembelajaran-intrapribadi"><strong>E. Tahap 3: Refleksi Pembelajaran (Intrapribadi)</strong></a></li>
-  <li><a href="#f.-rubrik-evaluasi-mandiri-penilaian-portofolio" id="toc-f.-rubrik-evaluasi-mandiri-penilaian-portofolio" class="nav-link" data-scroll-target="#f.-rubrik-evaluasi-mandiri-penilaian-portofolio"><strong>F. Rubrik Evaluasi Mandiri &amp; Penilaian Portofolio</strong></a>
-  <ul class="collapse">
-  <li><a href="#g.-contoh-pengisian-singkat-sebagai-inspirasi" id="toc-g.-contoh-pengisian-singkat-sebagai-inspirasi" class="nav-link" data-scroll-target="#g.-contoh-pengisian-singkat-sebagai-inspirasi"><strong>G. Contoh Pengisian Singkat (Sebagai Inspirasi)</strong></a></li>
-  </ul></li>
+  <li><a href="#e.-tahap-3-refleksi-pembelajaran-intrapribadi" id="toc-e.-tahap-3-refleksi-pembelajaran-intrapribadi" class="nav-link" data-scroll-target="#e.-tahap-3-refleksi-pembelajaran-intrapribadi">E. Tahap 3: Refleksi Pembelajaran (Intrapribadi)</a></li>
+  <li><a href="#f.-rubrik-evaluasi-mandiri" id="toc-f.-rubrik-evaluasi-mandiri" class="nav-link" data-scroll-target="#f.-rubrik-evaluasi-mandiri">F. Rubrik Evaluasi Mandiri</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -227,174 +197,106 @@ window.Quarto = {
 <section id="lembar-kerja-tugas-portofolio-terjemahan-lima-bahasa" class="level1">
 <h1>Lembar Kerja Tugas: Portofolio Terjemahan Lima Bahasa</h1>
 <p><em>Kuliah 4: Bahasa yang Menjembatani Makna</em></p>
-<blockquote class="blockquote">
-<p><strong>Prinsip Utama:</strong> <em>“Jangan pernah mengubah kebenaran agar mudah diterima, melainkan ubahlah cara membawa kebenaran agar dapat dipahami.”</em></p>
-</blockquote>
-<hr>
-<section id="a.-deskripsi-tugas" class="level2">
-<h2 class="anchored" data-anchor-id="a.-deskripsi-tugas"><strong>A. Deskripsi Tugas</strong></h2>
-<p>Salah satu rintangan komunikasi terbesar bagi seorang calon profesional adalah <strong>“Kutukan Pengetahuan” (<em>Curse of Knowledge</em>)</strong>—situasi di mana Anda sangat memahami sebuah konsep rumit, hingga Anda lupa rasanya menjadi orang yang belum mengetahuinya. Akibatnya, Anda cenderung menggunakan istilah teknis (jargon) kaku yang justru menjauhkan gagasan Anda dari pendengar.</p>
-<p>Dalam tugas ini, Anda ditantang untuk melatih <strong>kelenturan register dan alih ragam bahasa (<em>code-switching</em>)</strong>. Anda akan memilih satu konsep teknis dari bidang keilmuan atau program studi Anda, meruntuhkan jargon di dalamnya, lalu menerjemahkan makna inti konsep tersebut ke dalam <strong>lima versi bahasa komunikasi</strong> yang berbeda tanpa mengubah esensi kebenarannya.</p>
-<hr>
-</section>
 <section id="b.-identitas-mahasiswa" class="level2">
-<h2 class="anchored" data-anchor-id="b.-identitas-mahasiswa"><strong>B. Identitas Mahasiswa</strong></h2>
+<h2 class="anchored" data-anchor-id="b.-identitas-mahasiswa">B. Identitas Mahasiswa</h2>
 <ul>
-<li><strong>Nama Lengkap:</strong> ______________________________________</li>
-<li><strong>NIM:</strong> ______________________________________</li>
-<li><strong>Program Studi:</strong> ______________________________________</li>
-<li><strong>Tanggal Pengisian:</strong> ______________________________________</li>
+<li><strong>Nama Lengkap:</strong> Muhammad Razka Adhitya</li>
+<li><strong>NIM:</strong> 18225053</li>
+<li><strong>Program Studi:</strong> Sistem dan Teknologi Informasi</li>
+<li><strong>Tanggal Pengisian:</strong> 1 Oktober 2026</li>
 </ul>
-<hr>
 </section>
 <section id="c.-tahap-1-detoks-jargon-dekonstruksi-konsep" class="level2">
-<h2 class="anchored" data-anchor-id="c.-tahap-1-detoks-jargon-dekonstruksi-konsep"><strong>C. Tahap 1: Detoks Jargon (Dekonstruksi Konsep)</strong></h2>
-<p>Sebelum membagikan gagasan Anda, Anda harus mengupas kulit jargon untuk menemukan “sumsum” atau kebenaran inti dari pesan Anda.</p>
+<h2 class="anchored" data-anchor-id="c.-tahap-1-detoks-jargon-dekonstruksi-konsep">C. Tahap 1: Detoks Jargon (Dekonstruksi Konsep)</h2>
 <ol type="1">
-<li><p><strong>Konsep Teknis yang Dipilih:</strong> <em>(Contoh: Enkripsi Kunci Publik, Inflasi Moneter, Replikasi Database, Fotosintesis, dll.)</em> <em>Jawab:</em></p></li>
-<li><p><strong>Definisi Teknis Awal (Versi Buku Teks / Jurnal Ilmiah):</strong> <em>(Tuliskan definisi asli lengkap dengan jargon teknisnya)</em> <em>Jawab:</em></p></li>
-<li><p><strong>Daftar Jargon Teknis &amp; Artian Sederhananya:</strong> <em>Identifikasi minimal 3 istilah rumit dari definisi di atas dan terjemahkan maknanya secara mandiri.</em></p>
+<li><p><strong>Konsep Teknis yang Dipilih:</strong> Normalisasi Basis Data</p></li>
+<li><p><strong>Definisi Teknis Awal:</strong> Normalisasi adalah proses sistematis mendekomposisi relasi (tabel) menjadi relasi-relasi yang lebih kecil berdasarkan dependensi fungsional, untuk menghilangkan redundansi dan mencegah anomali insert, update, dan delete, melalui tahapan bentuk normal (1NF, 2NF, 3NF, BCNF).</p></li>
+<li><p><strong>Daftar Jargon Teknis dan Artian Sederhananya:</strong></p>
 <ul>
-<li><strong>Jargon 1:</strong> <code>_______________</code> <span class="math inline">\(\rightarrow\)</span> Arti Sederhana: ____________________</li>
-<li><strong>Jargon 2:</strong> <code>_______________</code> <span class="math inline">\(\rightarrow\)</span> Arti Sederhana: ____________________</li>
-<li><strong>Jargon 3:</strong> <code>_______________</code> <span class="math inline">\(\rightarrow\)</span> Arti Sederhana: ____________________</li>
+<li><strong>Redundansi</strong> → Arti Sederhana: data yang sama tersimpan berulang di banyak tempat.</li>
+<li><strong>Dependensi fungsional</strong> → Arti Sederhana: hubungan di mana isi satu kolom menentukan isi kolom lain (misalnya NIM menentukan nama mahasiswa).</li>
+<li><strong>Anomali</strong> → Arti Sederhana: kejanggalan atau kesalahan data yang muncul saat data ditambah, diubah, atau dihapus.</li>
+<li><strong>Dekomposisi</strong> → Arti Sederhana: memecah satu tabel besar menjadi beberapa tabel kecil yang saling terhubung.</li>
 </ul></li>
-<li><p><strong>Kebenaran Inti (<em>Marrow of the Message</em>):</strong> <em>(Tuliskan 1 kalimat sangat sederhana yang merangkum apa sebenarnya esensi atau manfaat utama dari konsep ini bagi kehidupan manusia)</em> <em>Jawab:</em></p></li>
+<li><p><strong>Kebenaran Inti:</strong> Normalisasi menata data supaya setiap informasi hanya disimpan di satu tempat, sehingga tidak ada data ganda yang bisa saling bertentangan.</p></li>
 </ol>
-<hr>
 </section>
 <section id="d.-tahap-2-matriks-terjemahan-lima-bahasa" class="level2">
-<h2 class="anchored" data-anchor-id="d.-tahap-2-matriks-terjemahan-lima-bahasa"><strong>D. Tahap 2: Matriks Terjemahan Lima Bahasa</strong></h2>
-<p>Sekarang, bawa kebenaran inti di atas menggunakan “kendaraan” bahasa yang sesuai bagi masing-masing dari lima audiens berikut.</p>
+<h2 class="anchored" data-anchor-id="d.-tahap-2-matriks-terjemahan-lima-bahasa">D. Tahap 2: Matriks Terjemahan Lima Bahasa</h2>
 <section id="ragam-bahasa-anak-anak-usia-10-tahun" class="level3">
-<h3 class="anchored" data-anchor-id="ragam-bahasa-anak-anak-usia-10-tahun"><strong>1. Ragam Bahasa: Anak-Anak (Usia ~10 Tahun)</strong></h3>
-<ul>
-<li><strong>Karakteristik Pendengar:</strong> Menggunakan pemikiran konkret, menyukai imajinasi, memiliki rentang perhatian pendek, dan belum mengenal istilah akademis.</li>
-<li><strong>Strategi:</strong> Gunakan <strong>analogi fisik atau cerita</strong> yang sangat akrab di dunia mereka (seperti mainan, sekolah, atau hewan).</li>
-<li><em>Draf Terjemahan Anda:</em></li>
-</ul>
+<h3 class="anchored" data-anchor-id="ragam-bahasa-anak-anak-usia-10-tahun">1. Ragam Bahasa: Anak-Anak (Usia ~10 Tahun)</h3>
+<p>“Bayangkan kamu punya buku telepon teman-temanmu. Kalau nomor Dani kamu tulis di sepuluh halaman berbeda, lalu Dani ganti nomor, kamu harus mencoret sepuluh halaman. Kalau ada satu yang lupa dicoret, kamu jadi bingung nomor mana yang benar. Jadi lebih baik nomor Dani ditulis di satu halaman saja. Kalau halaman lain butuh nomornya, cukup tulis ‘lihat halaman Dani’. Menata buku telepon seperti itu namanya normalisasi.”</p>
 </section>
 <section id="ragam-bahasa-sahabat-beda-bidang-program-studi" class="level3">
-<h3 class="anchored" data-anchor-id="ragam-bahasa-sahabat-beda-bidang-program-studi"><strong>2. Ragam Bahasa: Sahabat (Beda Bidang / Program Studi)</strong></h3>
-<ul>
-<li><strong>Karakteristik Pendengar:</strong> Setara dengan Anda secara usia, tetapi tidak memiliki latar belakang keilmuan yang sama. Mereka ingin mengobrol dengan santai tanpa merasa digurui.</li>
-<li><strong>Strategi:</strong> Gunakan gaya bahasa informal, hangat, akrab, dan bersihkan dari istilah akademis yang kaku.</li>
-<li><em>Draf Terjemahan Anda:</em></li>
-</ul>
+<h3 class="anchored" data-anchor-id="ragam-bahasa-sahabat-beda-bidang-program-studi">2. Ragam Bahasa: Sahabat (Beda Bidang / Program Studi)</h3>
+<p>“Kamu pernah punya catatan keuangan yang nama toko langganannya kamu ketik ulang di setiap baris? Terus tokonya ganti nama, kamu harus edit satu-satu dan ada aja yang kelewat. Normalisasi itu cara merapikan data biar nama toko cukup ditulis sekali di satu tempat, dan baris-baris lain tinggal nunjuk ke situ. Jadi kalau ada yang berubah, benerinnya sekali aja dan nggak ada data yang saling bertentangan.”</p>
 </section>
 <section id="ragam-bahasa-rekan-teknis-sesama-ahli-mahasiswa-sejurusan" class="level3">
-<h3 class="anchored" data-anchor-id="ragam-bahasa-rekan-teknis-sesama-ahli-mahasiswa-sejurusan"><strong>3. Ragam Bahasa: Rekan Teknis (Sesama Ahli / Mahasiswa Sejurusan)</strong></h3>
-<ul>
-<li><strong>Karakteristik Pendengar:</strong> Rekan sejawat yang menuntut efisiensi, akurasi tinggi, serta pembuktian logis atau matematis.</li>
-<li><strong>Strategi:</strong> Gunakan jargon teknis yang presisi, singkatan standar industri, parameter spesifik, dan data pendukung.</li>
-<li><em>Draf Terjemahan Anda:</em></li>
-</ul>
+<h3 class="anchored" data-anchor-id="ragam-bahasa-rekan-teknis-sesama-ahli-mahasiswa-sejurusan">3. Ragam Bahasa: Rekan Teknis (Sesama Ahli / Mahasiswa Sejurusan)</h3>
+<p>“Normalisasi mendekomposisi relasi berdasarkan dependensi fungsional untuk menghilangkan redundansi dan anomali insert, update, dan delete. 1NF mensyaratkan atribut atomik. 2NF menghilangkan dependensi parsial terhadap bagian dari candidate key. 3NF menghilangkan dependensi transitif atribut non-key. BCNF mensyaratkan setiap determinan merupakan superkey. Dekomposisi harus lossless-join dan idealnya dependency-preserving. Trade-off-nya, query lebih banyak memerlukan join, sehingga denormalisasi kadang dipertimbangkan untuk beban baca yang berat.”</p>
 </section>
 <section id="ragam-bahasa-manajer-atau-pengambil-keputusan-aspek-bisnis" class="level3">
-<h3 class="anchored" data-anchor-id="ragam-bahasa-manajer-atau-pengambil-keputusan-aspek-bisnis"><strong>4. Ragam Bahasa: Manajer atau Pengambil Keputusan (Aspek Bisnis)</strong></h3>
-<ul>
-<li><strong>Karakteristik Pendengar:</strong> Berorientasi pada hasil, efisiensi alokasi sumber daya (waktu, tenaga, biaya), manajemen risiko, dan dampak terhadap tujuan organisasi.</li>
-<li><strong>Strategi:</strong> Tekankan <strong>nilai tambah (<em>value proposition</em>)</strong>, biaya (<em>cost</em>), efisiensi, serta konsekuensi logis jika gagasan ini diterapkan atau diabaikan.</li>
-<li><em>Draf Terjemahan Anda:</em></li>
-</ul>
+<h3 class="anchored" data-anchor-id="ragam-bahasa-manajer-atau-pengambil-keputusan-aspek-bisnis">4. Ragam Bahasa: Manajer atau Pengambil Keputusan (Aspek Bisnis)</h3>
+<p>“Normalisasi basis data mengurangi risiko data pelanggan atau produk yang tidak konsisten antar laporan, yang bisa menyebabkan keputusan salah dan biaya koreksi manual. Dengan data tersimpan di satu sumber, biaya penyimpanan dan pemeliharaan turun, dan perubahan cukup dilakukan sekali. Konsekuensi jika diabaikan: laporan saling bertentangan, waktu tim habis untuk rekonsiliasi data, dan kepercayaan terhadap data internal menurun. Investasi di awal desain lebih murah daripada memperbaiki data yang sudah kacau.”</p>
 </section>
 <section id="ragam-bahasa-publik-umum-masyarakat-luas" class="level3">
-<h3 class="anchored" data-anchor-id="ragam-bahasa-publik-umum-masyarakat-luas"><strong>5. Ragam Bahasa: Publik Umum (Masyarakat Luas)</strong></h3>
-<ul>
-<li><strong>Karakteristik Pendengar:</strong> Masyarakat heterogen yang ingin mengetahui apa dampak langsung atau tidak langsung dari teknologi/konsep ini bagi keselamatan, kemaslahatan, dompet, atau kehidupan sehari-hari mereka.</li>
-<li><strong>Strategi:</strong> Hubungkan konsep dengan nilai-nilai sosial, keadilan, keamanan, kemudahan hidup, dan gunakan bahasa yang inklusif serta mudah dipahami seketika.</li>
-<li><em>Draf Terjemahan Anda:</em></li>
-</ul>
-<hr>
+<h3 class="anchored" data-anchor-id="ragam-bahasa-publik-umum-masyarakat-luas">5. Ragam Bahasa: Publik Umum (Masyarakat Luas)</h3>
+<p>“Saat kita mengurus layanan seperti BPJS, bank, atau pendaftaran sekolah, data kita sering dipakai di banyak bagian sekaligus. Kalau alamat kita tersimpan terpisah di tiap bagian, lalu kita pindah rumah, bisa saja satu bagian sudah berubah sementara bagian lain masih alamat lama. Akibatnya surat salah kirim atau layanan tertunda. Normalisasi adalah cara menata data supaya satu informasi hanya disimpan di satu tempat dan dipakai bersama. Hasilnya, data kita lebih akurat, urusan lebih lancar, dan kita tidak perlu mengurus perubahan yang sama berulang kali.”</p>
 </section>
 </section>
 <section id="e.-tahap-3-refleksi-pembelajaran-intrapribadi" class="level2">
-<h2 class="anchored" data-anchor-id="e.-tahap-3-refleksi-pembelajaran-intrapribadi"><strong>E. Tahap 3: Refleksi Pembelajaran (Intrapribadi)</strong></h2>
-<p><em>Evaluasi diri Anda setelah melakukan proses alih ragam bahasa di atas.</em></p>
+<h2 class="anchored" data-anchor-id="e.-tahap-3-refleksi-pembelajaran-intrapribadi">E. Tahap 3: Refleksi Pembelajaran (Intrapribadi)</h2>
 <ol type="1">
-<li><p><strong>Ragam bahasa mana yang paling sulit Anda buat? Mengapa?</strong> <em>Jawab:</em></p></li>
-<li><p><strong>Bagaimana proses dekonstruksi jargon ini mengubah cara Anda memandang keilmuan Anda sendiri?</strong> <em>Jawab:</em></p></li>
-<li><p><strong>Catatan Penggunaan AI Kopilot (Jika Ada):</strong> <em>Jika Anda menggunakan AI untuk menguji kelenturan bahasa Anda (misal: meminta AI berperan sebagai anak berusia 10 tahun untuk mengkritik draf Anda), tuliskan instruksi/prompt yang Anda gunakan dan umpan balik berharga apa yang diberikan AI.</em> <em>Jawab:</em></p></li>
+<li><p><strong>Ragam bahasa mana yang paling sulit Anda buat? Mengapa?</strong> Ragam Publik Umum. Pendengarnya sangat beragam, sehingga saya tidak bisa memakai satu analogi yang cocok untuk semua orang. Saya harus mencari contoh yang dekat dengan kehidupan sehari-hari banyak orang (seperti data layanan publik) dan sekaligus menjaga makna normalisasi tetap benar tanpa jargon.</p></li>
+<li><p><strong>Bagaimana proses dekonstruksi jargon ini mengubah cara Anda memandang keilmuan Anda sendiri?</strong> Saya sadar bahwa saya belum benar-benar memahami sebuah konsep kalau belum bisa menjelaskannya dengan bahasa sederhana. Saat menurunkan istilah seperti dependensi fungsional menjadi bahasa sehari-hari, terlihat bagian mana yang baru saya hafal dan bagian mana yang sungguh saya pahami.</p></li>
+<li><p><strong>Catatan Penggunaan AI Kopilot:</strong> Claude (Anthropic) digunakan untuk memandu menyusun draf definisi, daftar jargon, kebenaran inti, kelima terjemahan, dan jawaban refleksi nomor 1 dan 2.</p></li>
 </ol>
-<hr>
 </section>
-<section id="f.-rubrik-evaluasi-mandiri-penilaian-portofolio" class="level2">
-<h2 class="anchored" data-anchor-id="f.-rubrik-evaluasi-mandiri-penilaian-portofolio"><strong>F. Rubrik Evaluasi Mandiri &amp; Penilaian Portofolio</strong></h2>
-<p>Gunakan rubrik ini untuk menguji kualitas draf Anda sebelum dimasukkan ke dalam Portofolio Komunikasi akhir semester Anda.</p>
+<section id="f.-rubrik-evaluasi-mandiri" class="level2">
+<h2 class="anchored" data-anchor-id="f.-rubrik-evaluasi-mandiri">F. Rubrik Evaluasi Mandiri</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 20%">
+<col style="width: 30%">
+<col style="width: 38%">
+<col style="width: 30%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Kriteria</th>
-<th style="text-align: left;">Skor 4 (Sangat Baik)</th>
-<th style="text-align: left;">Skor 3 (Baik)</th>
-<th style="text-align: left;">Skor 2 (Cukup)</th>
-<th style="text-align: left;">Skor 1 (Kurang)</th>
 <th style="text-align: center;">Skor Mandiri</th>
+<th style="text-align: left;">Alasan singkat</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><strong>Keutuhan Makna</strong> <em>(Fidelity)</em></td>
-<td style="text-align: left;">Makna inti konsep sama sekali tidak terdistorsi atau berganti di kelima versi bahasa.</td>
-<td style="text-align: left;">Makna inti terjaga di sebagian besar versi, hanya ada sedikit penyederhanaan yang agak melenceng di versi anak-anak.</td>
-<td style="text-align: left;">Makna inti mulai bergeser di beberapa ragam bahasa demi mengejar kemudahan bahasa.</td>
-<td style="text-align: left;">Makna inti rusak atau berubah total di berbagai ragam bahasa.</td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">Keutuhan Makna (<em>Fidelity</em>)</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Inti “satu informasi disimpan di satu tempat” konsisten di kelima versi, tetapi analogi anak dan publik menyederhanakan konsep bentuk normal.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Kelenturan Register</strong> <em>(Code-switching)</em></td>
-<td style="text-align: left;">Perbedaan gaya bahasa di antara kelima audiens sangat kontras, konsisten, dan sangat sesuai dengan profil masing-masing.</td>
-<td style="text-align: left;">Perbedaan gaya bahasa terlihat jelas, namun ada beberapa kata/gaya yang masih tumpang tindih antar-audiens.</td>
-<td style="text-align: left;">Gaya bahasa terasa seragam; perbedaan antar-audiens hanya terlihat kosmetis (misal sekadar mengubah sapaan).</td>
-<td style="text-align: left;">Tidak ada upaya menyesuaikan gaya bahasa; semua audiens disuapi dengan gaya bahasa yang sama.</td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">Kelenturan Register (<em>Code-switching</em>)</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Perbedaan gaya jelas antar-audiens, tetapi belum diuji langsung ke pendengar sungguhan.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Kualitas Analogi &amp; Penjelasan</strong></td>
-<td style="text-align: left;">Analogi yang digunakan sangat kreatif, segar, akurat, dan langsung membuat konsep mudah dipahami seketika.</td>
-<td style="text-align: left;">Analogi yang digunakan cukup baik dan relevan, meski masih butuh sedikit penjelasan tambahan untuk memperjelasnya.</td>
-<td style="text-align: left;">Analogi yang digunakan kurang pas atau justru berisiko membingungkan audiens.</td>
-<td style="text-align: left;">Tidak menggunakan analogi sama sekali pada ragam bahasa yang membutuhkan (Anak/Publik).</td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">Kualitas Analogi &amp; Penjelasan</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Analogi buku telepon dan data layanan publik relevan, tetapi belum diuji apakah mudah dipahami audiens.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Kedalaman Refleksi</strong></td>
-<td style="text-align: left;">Refleksi sangat jujur, mendalam, mampu mengidentifikasi bias batin diri, dan merumuskan sasaran pertumbuhan yang jelas.</td>
-<td style="text-align: left;">Refleksi cukup deskriptif dalam menceritakan kesulitan, namun belum menggali alasan personal di balik kesulitan tersebut.</td>
-<td style="text-align: left;">Refleksi sangat singkat, bersifat normatif, dan tidak memberikan wawasan baru bagi perkembangan diri Anda.</td>
-<td style="text-align: left;">Bagian refleksi tidak diisi atau hanya diisi sekadarnya (kurang dari 2 kalimat).</td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">Kedalaman Refleksi</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">Refleksi singkat dan disusun dengan bantuan AI, belum menggali alasan personal secara mendalam.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>Total Skor (Maksimal 16)</strong></td>
+<td style="text-align: center;"><strong>11 / 16</strong></td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: center;"><strong>___ / 16</strong></td>
 </tr>
 </tbody>
 </table>
-<hr>
-<section id="g.-contoh-pengisian-singkat-sebagai-inspirasi" class="level3">
-<h3 class="anchored" data-anchor-id="g.-contoh-pengisian-singkat-sebagai-inspirasi"><strong>G. Contoh Pengisian Singkat (Sebagai Inspirasi)</strong></h3>
-<ul>
-<li><strong>Konsep:</strong> <em>Database Replication (Replikasi Basis Data)</em></li>
-<li><strong>Kebenaran Inti:</strong> Menyalin dan menyimpan data yang sama di beberapa komputer berbeda secara otomatis agar jika satu komputer rusak, data kita tetap aman dan aplikasi tidak mati.</li>
-<li><strong>Terjemahan Ragam Anak-Anak:</strong> <em>“Bayangkan kamu punya buku gambar kesayangan. Karena takut bukunya hilang atau ketumpahan air, kamu meminta mesin ajaib untuk menyalin gambar yang sama ke buku gambar teman-temanmu secara otomatis. Jadi, kalau buku gambarmu basah, kamu tinggal pinjam buku milik temanmu dan bisa lanjut mewarnai tanpa sedih!”</em></li>
-<li><strong>Terjemahan Ragam Manajer:</strong> <em>“Untuk menjamin kelangsungan operasional bisnis dan meminimalkan risiko downtime akibat kegagalan server tunggal, kita menerapkan replikasi data ke wilayah sekunder. Hal ini memastikan pemulihan bencana (disaster recovery) berjalan instan dengan toleransi kehilangan data mendekati nol, sehingga transaksi pelanggan tidak terganggu.”</em></li>
-</ul>
 
 
-</section>
 </section>
 </section>
 
@@ -803,7 +705,7 @@ window.Quarto = {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Muhammad Razka Adhitya</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

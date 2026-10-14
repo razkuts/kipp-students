@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.31">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -40,10 +43,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7c69b197886ae2a34062761d21e44731.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-42db6082498c64b8158b8611e7fb4138.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,35 +76,6 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 </head>
 
@@ -180,30 +154,12 @@ window.Quarto = {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#panduan-aktivitas-praktis-mendengarkan-tanpa-memperbaiki" id="toc-panduan-aktivitas-praktis-mendengarkan-tanpa-memperbaiki" class="nav-link active" data-scroll-target="#panduan-aktivitas-praktis-mendengarkan-tanpa-memperbaiki">PANDUAN AKTIVITAS PRAKTIS: MENDENGARKAN TANPA MEMPERBAIKI</a>
+  <li><a href="#mendengarkan-tanpa-memperbaiki" id="toc-mendengarkan-tanpa-memperbaiki" class="nav-link active" data-scroll-target="#mendengarkan-tanpa-memperbaiki">Mendengarkan Tanpa Memperbaiki</a>
   <ul class="collapse">
-  <li><a href="#i.-pengantar-tujuan-belajar" id="toc-i.-pengantar-tujuan-belajar" class="nav-link" data-scroll-target="#i.-pengantar-tujuan-belajar">I. Pengantar &amp; Tujuan Belajar</a>
-  <ul class="collapse">
-  <li><a href="#harta-karun-yang-akan-anda-peroleh" id="toc-harta-karun-yang-akan-anda-peroleh" class="nav-link" data-scroll-target="#harta-karun-yang-akan-anda-peroleh"><strong>Harta Karun yang Akan Anda Peroleh:</strong></a></li>
-  </ul></li>
-  <li><a href="#ii.-langkah-langkah-pelaksanaan-waktu-total-20-menit" id="toc-ii.-langkah-langkah-pelaksanaan-waktu-total-20-menit" class="nav-link" data-scroll-target="#ii.-langkah-langkah-pelaksanaan-waktu-total-20-menit">II. Langkah-Langkah Pelaksanaan (Waktu Total: 20 Menit)</a>
-  <ul class="collapse">
-  <li><a href="#langkah-1-persiapan-pembagian-peran-1-menit" id="toc-langkah-1-persiapan-pembagian-peran-1-menit" class="nav-link" data-scroll-target="#langkah-1-persiapan-pembagian-peran-1-menit"><strong>Langkah 1: Persiapan &amp; Pembagian Peran (1 Menit)</strong></a></li>
-  <li><a href="#langkah-2-sesi-bercerita-menyimak-3-menit" id="toc-langkah-2-sesi-bercerita-menyimak-3-menit" class="nav-link" data-scroll-target="#langkah-2-sesi-bercerita-menyimak-3-menit"><strong>Langkah 2: Sesi Bercerita &amp; Menyimak (3 Menit)</strong></a></li>
-  <li><a href="#langkah-3-sesi-umpan-balik-sesi-1-2-menit" id="toc-langkah-3-sesi-umpan-balik-sesi-1-2-menit" class="nav-link" data-scroll-target="#langkah-3-sesi-umpan-balik-sesi-1-2-menit"><strong>Langkah 3: Sesi Umpan Balik Sesi 1 (2 Menit)</strong></a></li>
-  <li><a href="#langkah-4-tukar-peran-ulangi-langkah-2-3-6-menit" id="toc-langkah-4-tukar-peran-ulangi-langkah-2-3-6-menit" class="nav-link" data-scroll-target="#langkah-4-tukar-peran-ulangi-langkah-2-3-6-menit"><strong>Langkah 4: Tukar Peran &amp; Ulangi Langkah 2 &amp; 3 (6 Menit)</strong></a></li>
-  <li><a href="#langkah-5-refleksi-mandiri-tertulis-8-menit" id="toc-langkah-5-refleksi-mandiri-tertulis-8-menit" class="nav-link" data-scroll-target="#langkah-5-refleksi-mandiri-tertulis-8-menit"><strong>Langkah 5: Refleksi Mandiri Tertulis (8 Menit)</strong></a></li>
-  </ul></li>
-  <li><a href="#iii.-lembar-kerja-mahasiswa" id="toc-iii.-lembar-kerja-mahasiswa" class="nav-link" data-scroll-target="#iii.-lembar-kerja-mahasiswa">III. Lembar Kerja Mahasiswa</a>
-  <ul class="collapse">
-  <li><a href="#bagian-a-catatan-pendengar-diisi-saat-anda-menjadi-pendengar" id="toc-bagian-a-catatan-pendengar-diisi-saat-anda-menjadi-pendengar" class="nav-link" data-scroll-target="#bagian-a-catatan-pendengar-diisi-saat-anda-menjadi-pendengar"><strong>BAGIAN A: Catatan Pendengar (Diisi saat Anda menjadi Pendengar)</strong></a></li>
-  <li><a href="#bagian-b-catatan-umpan-balik-diisi-berdasarkan-umpan-balik-yang-anda-terima-dari-pembicara" id="toc-bagian-b-catatan-umpan-balik-diisi-berdasarkan-umpan-balik-yang-anda-terima-dari-pembicara" class="nav-link" data-scroll-target="#bagian-b-catatan-umpan-balik-diisi-berdasarkan-umpan-balik-yang-anda-terima-dari-pembicara"><strong>BAGIAN B: Catatan Umpan Balik (Diisi berdasarkan umpan balik yang Anda terima dari Pembicara)</strong></a></li>
-  <li><a href="#bagian-c-jurnal-refleksi-pasca-latihan-diisi-mandiri" id="toc-bagian-c-jurnal-refleksi-pasca-latihan-diisi-mandiri" class="nav-link" data-scroll-target="#bagian-c-jurnal-refleksi-pasca-latihan-diisi-mandiri"><strong>BAGIAN C: Jurnal Refleksi Pasca-Latihan (Diisi Mandiri)</strong></a></li>
-  </ul></li>
-  <li><a href="#iv.-rubrik-evaluasi-diri-sesuai-standar-rubrik-universal-buku" id="toc-iv.-rubrik-evaluasi-diri-sesuai-standar-rubrik-universal-buku" class="nav-link" data-scroll-target="#iv.-rubrik-evaluasi-diri-sesuai-standar-rubrik-universal-buku">IV. Rubrik Evaluasi Diri (Sesuai Standar Rubrik Universal Buku)</a>
-  <ul class="collapse">
-  <li><a href="#penghitungan-nilai-evaluasi-diri" id="toc-penghitungan-nilai-evaluasi-diri" class="nav-link" data-scroll-target="#penghitungan-nilai-evaluasi-diri"><strong>Penghitungan Nilai Evaluasi Diri:</strong></a></li>
-  </ul></li>
+  <li><a href="#bagian-a-catatan-pendengar" id="toc-bagian-a-catatan-pendengar" class="nav-link" data-scroll-target="#bagian-a-catatan-pendengar">BAGIAN A: Catatan Pendengar</a></li>
+  <li><a href="#bagian-b-catatan-umpan-balik" id="toc-bagian-b-catatan-umpan-balik" class="nav-link" data-scroll-target="#bagian-b-catatan-umpan-balik">BAGIAN B: Catatan Umpan Balik</a></li>
+  <li><a href="#bagian-c-jurnal-refleksi-pasca-latihan" id="toc-bagian-c-jurnal-refleksi-pasca-latihan" class="nav-link" data-scroll-target="#bagian-c-jurnal-refleksi-pasca-latihan">BAGIAN C: Jurnal Refleksi Pasca-Latihan</a></li>
+  <li><a href="#iv.-rubrik-evaluasi-diri" id="toc-iv.-rubrik-evaluasi-diri" class="nav-link" data-scroll-target="#iv.-rubrik-evaluasi-diri">IV. Rubrik Evaluasi Diri</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -230,177 +186,80 @@ window.Quarto = {
 </header>
 
 
-<section id="panduan-aktivitas-praktis-mendengarkan-tanpa-memperbaiki" class="level1">
-<h1>PANDUAN AKTIVITAS PRAKTIS: MENDENGARKAN TANPA MEMPERBAIKI</h1>
-<p><strong>Mata Kuliah: Komunikasi Interpersonal dan Publik</strong><br>
-<strong>Bahan Kajian: Bab 3 — Keluarga dan Sahabat: Relasi yang Perlu Dihadirkan</strong><br>
-<strong>Metode: Latihan Berpasangan (<em>Roleplay</em> &amp; Refleksi)</strong></p>
-<hr>
-<blockquote class="blockquote">
-<p><em>“Komunikasi yang efektif tidak menuntut kesempurnaan kita. Ia hanya menuntut kehadiran, kejujuran, kesediaan untuk mendengarkan, dan keberanian untuk memperbaiki.”</em> [3.19]</p>
-</blockquote>
-<hr>
-<section id="i.-pengantar-tujuan-belajar" class="level2">
-<h2 class="anchored" data-anchor-id="i.-pengantar-tujuan-belajar">I. Pengantar &amp; Tujuan Belajar</h2>
-<p>Sering kali, ketika orang terdekat (keluarga atau sahabat) menceritakan masalah mereka, kita terbiasa langsung melompat ke peran sebagai <strong>“pakar pemecah masalah”</strong> [1.5, 3.6]. Kita segera menawarkan saran, solusi, atau bahkan menghakimi, padahal mereka mungkin hanya membutuhkan kehadiran nyata kita. Kita lupa bahwa kedekatan historis terkadang membuat kita berasumsi dan berhenti mendengarkan secara mendalam [3.6].</p>
-<p>Aktivitas praktis ini dirancang khusus untuk melatih otot <strong>Mendengarkan pada Tiga Tingkat (Kata, Makna, dan Pribadi)</strong> [3.8] tanpa godaan untuk “memperbaiki” masalah atau orangnya [3.18].</p>
-<section id="harta-karun-yang-akan-anda-peroleh" class="level3">
-<h3 class="anchored" data-anchor-id="harta-karun-yang-akan-anda-peroleh"><strong>Harta Karun yang Akan Anda Peroleh:</strong></h3>
+<section id="mendengarkan-tanpa-memperbaiki" class="level1">
+<h1>Mendengarkan Tanpa Memperbaiki</h1>
+<p><em>(Latihan Berpasangan: Roleplay &amp; Refleksi)</em></p>
+<p><strong>Nama Praktikan:</strong> Muhammad Razka Adhitya<br>
+<strong>Nama Mitra Latihan:</strong> Azka<br>
+<strong>Tanggal Pelaksanaan:</strong> 28 September 2026</p>
+<section id="bagian-a-catatan-pendengar" class="level2">
+<h2 class="anchored" data-anchor-id="bagian-a-catatan-pendengar">BAGIAN A: Catatan Pendengar</h2>
 <ol type="1">
-<li>Kemampuan untuk hadir secara penuh tanpa interupsi [3.7].</li>
-<li>Kecakapan membedakan isi literal (<em>kata</em>), pesan di balik kalimat (<em>makna</em>), serta emosi dan kebutuhan terdalam lawan bicara (<em>pribadi</em>) [3.8].</li>
-<li>Keterampilan mengajukan pertanyaan yang lahir dari rasa ingin tahu yang tulus, bukan interogasi [3.9].</li>
-<li>Kemampuan menghormati otonomi mitra dengan memeriksa kebutuhan mereka secara eksplisit sebelum menyodorkan saran [3.16].</li>
-</ol>
-<hr>
-</section>
-</section>
-<section id="ii.-langkah-langkah-pelaksanaan-waktu-total-20-menit" class="level2">
-<h2 class="anchored" data-anchor-id="ii.-langkah-langkah-pelaksanaan-waktu-total-20-menit">II. Langkah-Langkah Pelaksanaan (Waktu Total: 20 Menit)</h2>
-<p>Latihan ini dilakukan secara berpasangan (Mahasiswa A dan Mahasiswa B). Cari tempat yang cukup tenang di kelas agar Anda dapat fokus mendengarkan nada suara dan memperhatikan bahasa nonverbal mitra Anda [4.14].</p>
-<pre><code>  [Langkah 1]             [Langkah 2]             [Langkah 3]             [Langkah 4]             [Langkah 5]
-Persiapan Peran  ---&gt;  Sesi Bercerita  ---&gt;  Umpan Balik Sesi 1 ---&gt;   Tukar Peran    ---&gt;  Refleksi Mandiri
-   (1 Menit)             (3 Menit)               (2 Menit)               (6 Menit)               (8 Menit)</code></pre>
-<section id="langkah-1-persiapan-pembagian-peran-1-menit" class="level3">
-<h3 class="anchored" data-anchor-id="langkah-1-persiapan-pembagian-peran-1-menit"><strong>Langkah 1: Persiapan &amp; Pembagian Peran (1 Menit)</strong></h3>
+<li><p><strong>Tingkat 1 - Kata (Isi Literal Masalah):</strong> Azka menceritakan bahwa ia kesulitan belajar mata kuliah Pemodelan Basis Data dan menyampaikan bahwa materinya sangat sulit.</p></li>
+<li><p><strong>Tingkat 2 - Makna (Parafrasa Anda):</strong> “Jadi kamu merasa materinya susah dan kamu takut menghadapi ujian?”</p></li>
+<li><p><strong>Tingkat 3 - Pribadi (Tebakan Emosi &amp; Kebutuhan):</strong></p>
 <ul>
-<li>Tentukan siapa yang menjadi <strong>Pembicara</strong> pertama dan siapa yang menjadi <strong>Pendengar</strong> pertama.</li>
-<li><strong>Pembicara:</strong> Siapkan satu masalah atau keresahan ringan yang nyata, aman, dan nyaman untuk dibagikan (misalnya: kesulitan mengatur waktu belajar, lelah karena tugas kelompok, atau kebingungan memilih prioritas harian) [3.16]. <em>Jangan membagikan masalah yang terlalu sensitif atau trauma pribadi.</em> [A.1]</li>
-<li><strong>Pendengar:</strong> Kosongkan pikiran, letakkan gawai, ambil posisi duduk yang condong terbuka menghadap mitra, dan bersiaplah untuk hadir secara utuh [3.7, 3.13].</li>
-</ul>
-</section>
-<section id="langkah-2-sesi-bercerita-menyimak-3-menit" class="level3">
-<h3 class="anchored" data-anchor-id="langkah-2-sesi-bercerita-menyimak-3-menit"><strong>Langkah 2: Sesi Bercerita &amp; Menyimak (3 Menit)</strong></h3>
-<ul>
-<li><strong>Pembicara</strong> menceritakan masalahnya selama 3 menit secara mengalir [3.16].</li>
-<li><strong>Pendengar</strong> menyimak secara aktif dengan aturan ketat: <strong>DILARANG memberikan solusi, saran, atau menceritakan masalah serupa milik diri sendiri!</strong> [3.16]</li>
-<li>Selama menyimak, <strong>Pendengar</strong> harus melakukan lima tugas ini [3.16]:
-<ol type="1">
-<li><strong>Beri perhatian penuh:</strong> Gunakan kontak mata yang hangat, anggukan, dan hindari bahasa tubuh defensif [3.13].</li>
-<li><strong>Ajukan maksimal 2 pertanyaan terbuka:</strong> Pertanyaan harus mengalir dari cerita Pembicara untuk mendalami masalahnya, bukan untuk menginterogasi (Contoh: <em>“Bagian mana yang membuatmu merasa paling berat?”</em> atau <em>“Bagaimana situasi itu memengaruhi aktivitas belajarmu?”</em>) [3.9].</li>
-<li><strong>Rangkum maknanya:</strong> Lakukan parafrasa untuk memeriksa apakah pemahaman Anda sudah tepat (Contoh: <em>“Kalau aku tidak salah menangkap, yang membuatmu lelah sebenarnya bukan jumlah tugasnya, melainkan ketidakjelasan pembagian kerjanya. Apakah benar begitu?”</em>) [3.8.2].</li>
-<li><strong>Tebak perasaan atau kebutuhan secara tentatif:</strong> Hubungkan cerita dengan aspek pribadi (Contoh: <em>“Sepertinya kamu merasa cemas karena kamu sangat menghargai keadilan dalam kerja kelompok ya?”</em>) [3.8.3]. Gunakan bahasa tentatif (seperti <em>“sepertinya”</em>, <em>“mungkin”</em>, <em>“apakah”</em>) dan beri ruang bagi Pembicara untuk mengoreksi [3.8.3].</li>
-<li><strong>Tanyakan Kebutuhan Akhir (Pertanyaan Emas):</strong> Ajukan kalimat penutup wajib:<br>
-&gt; <strong>“Apakah saat ini kamu hanya ingin didengarkan saja, dibantu memikirkan pilihan tindakan bersama, atau kamu memerlukan saran dariku?”</strong> [3.16]</li>
-</ol></li>
-</ul>
-</section>
-<section id="langkah-3-sesi-umpan-balik-sesi-1-2-menit" class="level3">
-<h3 class="anchored" data-anchor-id="langkah-3-sesi-umpan-balik-sesi-1-2-menit"><strong>Langkah 3: Sesi Umpan Balik Sesi 1 (2 Menit)</strong></h3>
-<p>Pembicara memberikan umpan balik yang spesifik kepada Pendengar menggunakan dua pertanyaan pemandu berikut [3.16, D.4]: 1. <em>“Pada bagian percakapan yang mana kamu merasa aku sungguh-sungguh hadir dan membuatmu merasa paling didengarkan?”</em> 2. <em>“Pada saat apa kamu merasa aku mulai membuat asumsi sendiri atau tampak ingin buru-buru memperbaiki masalahmu?”</em></p>
-</section>
-<section id="langkah-4-tukar-peran-ulangi-langkah-2-3-6-menit" class="level3">
-<h3 class="anchored" data-anchor-id="langkah-4-tukar-peran-ulangi-langkah-2-3-6-menit"><strong>Langkah 4: Tukar Peran &amp; Ulangi Langkah 2 &amp; 3 (6 Menit)</strong></h3>
-<ul>
-<li>Tukar peran: Mahasiswa A menjadi Pendengar, Mahasiswa B menjadi Pembicara.</li>
-<li>Ulangi proses bercerita (3 menit) dan pemberian umpan balik (2 menit) dengan komitmen yang sama.</li>
-</ul>
-</section>
-<section id="langkah-5-refleksi-mandiri-tertulis-8-menit" class="level3">
-<h3 class="anchored" data-anchor-id="langkah-5-refleksi-mandiri-tertulis-8-menit"><strong>Langkah 5: Refleksi Mandiri Tertulis (8 Menit)</strong></h3>
-<p>Isi Lembar Kerja yang disediakan di bawah ini secara jujur untuk dimasukkan ke dalam <strong>Portofolio Komunikasi</strong> Anda [3.17, B.1].</p>
-<hr>
-</section>
-</section>
-<section id="iii.-lembar-kerja-mahasiswa" class="level2">
-<h2 class="anchored" data-anchor-id="iii.-lembar-kerja-mahasiswa">III. Lembar Kerja Mahasiswa</h2>
-<p><strong>Nama Praktikan:</strong> ___________________________<br>
-<strong>Nama Mitra Latihan:</strong> _______________________<br>
-<strong>Tanggal Pelaksanaan:</strong> ______________________</p>
-<section id="bagian-a-catatan-pendengar-diisi-saat-anda-menjadi-pendengar" class="level3">
-<h3 class="anchored" data-anchor-id="bagian-a-catatan-pendengar-diisi-saat-anda-menjadi-pendengar"><strong>BAGIAN A: Catatan Pendengar (Diisi saat Anda menjadi Pendengar)</strong></h3>
-<p><em>Tuliskan hasil tangkapan Anda terhadap cerita mitra Anda menggunakan kerangka Tiga Tingkat Mendengarkan:</em> [3.8]</p>
-<ol type="1">
-<li><p><strong>Tingkat 1 - Kata (Isi Literal Masalah):</strong> [3.8.1] <em>Apa fakta objektif atau kejadian nyata yang diceritakan oleh mitra Anda?</em> (Hindari generalisasi seperti “selalu” atau “tidak pernah”) [2.7.1] <em>Jawab:</em> __________________________________________________________________________________________ __________________________________________________________________________________________</p></li>
-<li><p><strong>Tingkat 2 - Makna (Parafrasa Anda):</strong> [3.8.2] <em>Tuliskan kembali kalimat rangkuman/parafrasa yang Anda gunakan di depan mitra untuk mengonfirmasi cerita mereka.</em> <em>Jawab:</em> __________________________________________________________________________________________ __________________________________________________________________________________________</p></li>
-<li><p><strong>Tingkat 3 - Pribadi (Tebakan Emosi &amp; Kebutuhan):</strong> [3.8.3] <em>Tuliskan tebakan emosi dan kebutuhan bernilai yang Anda sampaikan secara tentatif.</em> (Contoh: Cemas karena butuh kepastian; kesal karena butuh penghargaan) [2.7.4, 3.8.3] <em>Jawab:</em></p>
-<ul>
-<li><strong>Perasaan Mitra:</strong> _____________________________________________________________________</li>
-<li><strong>Kebutuhan/Nilai Mitra:</strong> ______________________________________________________________</li>
+<li><strong>Perasaan Mitra:</strong> Takut menghadapi ujian.</li>
+<li><strong>Kebutuhan/Nilai Mitra:</strong> Dukungan.</li>
 </ul></li>
-<li><p><strong>Respons Pembicara terhadap “Pertanyaan Emas” Anda:</strong> [3.16] <em>Apa pilihan tindakan yang akhirnya diinginkan oleh mitra Anda? (Hanya ingin didengarkan / dibantu memetakan pilihan / butuh saran)</em> <em>Jawab:</em> Mitra memilih: ___________________________________________________________________________</p></li>
+<li><p><strong>Respons Pembicara terhadap “Pertanyaan Emas”:</strong> Mitra memilih: butuh saran.</p></li>
 </ol>
-<hr>
 </section>
-<section id="bagian-b-catatan-umpan-balik-diisi-berdasarkan-umpan-balik-yang-anda-terima-dari-pembicara" class="level3">
-<h3 class="anchored" data-anchor-id="bagian-b-catatan-umpan-balik-diisi-berdasarkan-umpan-balik-yang-anda-terima-dari-pembicara"><strong>BAGIAN B: Catatan Umpan Balik (Diisi berdasarkan umpan balik yang Anda terima dari Pembicara)</strong></h3>
-<p><em>Tuliskan evaluasi jujur yang disampaikan oleh mitra Anda mengenai performa menyimak Anda:</em> [3.16, D.4]</p>
+<section id="bagian-b-catatan-umpan-balik" class="level2">
+<h2 class="anchored" data-anchor-id="bagian-b-catatan-umpan-balik">BAGIAN B: Catatan Umpan Balik</h2>
 <ol type="1">
-<li><p><strong>Momen Kehadiran Paling Berdampak:</strong> <em>Kapan mitra merasa paling didengarkan dan dipahami secara utuh? Tindakan verbal/nonverbal apa dari Anda yang membantunya?</em> <em>Jawab:</em> __________________________________________________________________________________________ __________________________________________________________________________________________</p></li>
-<li><p><strong>Momen Asumsi atau “Buru-buru Memperbaiki”:</strong> <em>Di titik mana Anda tanpa sengaja membuat asumsi, menyela, memberikan ekspresi menghakimi, atau tampak ingin langsung memberikan solusi?</em> <em>Jawab:</em> __________________________________________________________________________________________ __________________________________________________________________________________________</p></li>
+<li><p><strong>Momen Kehadiran Paling Berdampak:</strong> Azka merasa paling didengarkan pada saat-saat ia membutuhkan bantuan.</p></li>
+<li><p><strong>Momen Asumsi atau “Buru-buru Memperbaiki”:</strong> Azka tidak menandai momen seperti itu.</p></li>
 </ol>
-<hr>
 </section>
-<section id="bagian-c-jurnal-refleksi-pasca-latihan-diisi-mandiri" class="level3">
-<h3 class="anchored" data-anchor-id="bagian-c-jurnal-refleksi-pasca-latihan-diisi-mandiri"><strong>BAGIAN C: Jurnal Refleksi Pasca-Latihan (Diisi Mandiri)</strong></h3>
-<p><em>Renungkan pengalaman ini secara jujur untuk mengubah pengetahuan menjadi kebiasaan:</em> [3.18, D.1, D.9]</p>
+<section id="bagian-c-jurnal-refleksi-pasca-latihan" class="level2">
+<h2 class="anchored" data-anchor-id="bagian-c-jurnal-refleksi-pasca-latihan">BAGIAN C: Jurnal Refleksi Pasca-Latihan</h2>
 <ol type="1">
-<li><p><strong>Refleksi Kebiasaan Otomatis:</strong> [3.18] <em>Apakah di kehidupan nyata Anda lebih sering berusaha langsung “memperbaiki masalah” atau mendengarkan terlebih dahulu? Apa yang Anda rasakan ketika dipaksa “menahan diri” dari memberikan solusi selama latihan ini?</em> <em>Jawab:</em> __________________________________________________________________________________________ __________________________________________________________________________________________</p></li>
-<li><p><strong>Memahami vs.&nbsp;Menyetujui:</strong> [3.10, 3.18] <em>Bagaimana latihan ini membantu Anda menyadari bahwa Anda bisa memahami dan memvalidasi perasaan seseorang secara mendalam tanpa harus menyetujui seluruh tindakan atau asumsi mereka?</em> <em>Jawab:</em> __________________________________________________________________________________________ __________________________________________________________________________________________</p></li>
-<li><p><strong>Komitmen Langkah Pertumbuhan:</strong> [9.1, B.2] <em>Tuliskan satu komitmen perilaku spesifik dan terukur yang akan Anda latih dalam 14 hari ke depan bersama keluarga atau sahabat terdekat Anda!</em> (Contoh: <em>“Saya akan menahan diri dari memberikan saran selama 5 menit pertama ketika pasangan/adik saya mulai mengeluh tentang harinya.”</em>) [D.3] <em>Jawab:</em> Dalam 14 hari ke depan, saya berkomitmen untuk: __________________________________________________________________________________________ __________________________________________________________________________________________</p></li>
+<li><p><strong>Refleksi Kebiasaan Otomatis:</strong> Dalam kehidupan sehari-hari saya lebih sering mendengarkan terlebih dahulu, sehingga menahan diri dari memberi solusi selama latihan tidak terasa terlalu sulit. Tantangan saya justru ada setelah mendengarkan, yaitu merespons dengan tepat. Latihan ini membantu saya lebih sadar untuk menanyakan kebutuhan mitra lebih dulu sebelum menanggapi.</p></li>
+<li><p><strong>Memahami vs.&nbsp;Menyetujui:</strong> Saat Azka bercerita bahwa materi Pemodelan Basis Data sangat sulit dan ia takut menghadapi ujian, saya bisa memahami dan mengakui rasa takutnya tanpa harus menyetujui bahwa ia pasti tidak mampu. Memahami perasaannya berarti menerima bahwa perasaan itu nyata baginya, sedangkan menilai apakah ketakutan itu beralasan adalah hal yang terpisah.</p></li>
+<li><p><strong>Komitmen Langkah Pertumbuhan:</strong> Dalam 14 hari ke depan, saya berkomitmen untuk: setiap kali sahabat bercerita tentang masalahnya, saya mendengarkan tanpa memotong. Jika saya bingung harus merespons apa, saya menyampaikan dengan jujur bahwa saya bingung dan bertanya apakah ia ingin sekadar didengarkan atau dicarikan solusi.</p></li>
 </ol>
-<hr>
 </section>
-</section>
-<section id="iv.-rubrik-evaluasi-diri-sesuai-standar-rubrik-universal-buku" class="level2">
-<h2 class="anchored" data-anchor-id="iv.-rubrik-evaluasi-diri-sesuai-standar-rubrik-universal-buku">IV. Rubrik Evaluasi Diri (Sesuai Standar Rubrik Universal Buku)</h2>
-<p>Gunakan rubrik di bawah ini untuk menilai performa Anda sendiri selama sesi latihan [3.17.1, C.2]. Berikan tanda centang (<span class="math inline">\(\checkmark\)</span>) pada kolom tingkat kinerja yang paling menggambarkan tindakan Anda:</p>
+<section id="iv.-rubrik-evaluasi-diri" class="level2">
+<h2 class="anchored" data-anchor-id="iv.-rubrik-evaluasi-diri">IV. Rubrik Evaluasi Diri</h2>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Dimensi Penilaian</th>
-<th style="text-align: left;">Awal (1)</th>
-<th style="text-align: left;">Berkembang (2)</th>
-<th style="text-align: left;">Cakap (3)</th>
-<th style="text-align: left;">Unggul (4)</th>
+<th style="text-align: left;">Tingkat</th>
+<th style="text-align: center;">Skor</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><strong>1. Kehadiran &amp; Menyimak Aktif</strong> [C.2.1]</td>
-<td style="text-align: left;">Menyiapkan bantahan, menyela cerita, atau sibuk melihat gawai/sekitar saat mitra berbicara.</td>
-<td style="text-align: left;">Mendengarkan isi utama, tetapi perhatian sesekali teralih atau tidak fokus pada bahasa tubuh mitra.</td>
-<td style="text-align: left;">Menyimak secara utuh tanpa interupsi, menunjukkan kontak mata yang hangat dan bahasa tubuh yang terbuka.</td>
-<td style="text-align: left;">Menghadirkan ruang hening yang aman, menangkap bahasa nonverbal, dan memberikan tanda penerimaan penuh.</td>
+<td style="text-align: left;">1. Kehadiran &amp; Menyimak Aktif</td>
+<td style="text-align: left;">Cakap</td>
+<td style="text-align: center;">3</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>2. Pemisahan Fakta &amp; Interpretasi</strong> [C.2.2]</td>
-<td style="text-align: left;">Segera membuat kesimpulan sepihak tentang karakter mitra atau buru-buru menyodorkan label negatif.</td>
-<td style="text-align: left;">Menyadari perbedaan fakta dan asumsi, tetapi parafrasa masih tercampur dengan penilaian pribadi.</td>
-<td style="text-align: left;">Mampu merangkum fakta cerita secara jernih dan melakukan parafrasa yang akurat tanpa bumbu asumsi.</td>
-<td style="text-align: left;">Memisahkan fakta objektif dari emosi batin dengan sangat presisi, mengonfirmasikan parafrasa dengan rendah hati.</td>
+<td style="text-align: left;">2. Pemisahan Fakta &amp; Interpretasi</td>
+<td style="text-align: left;">Cakap</td>
+<td style="text-align: center;">3</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>3. Pendalaman Rasa Ingin Tahu (Pertanyaan)</strong> [C.2.3]</td>
-<td style="text-align: left;">Mengajukan pertanyaan menuduh (“Kenapa kamu begitu?”) atau memberikan interogasi beruntun.</td>
-<td style="text-align: left;">Mengajukan pertanyaan yang berorientasi mengarahkan mitra menuju solusi yang Anda pikirkan.</td>
-<td style="text-align: left;">Mengajukan maksimal 2 pertanyaan terbuka yang tulus membantu mitra mengeksplorasi perasaannya sendiri.</td>
-<td style="text-align: left;">Pertanyaan yang diajukan membuka lapis pemahaman baru bagi Pembicara tentang masalahnya sendiri secara sukarela.</td>
+<td style="text-align: left;">3. Pendalaman Rasa Ingin Tahu (Pertanyaan)</td>
+<td style="text-align: left;">Berkembang</td>
+<td style="text-align: center;">2</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>4. Validasi Emosi &amp; Otonomi</strong> [C.2.5]</td>
-<td style="text-align: left;">Mengabaikan perasaan mitra, meremehkannya (“gitu aja sedih”), atau langsung menjejalkan solusi sepihak.</td>
-<td style="text-align: left;">Menamai emosi mitra secara umum tetapi buru-buru beralih ke agenda penyelesaian.</td>
-<td style="text-align: left;">Memvalidasi emosi mitra secara tentatif dan menanyakan jenis bantuan yang diinginkan di akhir sesi.</td>
-<td style="text-align: left;">Validasi emosi terasa sangat hangat dan tulus; menghormati penuh otonomi mitra untuk menolak atau menerima saran.</td>
+<td style="text-align: left;">4. Validasi Emosi &amp; Otonomi</td>
+<td style="text-align: left;">Cakap</td>
+<td style="text-align: center;">3</td>
 </tr>
 </tbody>
 </table>
-<section id="penghitungan-nilai-evaluasi-diri" class="level3">
-<h3 class="anchored" data-anchor-id="penghitungan-nilai-evaluasi-diri"><strong>Penghitungan Nilai Evaluasi Diri:</strong></h3>
-<p><span class="math display">\[\text{Nilai Akhir} = \left( \frac{\text{Total Skor Keempat Dimensi}}{16} \right) \times 100\]</span> * <em>Skor Anda:</em> ______ / 16 * <em>Nilai Konversi:</em> ______ (Skala 100)</p>
-<hr>
-<p><em>Simpan dokumen panduan, catatan umpan balik, dan jurnal refleksi ini sebagai salah satu <strong>Bukti Portofolio Pembelajaran</strong> Anda untuk Bagian I.</em> [1.12, B.1]</p>
+<ul>
+<li><strong>Skor Anda:</strong> 11 / 16</li>
+<li><strong>Nilai Konversi:</strong> 68,75 (Skala 100)</li>
+</ul>
+<p>*Catatan evidence: Umpan balik Azka disampaikan secara lisan dan ditulis sebagai parafrasa.</p>
 
 
-</section>
 </section>
 </section>
 
@@ -809,7 +668,7 @@ Persiapan Peran  ---&gt;  Sesi Bercerita  ---&gt;  Umpan Balik Sesi 1 ---&gt;   
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Muhammad Razka Adhitya</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

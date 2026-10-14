@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.31">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,10 +13,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -43,10 +46,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7c69b197886ae2a34062761d21e44731.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-42db6082498c64b8158b8611e7fb4138.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -269,6 +272,7 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
+  <li><a href="#lima-versi" id="toc-lima-versi" class="nav-link" data-scroll-target="#lima-versi">Lima Versi</a></li>
   <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
   <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
@@ -323,35 +327,65 @@ ul.task-list li input[type="checkbox"] {
 <li>Alasan perubahan language dan repertoire.</li>
 <li>Feedback understanding dari sedikitnya satu target.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled" title="Lihat contoh pengisian">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-04.html">Buka contoh fiktif Minggu 4</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
+</section>
+<section id="lima-versi" class="level2">
+<h2 class="anchored" data-anchor-id="lima-versi">Lima Versi</h2>
+<p><strong>Core meaning:</strong> Normalisasi basis data menata data supaya setiap informasi hanya disimpan di satu tempat, sehingga tidak ada data ganda yang bisa saling bertentangan.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Target</th>
+<th>Versi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Friend (beda bidang)</td>
+<td>“Kamu pernah punya catatan keuangan yang nama toko langganannya kamu ketik ulang di setiap baris? Terus tokonya ganti nama, kamu harus edit satu-satu dan ada aja yang kelewat. Normalisasi itu cara merapikan data biar nama toko cukup ditulis sekali di satu tempat, dan baris-baris lain tinggal nunjuk ke situ. Jadi kalau ada yang berubah, benerinnya sekali aja dan nggak ada data yang saling bertentangan.”</td>
+</tr>
+<tr class="even">
+<td>Technical peer</td>
+<td>“Normalisasi mendekomposisi relasi berdasarkan dependensi fungsional untuk menghilangkan redundansi dan anomali insert, update, dan delete. 1NF mensyaratkan atribut atomik. 2NF menghilangkan dependensi parsial terhadap bagian dari candidate key. 3NF menghilangkan dependensi transitif atribut non-key. BCNF mensyaratkan setiap determinan merupakan superkey. Dekomposisi harus lossless-join dan idealnya dependency-preserving. Trade-off-nya, query lebih banyak memerlukan join, sehingga denormalisasi kadang dipertimbangkan untuk beban baca yang berat.”</td>
+</tr>
+<tr class="odd">
+<td>Manager</td>
+<td>“Normalisasi basis data mengurangi risiko data pelanggan atau produk yang tidak konsisten antar laporan, yang bisa menyebabkan keputusan salah dan biaya koreksi manual. Dengan data tersimpan di satu sumber, biaya pemeliharaan turun dan perubahan cukup dilakukan sekali. Jika diabaikan: laporan saling bertentangan, waktu tim habis untuk rekonsiliasi data, dan kepercayaan terhadap data internal menurun. Investasi di awal desain lebih murah daripada memperbaiki data yang sudah kacau.”</td>
+</tr>
+<tr class="even">
+<td>Customer</td>
+<td>“Saat Anda belanja di toko online, alamat Anda dipakai oleh bagian pengiriman, penagihan, dan layanan pelanggan. Kalau Anda pindah rumah dan alamat baru hanya tercatat di satu bagian, paket bisa tetap terkirim ke alamat lama. Dengan penataan data yang rapi, alamat Anda disimpan di satu tempat dan dipakai bersama oleh semua bagian. Jadi Anda cukup memperbarui alamat sekali, dan pesanan sampai ke tempat yang benar.”</td>
+</tr>
+<tr class="odd">
+<td>Public</td>
+<td>“Saat kita mengurus layanan seperti BPJS, bank, atau pendaftaran sekolah, data kita sering dipakai di banyak bagian sekaligus. Kalau alamat kita tersimpan terpisah di tiap bagian, lalu kita pindah rumah, bisa saja satu bagian sudah berubah sementara bagian lain masih alamat lama. Akibatnya surat salah kirim atau layanan tertunda. Normalisasi adalah cara menata data supaya satu informasi hanya disimpan di satu tempat dan dipakai bersama. Hasilnya, data kita lebih akurat dan urusan lebih lancar.”</td>
+</tr>
+</tbody>
+</table>
 </section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<p><strong>Tanggal dan setting:</strong> 14 Oktober 2026. Latihan menerjemahkan satu konsep teknis dari mata kuliah (Normalisasi Basis Data) ke lima ragam bahasa, berdasarkan lembar kerja <code>lk-04</code>. Versi untuk friend saya kirim ke Azka lewat pesan untuk dimintai tanggapan.</p>
+<p><strong>Persons dan relationship:</strong> Azka, sahabat saya dari program studi yang sama. Dalam latihan ini ia berperan sebagai pembaca versi friend.</p>
+<p><strong>Objective dan initial state:</strong> Saya ingin makna inti konsep tetap sama di semua versi, sementara bahasanya berubah sesuai pendengar. Initial state: konsep ini saya pahami dalam jargon teknis, sehingga penjelasan tanpa jargon belum teruji.</p>
 </section>
 <section id="evidence" class="level2">
 <h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
 <div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
+<p><strong>Jenis evidence:</strong> Lima versi tertulis di atas, lembar kerja <code>lk-04</code>, dan umpan balik Azka.</p>
+<p><strong>Umpan balik dari target:</strong> Azka membaca versi friend dan menyampaikan kepada saya bahwa penjelasannya jelas. Ini ringkasan dari ucapannya, bukan kutipan persis, dan ia tidak menyebutkan bagian yang membingungkan. Hanya versi friend yang diuji ke pembaca. Empat versi lain belum diuji ke target sungguhan.</p>
 </div>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Elemen</th>
@@ -361,51 +395,59 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Setiap versi memosisikan pendengar berbeda: sahabat sebagai teman setara, rekan teknis sebagai ahli, manajer sebagai pengambil keputusan, pelanggan sebagai pengguna layanan, dan publik sebagai masyarakat luas.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Tujuan saya konsisten di semua versi: pendengar memahami bahwa satu informasi disimpan di satu tempat. Yang berubah hanya cara membawanya.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Sahabat: analogi catatan keuangan dengan bahasa santai. Rekan teknis: istilah presisi (1NF sampai BCNF, lossless-join). Manajer: biaya, risiko, dan konsekuensi. Pelanggan: contoh alamat pengiriman dengan “Anda”. Publik: contoh layanan umum seperti BPJS dan bank.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Azka menyatakan versi friend jelas, sehingga tidak ada bagian yang saya ubah. Tidak ada fakta baru yang memaksa adaptasi, sehingga belum terlihat adaptasi nyata dari tanggapan target.</td>
 </tr>
 <tr class="odd">
 <td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Tidak ada kesepakatan formal. Hasilnya hanya konfirmasi bahwa versi friend dipahami.</td>
 </tr>
 <tr class="even">
 <td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Hubungan dengan Azka tidak berubah. Ia bersedia membaca dan menanggapi, tetapi tanggapannya singkat dan belum menguji pemahaman secara mendalam.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Alat dan peran AI:</strong> Claude (Anthropic) memandu pengerjaan lewat pilihan singkat, lalu menyusun definisi, daftar jargon, kebenaran inti, kelima versi bahasa, dan alasan perubahan language.</li>
+<li><strong>Prompt atau instruksi penting:</strong> Meminta AI memberi pilihan singkat berdasarkan lembar kerja Bab 04.</li>
+<li><strong>Bagian output yang digunakan, diubah, atau ditolak:</strong>
+<ul>
+<li>Pilihan saya sendiri: konsep (normalisasi basis data), ragam bahasa tersulit (Publik Umum), dan arah refleksi.</li>
+<li>Disusun AI dan saya pakai apa adanya: seluruh lima versi bahasa (termasuk versi customer yang baru ditambahkan).</li>
+<li>Dari saya sendiri: mengirim versi friend ke Azka dan menyampaikan tanggapannya.</li>
+</ul></li>
+<li><strong>Apa yang tetap saya pelajari sebagai manusia:</strong> Saya melihat bahwa penjelasan yang terasa jelas bagi saya belum tentu jelas bagi orang lain, dan satu pembaca belum cukup untuk menguji semua versi.</li>
 </ul>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<p><strong>Feedback yang diterima:</strong> Azka menyampaikan bahwa versi friend jelas dan tidak menyebutkan bagian yang membingungkan. Ini ringkasan dari ucapannya.</p>
+<p><strong>Adaptation/replay:</strong> Karena tanggapan Azka singkat, belum ada perubahan pada versi friend. Replay yang saya rencanakan: meminta Azka mengulang penjelasan dengan kata-katanya sendiri untuk menguji pemahaman, bukan hanya penilaian “jelas”.</p>
+<p><strong>Next practice:</strong> Menguji satu versi lagi (customer atau public) ke target sungguhan dan meminta mereka menjelaskan ulang isinya.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
@@ -416,32 +458,32 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Lima pendengar dibedakan dengan jelas dan masing-masing mendapat register sendiri.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Core meaning konsisten di semua versi, tetapi belum ada ukuran pemahaman target.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Perbedaan gaya jelas antar versi; penggunaan AI dilaporkan jujur.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">2</td>
+<td>Hanya satu target yang memberi feedback dan tanggapannya singkat, sehingga belum ada adaptasi nyata.</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">2</td>
+<td>Tidak ada kesepakatan formal, dan evidence masih ringkasan tanggapan lisan Azka.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total:</strong> 14 / 20</p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>
@@ -870,7 +912,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Muhammad Razka Adhitya</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

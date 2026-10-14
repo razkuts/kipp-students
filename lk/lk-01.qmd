@@ -48,7 +48,8 @@ Setiap peran menuntut repertoar komunikasi tertentu \[116, 129\]. Sering kali, t
 
 *Silakan salin bagian ini ke dalam lembar pengerjaan tugas atau dokumen portofolio Anda.*
 
-**Nama Mahasiswa:** \[Nama Anda / Gunakan Samaran untuk Privasi\] \[350\] **Tanggal Pengerjaan:** \[Tanggal\]
+**Nama Mahasiswa:** \ Muhammad Razka Adhitya \
+**Tanggal Pengerjaan:** \ 9 September 2026 \
 
 ### Bagian A: Peta 5 Domain Kehidupan \[135\]
 
@@ -56,42 +57,42 @@ Lengkapi tabel berikut untuk memetakan peran komunikasi Anda saat ini:
 
 | Domain Kehidupan | Peran yang Saya Ambil | Siapa yang Saya Jumpai | Tanggung Jawab Utama Komunikasi |
 |:-----------------|:-----------------|:-----------------|:-----------------|
-| **1. Diri Sendiri** |  |  |  |
-| **2. Keluarga / Sahabat** |  |  |  |
-| **3. Profesional / Akademik** |  |  |  |
-| **4. Komunitas / Kelompok** |  |  |  |
-| **5. Dunia / Publik** |  |  |  |
+| **1. Diri Sendiri** | Mahasiswa yang Sedang Belajar | Diri sendiri | Menilai pemahaman diri secara jujur terhadap materi kuliah, mengatur emosi saat menghadapi tantangan akademik, dan memberi motivasi ke diri sendiri untuk terus konsisten belajar. |
+| **2. Keluarga / Sahabat** | Pendengar | Sahabat | Mendengarkan cerita dan masalah yang dibagikan sahabat, tanpa buru-buru menghakimi atau memotong pembicaraan. |
+| **3. Profesional / Akademik** | Mahasiswa Akademik | Dosen | Mengumpulkan tugas tepat waktu dan bertanggung jawab atas hasil kerja yang diserahkan. |
+| **4. Komunitas / Kelompok** | Koordinator Divisi Olahraga | Panitia program kerja divisi olahraga | Mengomunikasikan evaluasi dan hal-hal yang perlu ditingkatkan dari setiap program kerja divisi. |
+| **5. Dunia / Publik** | Mahasiswa Peneliti | Responden kuesioner mahasiswa dan dosen pembimbing | Mengumpulkan data penelitian terkait penggunaan aplikasi time management, serta menyampaikan pertanyaan penelitian dengan jelas kepada responden. |
 
 ### Bagian B: Analisis Kontras Dua Peran Utama \[136\]
 
 Pilih dua peran dari tabel di atas yang paling kontras atau menantang (misalnya: Peran A = Anggota Tim Proyek, Peran B = Sahabat Pendengar), lalu uraikan perbedaannya:
 
-| Unsur Komunikasi | Peran A: \[Tulis Nama Peran A\] | Peran B: \[Tulis Nama Peran B\] |
+| Unsur Komunikasi | Peran A: \Koodinator Divisi Olahraga (MPK) | Peran B: \Pendengar Sahabat |
 |:-----------------------|:-----------------------|:-----------------------|
-| **1. Tujuan Tugas & Relasi** \[128\] |  |  |
-| **2. Repertoar Utama** \[129\] |  |  |
-| **3. Pilihan Bahasa & Nada** \[130\] |  |  |
-| **4. Respons yang Harus Dibaca** \[131\] |  |  |
-| **5. Tindakan yang Diharapkan** \[131\] |  |  |
-| **6. Relasi yang Harus Dirawat** \[131\] |  |  |
+| **1. Tujuan Tugas & Relasi** \[128\] | Tercapainya evaluasi program kerja yang jelas dan peningkatan kinerja setiap divisi panitia. | Terjaganya kepercayaan dan kenyamanan sahabat untuk bercerita tanpa merasa dihakimi. |
+| **2. Repertoar Utama** \[129\] | Menyampaikan evaluasi secara langsung, mengidentifikasi kekurangan program kerja, dan mengusulkan perbaikan konkret. | Mendengarkan secara aktif, memberi respons yang menunjukkan empati, dan tidak terburu-buru memberi solusi. |
+| **3. Pilihan Bahasa & Nada** \[130\] | Tegas, terstruktur, berorientasi pada hasil, dan konstruktif. | Hangat, sabar, tidak menghakimi, dan fleksibel mengikuti suasana hati sahabat. |
+| **4. Respons yang Harus Dibaca** \[131\] | Kesiapan panitia menerima kritik, kendala teknis di lapangan, dan kapasitas kerja tiap divisi. | Nada bicara, bahasa tubuh, dan kebutuhan sahabat untuk sekadar didengar atau benar-benar mencari solusi. |
+| **5. Tindakan yang Diharapkan** \[131\] | Panitia menindaklanjuti evaluasi dan memperbaiki pelaksanaan program kerja berikutnya. | Sahabat merasa lega, didengar, dan tidak sendirian menghadapi masalahnya. |
+| **6. Relasi yang Harus Dirawat** \[131\] | Hubungan kerja yang produktif dan saling menghormati antaranggota organisasi. | Persahabatan yang aman secara emosional dan bebas dari rasa dihakimi. |
 
 ### Bagian C: Eksplorasi Kepribadian dan Sasaran Pertumbuhan \[351\]
 
 Jawablah pertanyaan reflektif berikut dengan jujur berdasarkan Template Lampiran B.2 \[351\]:
 
 1.  **Nilai Utama:** Nilai-nilai kemanusiaan apa saja yang paling ingin Anda tampakkan dalam komunikasi Anda sehari-hari? (Contoh: ketulusan, kejujuran, penghargaan, atau keadilan) \[351\]
-    - *Jawaban:*
+    - *Jawaban:* Ketulusan, tanggung jawab, empati, dan kejujuran.
 2.  **Kekuatan Komunikasi:** Kekuatan atau kecenderungan kepribadian apa yang sudah Anda miliki dan membantu komunikasi Anda selama ini? \[351\]
-    - *Jawaban:*
+    - *Jawaban:* Cara berpikir yang sistematis dan terstruktur, serta kemampuan mendengarkan.
 3.  **Pola Hambatan Otomatis:** Pola atau kebiasaan komunikatif apa yang paling sering menghambat Anda saat berada di bawah tekanan atau situasi tidak nyaman? \[351\]
-    - *Jawaban:*
+    - *Jawaban:* Cenderung diam dan menutup diri saat berada di bawah tekanan atau menghadapi masalah.
 4.  **Ketegangan Peran & Kepribadian:** Tuliskan satu situasi spesifik di mana kecenderungan kepribadian otomatis Anda bergesekan dengan tuntutan tanggung jawab peran Anda \[136\] (gunakan pola: *"Saya cenderung \[kepribadian\], tetapi peran saya sebagai \[nama peran\] menuntut saya untuk \[perilaku komunikasi\]"*).
-    - *Jawaban:*
+    - *Jawaban:* Saya cenderung diam dan menutup diri saat menghadapi tekanan atau masalah, tetapi peran saya sebagai Koordinator Divisi Olahraga menuntut saya untuk tetap terbuka menyampaikan kendala dan berkomunikasi aktif dengan panitia meskipun sedang berada di bawah tekanan.
 5.  **Sasaran Pertumbuhan Perilaku Terukur:** Berdasarkan ketegangan di atas, susun satu pernyataan sasaran pertumbuhan perilaku yang spesifik untuk 4-6 minggu ke depan \[109, 351\].
     - *Aturan perumusan:* Jangan menulis sasaran abstrak (seperti "Saya ingin menjadi komunikator hebat") \[109\]. Tulislah sasaran mikro yang nyata, misalnya: *"Ketika seorang teman sedang bercerita, saya akan menahan diri untuk tidak langsung memotong atau memberi solusi selama 3 menit pertama. Saya akan merangkum maknanya dan memvalidasi perasaannya terlebih dahulu."* \[109\]
-    - *Sasaran Saya:*
+    - *Sasaran Saya:* Ketika saya menghadapi masalah atau tekanan dalam kepanitiaan/kerja kelompok, saya akan menahan diri untuk tidak langsung diam atau menarik diri. Sebagai gantinya, saya akan menyampaikan minimal satu kalimat kepada rekan terdekat dalam waktu 24 jam, baik tentang apa yang saya rasakan atau kendala yang saya hadapi, sebelum saya benar-benar menutup diri.
 6.  **Umpan Balik Jujur:** Siapa nama (atau inisial) orang terdekat di sekitar Anda yang dapat Anda mintai umpan balik jujur untuk memantau pertumbuhan perilaku ini? \[351\]
-    - *Jawaban:*
+    - *Jawaban:* Azka
 
 ------------------------------------------------------------------------
 

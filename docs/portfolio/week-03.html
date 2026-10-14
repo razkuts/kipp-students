@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.31">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,10 +13,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -43,10 +46,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7c69b197886ae2a34062761d21e44731.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-42db6082498c64b8158b8611e7fb4138.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -323,35 +326,32 @@ ul.task-list li input[type="checkbox"] {
 <li>Evidence listening dan response.</li>
 <li>Analisis relationship state sebelum dan sesudah.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled" title="Lihat contoh pengisian">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-03.html">Buka contoh fiktif Minggu 3</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
 </section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<p><strong>Tanggal dan setting:</strong> 28 September 2026, latihan “Mendengarkan Tanpa Memperbaiki” berpasangan secara langsung dengan Azka.</p>
+<p><strong>Persons dan relationship:</strong> Azka, sahabat saya. Azka berperan sebagai Pembicara dan saya sebagai Pendengar.</p>
+<p><strong>Objective dan initial state:</strong> Saya ingin hadir penuh dan mendengarkan tanpa langsung memberi solusi. State awal Azka: merasa materi mata kuliah Pemodelan Basis Data sangat sulit dan takut menghadapi ujian. Hubungan kami baik dan saling percaya.</p>
 </section>
 <section id="evidence" class="level2">
 <h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
 <div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
+<p><strong>Jenis evidence:</strong> Catatan percakapan (rekonstruksi dari ingatan) dan lembar kerja <code>lk-03</code>.</p>
+<p><strong>Ditulis pada:</strong> 1 Oktober 2026 <strong>Kejadian:</strong> 28 September 2026.</p>
+<p><strong>Catatan:</strong> Sesi berlangsung lisan sehingga tidak ada rekaman atau tangkapan layar. Catatan ditulis ulang dari ingatan sekitar dua minggu setelahnya, jadi kalimat berupa parafrasa, bukan kutipan persis.</p>
+<p><strong>Potongan percakapan (parafrasa):</strong></p>
+<blockquote class="blockquote">
+<p><strong>Azka:</strong> Menyampaikan bahwa ia kesulitan di Pemodelan Basis Data, materinya sangat sulit. <strong>Saya:</strong> “Jadi kamu merasa materinya susah dan kamu takut menghadapi ujian?” <strong>Saya:</strong> Menanyakan apakah ia ingin didengarkan, dibantu memikirkan pilihan, atau butuh saran. <strong>Azka:</strong> Memilih butuh saran.</p>
+</blockquote>
 </div>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Elemen</th>
@@ -361,51 +361,58 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Saya berperan sebagai Pendengar bagi sahabat. Azka diposisikan sebagai orang yang membutuhkan dukungan, bukan orang yang perlu “diperbaiki”.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Tujuan saya hadir dan memahami. State awal Azka: kesulitan belajar dan takut menghadapi ujian.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Saya memakai parafrasa berbentuk pertanyaan konfirmasi untuk mengecek pemahaman, lalu menebak perasaan (takut) dan kebutuhan (dukungan) secara tentatif.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Saat ditanya kebutuhannya, Azka memilih saran. Ini menunjukkan sahabat tidak selalu hanya ingin didengarkan, sehingga memeriksa kebutuhan lebih dulu berguna.</td>
 </tr>
 <tr class="odd">
 <td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Tidak ada boundary atau repair dalam sesi ini. Kesepakatan yang terbentuk hanya bahwa kebutuhan Azka (saran) teridentifikasi lewat pertanyaan langsung, bukan asumsi saya.</td>
 </tr>
 <tr class="even">
 <td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Sebelum:</strong> Azka cemas soal ujian dan butuh dukungan, hubungan baik. <strong>Sesudah:</strong> Azka menyampaikan ia merasa paling didengarkan saat membutuhkan bantuan dan tidak menandai momen saya terburu-buru memperbaiki. Ini umpan balik lisan, bukan ukuran objektif perubahan hubungan.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Alat dan peran AI:</strong> Claude (Anthropic) memandu pengerjaan lewat pertanyaan, merapikan jawaban singkat saya ke format lembar kerja dan portfolio, serta menyusun draf beberapa kalimat refleksi.</li>
+<li><strong>Prompt atau instruksi penting:</strong> Meminta AI menanyakan satu per satu berdasarkan lembar kerja Bab 03, lalu menyusun hasilnya.</li>
+<li><strong>Bagian output yang digunakan, diubah, atau ditolak:</strong>
+<ul>
+<li>Ditulis sendiri: fakta cerita Azka, parafrasa saya, tebakan perasaan dan kebutuhan, pilihan Azka, umpan balik Azka, dan kebiasaan saya mendengarkan lebih dulu.</li>
+<li>Disusun AI dan saya pakai apa adanya: jawaban Bagian C nomor 1 dan 2 pada <code>lk-03</code>, komitmen 14 hari, dan kalimat pada bagian “Apa yang tetap saya pelajari sebagai manusia” (saya memilihnya dari beberapa opsi yang diusulkan AI).</li>
+</ul></li>
+<li><strong>Pemeriksaan accuracy, privacy, dan authority:</strong> Isi cerita Azka dibatasi pada hal ringan. Catatan ditandai sebagai rekonstruksi dari ingatan.</li>
 </ul>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<p><strong>Feedback yang diterima:</strong> Azka menyampaikan secara lisan bahwa ia merasa paling didengarkan saat ia membutuhkan bantuan, dan tidak menandai momen saya terburu-buru memperbaiki. Ini parafrase dari ingatan saya.</p>
+<p><strong>Adaptation/replay:</strong> Saya akan menambahkan pertanyaan terbuka dan memeriksa kebutuhan lawan bicara lebih awal.</p>
+<p><strong>Next practice:</strong> Dalam 14 hari ke depan, setiap kali sahabat bercerita tentang masalahnya, saya mendengarkan tanpa memotong. Jika bingung harus merespons apa, saya menyampaikan dengan jujur bahwa saya bingung dan bertanya apakah ia ingin sekadar didengarkan atau dicarikan solusi.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
@@ -416,32 +423,32 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Peran Pendengar dan posisi Azka jelas, analisis karakter masih sederhana.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Tujuan dan state awal Azka teridentifikasi, tapi tidak ada ukuran sebelum-sesudah yang terukur.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Parafrasa dan tebakan tentatif dipakai, belum ada pertanyaan terbuka tercatat.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Kebutuhan Azka dicek langsung dan jawabannya diterima apa adanya.</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">2</td>
+<td>Tidak ada boundary atau repair, evidence hanya catatan refleksi dan umpan balik lisan.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total:</strong> 14 / 20</p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>
@@ -870,7 +877,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Muhammad Razka Adhitya</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
