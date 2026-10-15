@@ -1,25 +1,61 @@
----
-title: "UTS Performance Evidence Package"
+﻿---
+title: "Portfolio Minggu 8 — UTS KIPP"
 week: 8
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
-description: "Integrated performance Target–Attention–Interest."
+description: "Paper MBTI/PASK dan lima laporan chatbox UTS (Sesi 1, 2a, 2b, 3a, 3b)."
 categories: [Assessment, UTS]
 ---
 
-## Kompetensi target
+## Identitas
 
-Mengintegrasikan person recognition, state recognition, repertoire, language, response, dan adaptation.
+| Item | Isi |
+|---|---|
+| Nama | Muhammad Razka Adhitya |
+| NIM | 18225053 |
+| Kelas | K-01 |
+| Periode pelaksanaan | 15 Oktober 2026 (sesi 1 sekitar 02.12 WIB sampai sesi 3b sekitar 04.50 WIB) |
+| Versi bank/paket | Bank 2.0 / paket individual 2.0 |
+| Modalitas | Teks, diketik langsung |
+| Status pengumpulan | Belum diunggah ke portal (diperbarui setelah unggah) |
 
-## Evidence wajib
+## Berkas UTS
 
-- Performance card dan initial state.
-- Rekaman/transcript serta observer sheet.
-- Feedback, replay, evidence improvement, dan reflection.
+| Komponen | Berkas | Target / catatan |
+|---|---|---|
+| Paper MBTI/PASK (10%) | [paper.qmd](UTS/paper.qmd) | Kerangka mengikuti template dosen |
+| Sesi 1 (18%) | [hasil_1_18225053.qmd](UTS/hasil_1_18225053.qmd) | Dimas K1-04 (pembanding, diri); transkrip U001–U033; tujuan tercapai sebagian |
+| Sesi 2a (18%) | [hasil_2a_18225053.qmd](UTS/hasil_2a_18225053.qmd) | Elsa K2-05; U001–U024; tercapai sebagian |
+| Sesi 2b (18%) | [hasil_2b_18225053.qmd](UTS/hasil_2b_18225053.qmd) | Ali K2-01; U001–U027; tercapai sebagian |
+| Sesi 3a (18%) | [hasil_3a_18225053.qmd](UTS/hasil_3a_18225053.qmd) | Budi K3-02; U001–U019; tercapai dalam simulasi |
+| Sesi 3b (18%) | [hasil_3b_18225053.qmd](UTS/hasil_3b_18225053.qmd) | Ali K3-01; U001–U017; tercapai dalam simulasi |
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 8](../examples/week-08.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+{{< include "../includes/uts-penilaian.md" >}}
 
-{{< include ../includes/evidence-template.md >}}
+## Rekap nilai
+
+| Komponen | Penilaian diri | Usulan AI (belum dimoderasi) | Nilai resmi |
+|---|---|---|---|
+| Sesi 1 | — | 70,83 | — |
+| Sesi 2a | — | 83,33 | — |
+| Sesi 2b | — | 91,67 | — |
+| Sesi 3a | — | 83,33 | — |
+| Sesi 3b | — | 87,50 | — |
+| Paper | — | — | — |
+
+Nilai akhir UTS resmi: Belum dihitung.
+
+## Refleksi lintas sesi
+
+Refleksi ini hanya bersumber dari ucapan saya sendiri di dalam laporan.
+
+- **Terlalu langsung dan menganalisis kurang dalam.** Di Sesi 1 saya mengaku "gw langsung to the point ... seolah gw itu diatas dia" (U022) dan "gw kurang bisa menganalisis keadaan orang" (U026). Pesan ke Dimas (U018) menjadi bahan evaluasinya.
+- **Menyimpulkan terlalu cepat.** Di Sesi 2a saya menyadari "gw terlalu cepet nyimpulin" (U019) dan bahwa pesan saya "bisa bikin orang ngerasa ditagih" (U022).
+- **Tebakan yang terbawa antar sesi.** Di Sesi 2b tebakan profil dari 2a saya bawa dengan keyakinan sekitar 40% (U005), pesan pertama belum memuat tenggat (U007), dan di U017 saya mengaku "gw agak maksa" dan janji saya belum pasti.
+- **Ketepatan ucapan.** Di Sesi 3a saya mengoreksi diri "saya salah ngomong" ("ga rugi apa2", "satu dua jam"; U011) dan mengakui "belum tau pasti harganya" (U007).
+- **Klaim yang harus diverifikasi.** Di Sesi 3b saya menyebut "belum AI" (U006), mengoreksi "gampang" (U008→U009), menyatakan "ini salah saya" (U013), dan lupa mengajari staf (U016).
+
+## Catatan penggunaan AI
+
+Seluruh jawaban sesi saya ketik sendiri. Laporan dihasilkan oleh chatbox dan saya konfirmasi pada Tahap G. Halaman minggu ke-8 ini disiapkan dengan bantuan Claude berdasarkan isi laporan tersebut.

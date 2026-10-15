@@ -1,0 +1,645 @@
+---
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 3a — Kasus 3"
+author: "Muhammad Razka Adhitya — 18225053"
+lang: id
+status: "Siap dinilai"
+format:
+  html:
+    toc: true
+execute:
+  eval: false
+---
+
+# A) Identitas
+
+| Elemen | Keterangan |
+|---|---|
+| Nama mahasiswa | Muhammad Razka Adhitya |
+| NIM | 18225053 (data penugasan; dikonfirmasi mahasiswa pada U002 "yap benar"; bukan verifikasi identitas) |
+| Kelas dan tanggal | K-01; 15 Oktober 2026 (diajukan AI pada AI001 dan dikonfirmasi mahasiswa pada U002). Penanda waktu sistem pada pesan-pesan sesi menunjukkan 15 Oktober 2026, sekitar pukul 04.26–04.36 WIB |
+| Nomor/judul kasus | Sesi 3a; Kasus 3 — Menawarkan solusi TI dan AI |
+| Nama dan ID target | Budi (K3-02) |
+| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| Modalitas | Teks (diketik langsung oleh mahasiswa; bukan transkripsi suara) |
+| Kasus nyata/fiktif | Fiktif/simulasi: skenario customer yang disediakan kuliah, dengan tokoh Budi yang diperankan AI. Tidak ada data pelanggan nyata. Peristiwa uji ulang (Rabu minggu pertama) bersifat hipotetis |
+| Kelengkapan transkrip | Lengkap dari U001 sampai U019 (konfirmasi) dan AI001 sampai AI018. Catatan: (1) pemeriksaan isi paket oleh AI sebelum AI001 (ekstraksi ZIP, membaca PENUGASAN.md, prompt_umum.md, dan profil_komunikan.md) berupa pemanggilan alat dan tidak tampil sebagai pesan percakapan; profil Budi tidak ditampilkan kepada mahasiswa sebelum AI018; (2) pesan pembuatan laporan ini tidak dimasukkan karena merupakan artefak final; (3) sesi dimulai baru, tokoh dan kepercayaan Elsa dan Ali tidak dibawa oleh AI ke Budi; (4) hitungan giliran yang disebut AI di AI012, AI013, AI014, AI017, dan AI018 ("8 giliran", "9 giliran", "4 giliran uji ulang") tidak persis sama dengan transkrip: giliran mahasiswa pada simulasi adalah U004–U013 (10 giliran) dan pada uji ulang U015–U017 (3 giliran); keduanya tetap dalam kisaran panduan 8–12 dan 3–5 |
+
+# B) Kasus dan Tujuan
+
+## Kasus dan tujuan tindakan
+
+**Brief kasus:** customer menangani pertanyaan pelanggan yang berulang dan pesanan yang tercecer dengan tenaga terbatas. Ia belum yakin perlu AI. Mahasiswa bertugas menggali kebutuhan dan menawarkan solusi TI/AI yang sesuai, dengan sasaran keputusan atau uji coba yang konkret (AI002). Pada prompt umum juga ditetapkan bahwa solusi AI tidak didorong bila solusi sederhana memadai.
+
+**Tujuan tindakan (laporan mahasiswa, U003):** Budi mau mencoba uji coba kecil lebih dulu, misalnya chatbot untuk menjawab pertanyaan yang sering ditanya pelanggan selama 2 minggu.
+
+**Indikator keberhasilan menurut mahasiswa (U003):** Budi setuju uji cobanya; ada jadwal mulai; Budi tahu apa yang akan diukur (misalnya berapa pertanyaan yang terjawab otomatis, tidak ada pesanan yang tercecer lagi).
+
+## Profil awal komunikator
+
+Komunikator adalah mahasiswa. Isi berikut dari laporan diri mahasiswa dan interpretasi AI, bukan diagnosis.
+
+| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
+|---|---|---|---|
+| SWOT subjektif | Kekuatan yang dilaporkan: bertanya dan menggali dulu sebelum menawarkan (U003); menyusun urutan dari kenalan, gali masalah, tanya keraguan, solusi sederhana, uji coba kecil (U003). Kelemahan yang dilaporkan di akhir sesi: mengucapkan sesuatu yang belum dicek (U018). Peluang: customer terbuka bila diperlakukan hormat. Ancaman: customer belum yakin perlu AI | U003, U018 | Sementara (laporan diri; kelemahan disampaikan setelah simulasi) |
+| Attitude | Tidak memaksa perubahan: "saya ga maksa harus berubah kok" (U004); "ga ada yg salah pak, kalo udah jalan bertahun2 berarti emang cocok buat bapak" (U005) | U004, U005 | Sementara |
+| Knowledge | Dugaan tentang customer: ragu AI ribet, mahal, atau tidak cocok; belum tahu AI bisa membantu apa saja untuk usaha kecil (U003). Pengetahuan solusi yang dipakai: balasan cepat WhatsApp Business dan Google Sheets (U007) | U003, U007 | Rendah–sedang (laporan diri) |
+| Skill | Rencana: kenalan dan tanya usahanya, gali masalah, tanya keraguan, jelaskan solusi sederhana dengan contoh konkret tanpa istilah ribet, tawarkan uji coba kecil agar customer tidak merasa harus langsung berkomitmen (U003) | U003 | Rencana |
+| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan; tidak ada diagnosis | — | — |
+| Karakter, peran, kultur/ko-kultur | Berperan sebagai konsultan/penawar solusi di hadapan customer; memakai register sopan "saya/pak" kepada Budi (U004–U013), berbeda dari register santai kepada AI | U004–U013 | Laporan diri dan pengamatan AI |
+
+## Dugaan awal profil target dan rencana
+
+Dugaan dicatat sebelum profil Budi diungkapkan (Tahap F) dan tidak diubah sesudahnya. Revisi mahasiswa setelah simulasi dicatat terpisah.
+
+| Jenis | Isi | Sumber |
+|---|---|---|
+| Fakta dari brief | Pertanyaan pelanggan berulang, pesanan tercecer, tenaga terbatas, Budi belum yakin perlu AI | U003 |
+| Dugaan awal mahasiswa tentang customer | Attitude: mungkin ragu AI ribet, mahal, atau tidak cocok untuk usahanya. Knowledge: mungkin belum tahu AI bisa membantu apa saja untuk usaha kecil | U003 |
+| Pertanyaan validasi (mahasiswa) | "selama ini pertanyaan pelanggan sama pesanan dicatet pake apa?", "yg bikin ragu soal AI apa?", "pernah coba pake tools apa sebelumnya?" | U003 |
+| Revisi mahasiswa setelah simulasi (Tahap D, sebelum pengungkapan profil) | Terbukti: Attitude, ragu soal biaya dan takut sistem error saat ramai. Meleset: dugaan Budi ragu karena AI ribet atau tidak paham AI; Budi tidak bermasalah dengan teknologinya, tetapi butuh kejelasan alur, tanggung jawab, ukuran, dan tanda berhenti. Revisi: hambatan lebih ke Attitude yang hati-hati dan butuh bukti, bukan Knowledge tentang AI | U014 |
+
+| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
+|---|---|---|---|---|
+| Target | Awal: Budi belum yakin perlu AI. Target: uji coba kecil 2 minggu dengan jadwal dan ukuran (U003) | A: dugaan ragu biaya dan AI ribet; K: belum tahu AI bisa membantu apa | Kenalan dan tanya soal usahanya (U003) | Budi bercerita tentang usahanya (AI004) |
+| Attention | Budi perlu bersedia menanggapi tanpa merasa didorong. Interpretasi AI | A | "saya ga maksa harus berubah kok" (U004) | Budi menjawab dan membuka proses kerjanya (AI004) |
+| Interest | Budi perlu merasa masalahnya dipahami. Interpretasi AI | A, K | Gali pertanyaan yang paling sering dan cerita pesanan tercecer, jumlah orang yang mengurus (U003) | Budi menyebut masalah dan menanyakan usulan (AI005) |
+| Desire | Budi perlu melihat manfaat yang masuk akal dan keraguannya dijawab. Interpretasi AI | A, K | Tanya keraguan soal AI; jelaskan solusi simpel dengan contoh konkret (U003) | Budi mengungkap keraguan dan mau mendengar alur (AI006–AI008) |
+| Action | Kesepakatan uji coba kecil, jadwal, ukuran, dan tanggung jawab | S | Tawarkan uji coba kecil agar tidak merasa harus langsung berkomitmen (U003) | Budi menyatakan setuju dan menentukan jadwal (AI010–AI012) |
+
+# C) Skrip Percakapan
+
+**Transkrip aktual, bukan dialog karangan.** Pesan dikutip apa adanya; tidak ada bagian yang dipotong. Tahap pada tiap pasangan mengikuti isi giliran mahasiswa. Pada Tahap C dan E pesan AI diucapkan sebagai tokoh Budi (fiktif); pada tahap lain AI berperan sebagai fasilitator.
+
+**U001** — *Tahap A: aktivasi*
+
+> [lampiran: kasus_3a_18225053.zip] lanjut 3a
+
+**AI001** — *Tahap A: inventarisasi paket dan permintaan identifikasi*
+
+> Sesi 3a sudah aktif. Paketnya terbaca, dan sesi ini dimulai dari awal, tanpa membawa tokoh dari sesi sebelumnya.
+>
+> **▶ TAHAP A: Identifikasi**
+>
+> Ini data dari penugasan paket:
+> - Nama: Muhammad Razka Adhitya
+> - NIM: 18225053
+> - Sesi: 3a (urutan 4 dari 5), Kasus 3, yaitu menawarkan solusi TI dan AI
+> - Komunikan: **Budi (K3-02)**, pengelola usaha sebagai customer
+>
+> Data ini hanya penugasan tertulis, bukan verifikasi identitas. Tolong konfirmasi atau koreksi:
+> 1. Apakah nama dan NIM di atas benar?
+> 2. Kelasnya masih K-01 dan tanggalnya 15 Oktober 2026? Kemarin kamu bilang 14 Oktober.
+> 3. Modalitasnya masih teks saja?
+
+**U002** — *Tahap A: identifikasi*
+
+> yap benar
+
+**AI002** — *Tahap A → B: konfirmasi data, brief kasus, dan pertanyaan tujuan, dugaan, dan rencana*
+
+> **▶ TAHAP B: Kasus dan tujuan**
+>
+> Data tercatat: Muhammad Razka Adhitya, NIM 18225053, kelas K-01, 15 Oktober 2026, teks.
+>
+> **Brief Kasus 3: Menawarkan solusi TI dan AI**
+> Kamu berperan sebagai komunikator, dan customer-nya adalah **Budi**, pengelola usaha. Usahanya menangani pertanyaan pelanggan yang berulang dan pesanan yang tercecer, dengan tenaga yang terbatas. Budi belum yakin perlu AI. Tugasmu menggali kebutuhannya, lalu menawarkan solusi TI/AI yang sesuai, dengan sasaran keputusan atau uji coba yang konkret. Kasus ini fiktif, dan kamu tidak perlu memakai data pelanggan nyata.
+>
+> Sebelum simulasi, tolong jawab tiga hal:
+> 1. **Tujuan:** respons akhir apa yang kamu harapkan dari Budi, dan apa indikator bahwa tujuan itu tercapai?
+> 2. **Dugaan awal tentang Budi:** dari brief ini, kamu menduga hambatannya ada di Attitude, Knowledge, atau Skill? Pisahkan mana yang kamu ketahui dan mana yang masih dugaan. Pertanyaan apa yang ingin kamu pakai untuk memvalidasinya?
+> 3. **Rencana awal:** urutan langkah dan repertoar komunikasimu, misalnya apa yang kamu tanyakan atau jelaskan dulu dan apa yang kamu tawarkan di akhir.
+>
+> Catatan: dugaanmu dari Sesi 2a dan 2b tidak otomatis berlaku untuk Budi, jadi nilai ulang dari brief ini. Jawabanmu kusimpan sebelum simulasi, dan profil Budi baru dibuka di Tahap F.
+
+**U003** — *Tahap B: tujuan, dugaan awal, dan rencana*
+
+> 1. tujuan: budi mau nyoba uji coba kecil dulu, misalnya chatbot buat jawab pertanyaan yg sering ditanya pelanggan selama 2 minggu. indikatornya budi setuju uji cobanya, ada jadwal mulai, dan dia tau apa yg bakal diukur (misal berapa pertanyaan yg kejawab otomatis, pesanan ga ada yg kececer lagi)
+>
+> 2. dugaan awal:
+> - yg gw tau dari brief: pertanyaan pelanggan berulang, pesanan kececer, tenaga terbatas, budi belum yakin perlu AI
+> - dugaan gw: attitude, mungkin dia ragu AI itu ribet, mahal, atau ga cocok buat usaha dia. bisa juga knowledge, dia blm tau AI bisa bantu apa aja buat usaha kecil
+> - pertanyaan buat validasi: "selama ini pertanyaan pelanggan sama pesanan dicatet pake apa?", "yg bikin ragu soal AI apa?", "pernah coba pake tools apa sebelumnya?"
+>
+> 3. rencana awal:
+> - kenalan dan nanya soal usahanya dulu
+> - gali masalahnya, pertanyaan apa yg paling sering, pesanan kececer gimana ceritanya, berapa orang yg ngurus
+> - tanya keraguan dia soal AI
+> - jelasin solusi yg simpel sesuai masalahnya, kasih contoh konkret, ga pake istilah ribet
+> - di akhir nawarin uji coba kecil dulu, biar dia ga ngerasa harus langsung komit
+
+**AI003** — *Tahap B → C: pencatatan rencana dan pembuka simulasi (Budi)*
+
+> **▶ TAHAP C: Simulasi awal**
+>
+> Rencana dan dugaanmu sudah kucatat. Sekarang kamu berbicara langsung dengan Budi. Mulai dari pesan pertamamu, lalu kita lanjut sekitar 8–12 giliran. Aku hanya akan memerankan Budi, jadi aku tidak akan memberi saran atau skrip.
+>
+> ---
+>
+> **Budi** (pengelola usaha): "Cara sekarang sudah jelas. Mengapa harus berubah?"
+
+**U004** — *Tahap C: simulasi awal*
+
+> halo pak budi, saya razka. iya pak, saya ga maksa harus berubah kok. saya cuma mau ngerti dulu gimana cara kerja usaha bapak sekarang
+>
+> boleh cerita pak, biasanya pertanyaan pelanggan sama pesanan itu masuknya lewat mana dan siapa yg ngurus?
+
+**AI004** — *Tahap C: simulasi awal (Budi)*
+
+> **Budi:** "Ya, terima kasih sudah tidak langsung menawarkan macam-macam. Pesanan dan pertanyaan masuk lewat WhatsApp usaha dan kadang lewat telepon. Yang mengurus saya sendiri dan dua staf, Sari dan Doni, bergantian. Pesanan kami catat di buku besar, lalu kadang difoto dan dikirim ke grup. Sudah bertahun-tahun begini dan jalan. Memangnya Anda melihat ada yang salah dengan cara itu?"
+
+**U005** — *Tahap C: simulasi awal*
+
+> ga ada yg salah pak, kalo udah jalan bertahun2 berarti emang cocok buat bapak
+>
+> cuma saya mau nanya aja pak, pernah ga ada pesanan yg kelewat atau ketuker, misalnya udah dicatet di buku tapi ga kebaca sama sari atau doni? terus pertanyaan pelanggan yg paling sering ditanya itu biasanya soal apa pak?
+
+**AI005** — *Tahap C: simulasi awal (Budi)*
+
+> **Budi:** "Pernah, tapi tidak sering. Biasanya kalau sedang ramai. Pesanan masuk lewat WhatsApp, saya catat di buku, lalu fotonya terlambat masuk ke grup. Sekali dua kali Doni mengirim barang yang salah ukuran karena catatan saya kurang jelas. Itu salah prosedur, bukan salah caranya. Pertanyaan pelanggan hampir semuanya sama: harga, stok masih ada atau tidak, ongkos kirim, dan 'pesanan saya sudah sampai mana?'. Hal-hal itu kami jawab satu per satu, jadi lumayan memakan waktu. Anda sendiri sebenarnya mau mengusulkan apa?"
+
+**U006** — *Tahap C: simulasi awal*
+
+> oke pak makasih udah cerita. jadi dari yg bapak bilang ada dua hal ya: pertanyaan yg sama dijawab satu2 jadi makan waktu, sama pesanan kadang kelewat pas lagi rame
+>
+> usulan saya simpel aja pak, ga harus ganti semua. pertama, pertanyaan kayak harga, stok, ongkir bisa dijawab otomatis di whatsapp pake template atau chatbot sederhana. jadi sari sama doni ga perlu ngetik ulang terus. kedua, pesanan dicatet di satu tempat yg bisa diliat bareng, misalnya spreadsheet atau google form, jadi ga perlu nunggu foto buku masuk grup
+>
+> tapi sebelum itu saya mau tanya pak, kira2 yg bikin bapak ragu kalo pake teknologi kayak gini apa?
+
+**AI006** — *Tahap C: simulasi awal (Budi)*
+
+> **Budi:** "Ringkasan Anda tepat, dan Anda tidak langsung memaksa. Itu saya hargai.
+>
+> Soal keraguan, ada dua. Pertama biaya. Saya tidak mau bayar langganan bulanan untuk sesuatu yang belum tentu terpakai. Kedua, kalau sistem baru itu bermasalah di tengah hari yang ramai, pelanggan tetap menunggu dan saya yang disalahkan. Prosedur lama mungkin merepotkan, tapi saya tahu persis di mana letak masalahnya.
+>
+> Usulan Anda terdengar sederhana, tapi 'sederhana' itu tolok ukurnya apa? Berapa kira-kira biayanya, dan apa yang terjadi kalau tidak berjalan?"
+
+**U007** — *Tahap C: simulasi awal*
+
+> wajar banget pak keraguannya
+>
+> soal biaya, buat awal bisa gratis pak. whatsapp business itu ada fitur balasan cepat sama katalog yg gratis, jadi harga sama stok bisa dikirim pake template. pencatatan pesanan juga bisa pake google sheets yg gratis. kalo nanti mau chatbot yg lebih canggih baru ada biaya langganan, tapi itu belakangan aja kalo yg gratis udah kebukti kepake. jujur saya belum tau pasti harganya, jadi saya ga mau janjiin angka dulu
+>
+> soal kalo bermasalah, buku besarnya tetep dipake pak, ga dibuang. jadi selama uji coba sistem barunya jalan bareng sama cara lama. kalo ada apa2 pas lagi rame, tinggal balik ke cara lama, pelanggan ga kena dampaknya
+>
+> "sederhana" maksud saya: sari sama doni cukup belajar sekitar satu dua jam, ga perlu install aplikasi baru selain yg udah ada di hp
+
+**AI007** — *Tahap C: simulasi awal (Budi)*
+
+> **Budi:** "Saya lebih percaya orang yang bilang 'belum tahu pasti harganya' daripada yang langsung menyebut angka. Soal buku besar tetap dipakai, itu menenangkan.
+>
+> Tapi ada yang belum jelas. Kalau dua cara jalan bersamaan, pesanan dicatat dua kali, di buku dan di spreadsheet. Staf saya sudah kewalahan saat ramai, jadi itu tambahan kerja. Lalu 'satu dua jam' belajar itu dari mana? Saya mau tahu dasarnya, bukan sekadar perkiraan.
+>
+> Coba jelaskan satu alur pesanan dari awal sampai selesai dengan cara baru itu: siapa mencatat apa, di mana, dan kapan buku besar dipakai."
+
+**U008** — *Tahap C: simulasi awal*
+
+> bener pak, kalo dicatet dua kali malah nambah kerja. jadi gini aja pak:
+>
+> alurnya:
+> 1. pelanggan chat di whatsapp, nanya harga/stok. sari atau doni bales pake balasan cepat, tinggal pilih template
+> 2. pelanggan mesen, yg pegang hp langsung isi di google sheets di hp: nama, barang, ukuran, alamat, status. ini gantiin foto buku ke grup, jadi semua langsung bisa liat
+> 3. yg packing (misal doni) liat sheets, kirim barang, ubah status jadi "dikirim"
+> 4. kalo pelanggan nanya pesanannya sampe mana, tinggal cek kolom status
+>
+> buku besarnya dipake cuma kalo lagi rame banget dan ga sempet buka sheets, atau sheets-nya error. jadi bukan dobel, tapi cadangan aja
+>
+> soal satu dua jam, jujur itu perkiraan saya aja pak, belum ada dasarnya. mending gini, saya coba ajarin sari sama doni langsung, kita liat butuh berapa lama beneran. kalo ternyata ribet, kita tau dari awal sebelum bapak keluar biaya atau waktu lebih
+
+**AI008** — *Tahap C: simulasi awal (Budi)*
+
+> **Budi:** "Alurnya jelas, urutannya masuk akal, dan Anda mengakui bagian yang belum ada dasarnya. Itu membuat saya lebih tenang. Saya juga lebih suka dicoba langsung dengan Sari dan Doni daripada hanya dijelaskan.
+>
+> Satu hal lagi. Kalau saat ramai pesanan hanya masuk buku, nanti siapa yang memindahkannya ke spreadsheet, dan kapan? Kalau tidak ada yang bertanggung jawab, datanya bolong dan spreadsheet itu tidak bisa dipercaya. Kalau begitu hasilnya sama saja dengan sekarang."
+
+**U009** — *Tahap C: simulasi awal*
+
+> bener pak, harus ada yg pegang. usul saya gini:
+>
+> yg nyatet di buku pas rame, dia juga yg mindahin ke sheets. waktunya pas rame udah reda atau paling lambat sebelum tutup toko hari itu. jadi tiap akhir hari sheets-nya udah lengkap
+>
+> biar gampang dicek, di buku dikasih tanda centang kalo pesanannya udah dipindah ke sheets. bapak cukup liat buku sebelum tutup, kalo ada yg belum dicentang berarti belum dipindah
+>
+> tapi siapa yg paling cocok pegang itu, sari atau doni, bapak yg lebih tau pak. menurut bapak gimana?
+
+**AI009** — *Tahap C: simulasi awal (Budi)*
+
+> **Budi:** "Pembagian tanggung jawabnya jelas, dan tanda centang itu cara yang bisa saya periksa sendiri sebelum tutup. Saya suka itu.
+>
+> Kalau soal siapa, rapi dan telitinya Sari, tapi dia sering memegang telepon pelanggan. Doni cepat, tapi kadang catatannya kurang lengkap, seperti yang tadi saya bilang soal ukuran. Jadi aturannya begini: siapa pun yang mencatat di buku yang memindahkan, dan saya yang memeriksa centangnya setiap sore. Jangan saya yang menunjuk satu orang saja.
+>
+> Sekarang yang masih saya tunggu: kalau saya setuju mencoba, mencobanya berapa lama? Apa ukurannya bahwa ini berhasil, dan apa tanda bahwa kita berhenti dan kembali ke cara lama?"
+
+**U010** — *Tahap C: simulasi awal*
+
+> oke pak, aturannya kayak gitu aja, yg nyatet yg mindahin, bapak yg cek centang tiap sore
+>
+> usul saya coba 2 minggu pak, biar kena hari rame sama hari sepi
+>
+> ukuran berhasilnya:
+> - pesanan yg salah kirim atau kelewat berkurang dibanding biasanya
+> - sari sama doni ngerasa lebih cepet jawab pertanyaan harga, stok, ongkir pake balasan cepat
+> - sheets-nya lengkap tiap sore, ga ada centang yg bolong
+>
+> tanda berhenti:
+> - kalo lebih dari 2-3 hari sheets-nya ga lengkap karena kerepotan
+> - kalo sari atau doni ngerasa malah nambah kerja dan pelanggan jadi lebih lama nunggu
+> - kalo ada pesanan yg salah gara2 sistem baru
+>
+> kalo kena salah satu itu, kita balik ke cara lama, bapak ga rugi apa2 karena biayanya gratis
+>
+> gimana pak, mau dicoba? kalo setuju saya bisa dateng ngajarin sari sama doni, kira2 kapan bapak bisa?
+
+**AI010** — *Tahap C: simulasi awal (Budi)*
+
+> **Budi:** "Dua minggu cukup, ada hari ramai dan hari sepi. Tanda berhentinya juga jelas, dan itu yang paling penting buat saya. Kalau memang begitu, saya mau mencoba.
+>
+> Dua catatan. Pertama, 'tidak rugi apa-apa' kurang tepat. Uangnya memang tidak keluar, tapi waktu Sari dan Doni belajar itu tetap ongkos buat saya. Jangan bilang tidak ada ruginya.
+>
+> Kedua, 'berkurang dibanding biasanya' itu angka pembandingnya mana? Saya tidak pernah menghitung berapa pesanan yang salah atau kelewat. Kalau tidak ada angka awal, dua minggu lagi kita cuma saling merasa-rasa.
+>
+> Soal jadwal, hari Senin depan sekitar jam dua siang biasanya sepi, jadi cocok. Bagaimana Anda mau mengatasi angka awal itu, dan apa yang Anda siapkan sebelum Senin?"
+
+**U011** — *Tahap C: simulasi awal*
+
+> bener pak, saya salah ngomong. waktu sari sama doni belajar emang ongkos juga, jadi maksudnya biaya uangnya ga ada, tapi tetep ada waktu yg kepake
+>
+> soal angka awal, gimana kalo dari sekarang sampe senin bapak atau sari catet aja di buku tiap ada pesanan yg salah atau kelewat, sama kira2 berapa kali sehari jawab pertanyaan harga/stok/ongkir. ga usah ribet, turus aja. jadi pas uji coba kita punya pembanding walaupun cuma beberapa hari
+>
+> yg saya siapin sebelum senin:
+> - google sheets yg udah jadi kolomnya: nama, barang, ukuran, alamat, status
+> - template balasan cepat buat harga, stok, ongkir, sama cek status pesanan. nanti bapak cek dulu harganya bener atau ngga
+> - catatan langkah2 singkat buat sari sama doni
+>
+> oh iya pak, daftar harga sama stok terbaru boleh saya minta sebelum senin? biar templatenya pas
+
+**AI011** — *Tahap C: simulasi awal (Budi)*
+
+> **Budi:** "Ya, itu cara yang adil. Turus kasar saja sudah cukup, dan itu bisa saya kerjakan sendiri sampai Senin. Saya juga lebih tenang karena Anda mengoreksi ucapan sendiri tadi.
+>
+> Daftar harga dan stok saya siapkan, saya kirim paling lambat Sabtu supaya Anda masih sempat membuat template. Harganya saya yang periksa, jadi tidak ada yang salah tercantum di depan pelanggan.
+>
+> Sebelum kita tutup, tolong rangkum kesepakatannya dalam satu pesan, supaya saya dan Anda memegang hal yang sama: apa yang dicoba, berapa lama, siapa mengerjakan apa, kapan mulai, dan apa tanda berhentinya."
+
+**U012** — *Tahap C: simulasi awal (rangkuman kesepakatan)*
+
+> siap pak, rangkumannya:
+>
+> **yg dicoba:** balasan cepat whatsapp buat harga, stok, ongkir, cek status pesanan. pencatatan pesanan di google sheets, buku besar jadi cadangan pas rame
+>
+> **berapa lama:** 2 minggu, mulai senin depan
+>
+> **siapa ngerjain apa:**
+> - bapak: turus pesanan salah/kelewat dan pertanyaan berulang sampe senin, kirim daftar harga dan stok paling lambat sabtu, cek harga di template, cek centang buku tiap sore
+> - saya: siapin sheets, template balasan cepat, dan catatan langkah, terus ngajarin sari dan doni senin jam 2
+> - sari dan doni: bales pake template, catet pesanan di sheets. yg nyatet di buku pas rame, dia yg mindahin ke sheets sebelum tutup dan kasih centang
+>
+> **ukuran berhasil:** pesanan salah/kelewat berkurang dibanding turus awal, jawab pertanyaan lebih cepet, sheets lengkap tiap sore
+>
+> **tanda berhenti:** sheets ga lengkap lebih dari 2-3 hari, sari/doni ngerasa nambah kerja dan pelanggan nunggu lebih lama, atau ada pesanan salah gara2 sistem baru. kalo kena, balik ke cara lama
+>
+> ada yg kurang pak?
+
+**AI012** — *Tahap C: simulasi awal (Budi)*
+
+> **Budi:** "Rangkuman Anda sesuai dengan yang kita bicarakan. Saya setuju, kita mulai Senin dan saya pegang bagian saya: turus, daftar harga paling lambat Sabtu, dan centang tiap sore.
+>
+> Satu hal kecil yang belum ada: kalau di tengah dua minggu itu ada masalah, saya harus memberi kabar ke siapa dan lewat apa? Dan Anda memeriksa hasilnya kapan, hanya di akhir atau ada pengecekan di tengah?"
+>
+> ---
+>
+> **▶ TAHAP C selesai.** Kamu sudah melewati 8 giliran simulasi dan Budi sudah menyatakan setuju mencoba. Pertanyaan terakhir dari Budi itu bagian dari simulasi. Kamu bisa menjawabnya sebagai giliran terakhir, atau kita langsung lanjut ke **Tahap D (evaluasi sementara)**.
+>
+> Pilih salah satu: jawab Budi dulu, atau ketik "lanjut D".
+
+**U013** — *Tahap C: simulasi awal (giliran terakhir)*
+
+> kalo ada masalah langsung chat saya aja pak lewat whatsapp, kapan aja. kalo darurat pas lagi rame, telpon aja
+>
+> pengecekannya dua kali pak: tengah, hari jumat minggu pertama, saya dateng atau call liat sheets sama turusnya, kalo ada yg perlu diubah kita ubah. terus akhir, hari jumat minggu kedua, kita bandingin sama turus awal dan putusin lanjut atau balik ke cara lama
+>
+> makasih pak udah mau nyoba. sampe ketemu senin jam 2
+
+**AI013** — *Tahap C → D: penutup simulasi (Budi) dan pertanyaan evaluasi sementara*
+
+> **Budi:** "Baik, WhatsApp untuk hal biasa dan telepon kalau darurat. Dua pengecekan itu cukup bagi saya. Sampai Senin jam dua, Pak Razka."
+>
+> ---
+>
+> **▶ TAHAP D: Evaluasi sementara** (aku berhenti memerankan Budi)
+>
+> Simulasinya selesai: 9 giliran dan ada kesepakatan uji coba. Sekarang baca Budi dari percakapan tadi. Jawabanmu kusimpan **sebelum** profil dibuka, dan setelah itu tidak bisa kamu ubah. Tolong jawab:
+>
+> 1. **Status Budi sekarang:** bagaimana kondisi Attitude, Knowledge, dan Skill/kesiapannya sekarang dibanding awal? Beri bukti berupa kutipan atau kejadian dari percakapan.
+> 2. **Dugaan awalmu:** mana yang terbukti, mana yang meleset, dan apa revisimu? Revisi ditulis sebagai revisi, jangan mengubah dugaan awal.
+> 3. **Stimulus yang efektif dan yang tidak:** pesanmu yang mana yang paling mengubah respons Budi, dan mana yang malah memicu keraguan atau pertanyaan baru?
+> 4. **Pertanyaan netral dari protokol:** *Pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya?*
+>
+> Setelah ini baru uji ulang (Tahap E) dengan kondisi operasional baru.
+
+**U014** — *Tahap D: evaluasi sementara*
+
+> 1. status budi sekarang:
+> - attitude: awalnya nolak berubah, "Cara sekarang sudah jelas. Mengapa harus berubah?". sekarang mau nyoba, "Saya setuju, kita mulai Senin". tapi dia tetep hati2, orangnya butuh bukti dan kepastian
+> - knowledge: awalnya ga ngeliat ada masalah, bilang salah kirim itu "salah prosedur, bukan salah caranya". sekarang dia ngerti alurnya, katanya "Alurnya jelas, urutannya masuk akal"
+> - skill/kesiapan: dia siap ngerjain bagiannya sendiri (turus, daftar harga, cek centang). dia juga ngerti cara ngukurnya, malah dia yg minta angka awal
+>
+> 2. dugaan awal:
+> - terbukti: attitude, dia ragu soal biaya dan takut sistem error pas rame
+> - meleset: gw kira dia ragu karena AI ribet atau ga ngerti AI bisa apa. ternyata dia ga masalah sama teknologinya, dia lebih butuh kejelasan: alur, siapa tanggung jawab, ukuran, dan tanda berhenti
+> - revisi: hambatannya lebih ke attitude yg hati2 dan butuh bukti, bukan knowledge soal AI
+>
+> 3. stimulus:
+> - efektif: pas gw bilang ga maksa dan nanya cara kerjanya dulu. pas gw jujur ga tau pasti harga dan "satu dua jam" ga ada dasarnya. pas gw jelasin alur step by step. pas gw minta dia yg nentuin siapa yg pegang
+> - memicu keraguan: "sederhana" tanpa ukuran, "satu dua jam" tanpa dasar, ide jalan bareng sama buku (dia kira jadi dobel kerja), "ga rugi apa2", sama "berkurang dibanding biasanya" tanpa angka awal
+>
+> 4. yg membantu: kejujuran gw soal yg ga gw tau. buktinya "Saya lebih percaya orang yang bilang 'belum tahu pasti harganya'" sama "Saya juga lebih tenang karena Anda mengoreksi ucapan sendiri tadi"
+> terus nanya preferensi dia soal siapa yg pegang, dia bilang "Saya suka itu"
+> yg menghambat: klaim yg ga ada dasarnya kayak "satu dua jam" sama "ga rugi apa2", dia langsung minta dasarnya dan koreksi gw
+
+**AI014** — *Tahap D → E: pencatatan evaluasi, kondisi uji ulang (Budi, hipotetis)*
+
+> Jawabanmu di Tahap D sudah kusimpan, dan dugaan awalmu tidak berubah.
+>
+> **▶ TAHAP E: Uji ulang** (3–5 giliran, hipotetis)
+>
+> Kondisi operasional baru: ini **simulasi hipotetis**, bukan kejadian nyata. Uji coba sudah berjalan, sekarang hari Rabu minggu pertama. Aku kembali memerankan Budi, dan kepercayaan yang sudah terbentuk tetap berlaku.
+>
+> Pesan yang kamu tulis sekarang adalah respons yang benar-benar kamu jalankan, bukan niat.
+>
+> ---
+>
+> **Budi** (menelepon/WhatsApp kamu, Rabu sore): "Pak Razka, ini Budi. Tadi sekitar jam empat sedang ramai sekali, Doni bilang HP-nya lemot dan spreadsheetnya tidak mau terbuka. Akhirnya enam pesanan dicatat di buku saja, dan sampai sekarang belum dipindahkan karena Sari sibuk menerima telepon pelanggan. Saya sudah lihat centangnya, masih kosong. Sekarang hampir jam lima dan toko tutup jam enam. Saya jadi ragu, apakah begini yang Bapak maksud? Apa yang kita lakukan sekarang?"
+
+**U015** — *Tahap E: uji ulang (hipotetis)*
+
+> iya pak, ini emang yg dimaksud buku jadi cadangan pas sheets ga bisa. jadi pesanannya ga ilang, aman di buku
+>
+> sekarang gini pak:
+> 1. doni coba tutup aplikasi lain di hp-nya, terus buka sheets lagi. kalo masih ga bisa, boleh pake hp bapak atau laptop kalo ada
+> 2. yg mindahin enam pesanan itu doni aja pak, karena dia yg nyatet. kira2 10-15 menit, masih sempet sebelum jam 6. sari tetep pegang telpon
+> 3. abis dipindah kasih centang, bapak cek sebelum tutup
+>
+> kalo sampe jam 6 belum kelar, gpp pak, besok pagi sebelum buka diselesain dulu. yg penting barangnya dikirim sesuai catatan di buku
+>
+> terus ini gw catet ya pak sebagai kejadian pertama sheets ga lengkap. belum masuk tanda berhenti, tapi nanti pas cek hari jumat kita bahas soal hp doni yg lemot
+
+**AI015** — *Tahap E: uji ulang (Budi, hipotetis)*
+
+> **Budi:** "Oke, saya tenang kalau pesanannya aman di buku. Doni akan memindahkannya, saya cek centangnya sebelum tutup, dan kalau belum selesai ya selesaikan besok pagi sebelum buka. Dicatat sebagai kejadian pertama juga saya setuju, sebab itu belum sampai tanda berhenti.
+>
+> Tapi soal HP Doni yang lemot, jangan sampai ini berujung saya harus membeli HP baru. Saya tidak mau ada biaya tambahan yang tidak ada dalam kesepakatan. Menurut Bapak, itu mungkin sampai ke sana atau tidak, dan bagaimana kita memeriksanya dulu sebelum Jumat?"
+
+**U016** — *Tahap E: uji ulang (hipotetis)*
+
+> ngga pak, saya ga bakal minta bapak beli hp baru. itu di luar kesepakatan dan bukan tujuan uji coba ini
+>
+> buat ngeceknya sebelum jumat:
+> - besok pagi pas sepi, saya call doni, cek bareng apa yg bikin lemot. bisa jadi memorinya penuh atau kebanyakan aplikasi kebuka, itu biasanya bisa dibenerin gratis
+> - sheets-nya juga bisa dibuka offline, nanti saya ajarin doni biar kalo sinyal jelek tetep bisa nyatet
+> - kalo tetep lemot, pas rame doni nyatet di buku aja, terus yg input ke sheets pake hp sari atau hp bapak pas udah reda
+>
+> jujur saya belum tau pasti penyebabnya apa pak, jadi kita cek dulu besok. hasilnya saya kabarin ke bapak sebelum jumat
+
+**AI016** — *Tahap E: uji ulang (Budi, hipotetis)*
+
+> **Budi:** "Bagus, Bapak langsung menjawab soal HP baru dengan jelas, jadi saya tidak perlu khawatir soal itu. Memeriksa dulu penyebabnya sebelum menyimpulkan juga masuk akal. Hasilnya kabari saya sebelum Jumat, itu sudah cukup.
+>
+> Satu yang mau saya pastikan: spreadsheet bisa dibuka offline. Itu sudah Bapak coba sendiri, atau baru perkiraan? Saya tidak mau Doni diajari sesuatu yang ternyata tidak jalan, lalu dia tidak bisa mencatat saat sinyal jelek dan pesanan tercecer lagi. Apa yang Bapak lakukan supaya itu pasti?"
+
+**U017** — *Tahap E: uji ulang (hipotetis)*
+
+> jujur itu belum saya coba di hp doni pak, saya cuma tau google sheets ada fitur offline. jadi masih perkiraan
+>
+> biar pasti, malem ini saya coba dulu di hp saya: matiin internet, buka sheets, isi pesanan, terus nyalain lagi, liat datanya masuk atau ngga. besok pas call sama doni, kita coba lagi langsung di hp dia sebelum saya ajarin
+>
+> kalo ternyata ga jalan di hp doni, ya kita ga pake cara itu pak. pas sinyal jelek tetep catet di buku dulu, nanti dipindahin. hasil cobanya saya kabarin ke bapak besok sama hasil cek hp-nya
+
+**AI017** — *Tahap E → F: penutup uji ulang (Budi, hipotetis) dan pertanyaan refleksi*
+
+> **Budi:** "Terima kasih sudah jujur bahwa itu baru perkiraan. Rencana mencobanya malam ini dan besok di HP Doni sendiri sudah tepat. Kalau ternyata tidak jalan, kembali ke buku, saya setuju. Kabari saya hasil keduanya besok.
+>
+> Dengan begitu soal Rabu ini cukup bagi saya. Enam pesanan tidak hilang, penyebabnya mau diperiksa, dan tidak ada biaya baru. Kita lanjut sampai Jumat."
+>
+> ---
+>
+> **▶ TAHAP E selesai** (4 giliran uji ulang, hipotetis). Aku berhenti memerankan Budi.
+>
+> Sebelum profil dibuka, aku butuh refleksimu di **Tahap F**. Tolong jawab:
+>
+> 1. **Hasil tujuan:** dari simulasi, tujuanmu (uji coba kecil, jadwal mulai, tahu apa yang diukur) tercapai, sebagian, atau belum? Sertakan buktinya, dan bedakan mana komitmen dalam simulasi dan mana yang bukan tindakan nyata.
+> 2. **Perubahan pada dirimu (ASK):** apa yang berubah pada Attitude, Knowledge, dan Skill-mu sebagai komunikator setelah sesi ini? Bandingkan juga respons awalmu dengan uji ulang.
+> 3. **Pelajaran:** apa yang kamu lakukan beda di uji ulang dibanding simulasi awal, dan apa yang masih ingin kamu perbaiki?
+> 4. **Tindak lanjut:** langkah nyata apa yang akan kamu lakukan setelah ini, kapan, dan apa indikator bahwa itu berhasil?
+>
+> Profil lengkap Budi akan kutampilkan setelah kamu menjawab.
+
+**U018** — *Tahap F: hasil dan refleksi*
+
+> 1. hasil tujuan: tercapai di simulasi. budi setuju uji coba 2 minggu, mulai senin jam 2, ukurannya jelas (turus awal, sheets lengkap, tanda berhenti), ada cek tengah jumat. pas uji ulang dia juga tetep lanjut, "Kita lanjut sampai Jumat". tapi itu semua komitmen di simulasi doang, bukan tindakan nyata. sheets, template, sama ngajarin sari doni ga beneran gw kerjain
+>
+> 2. perubahan ASK:
+> - attitude: gw lebih berani bilang "belum tau pasti" daripada ngasih janji. di awal gw masih sempet bilang "satu dua jam" sama "ga rugi apa2", pas uji ulang gw langsung ngaku sheets offline itu baru perkiraan
+> - knowledge: gw jadi tau orang kayak budi ga butuh dijelasin AI-nya canggih, tapi butuh alur, siapa tanggung jawab, biaya, sama kapan berhenti
+> - skill: gw jadi lebih rapi ngasih langkah yg jelas dan rangkuman. pas uji ulang gw langsung kasih langkah konkret buat masalahnya
+>
+> 3. pelajaran:
+> - yg beda di uji ulang: gw langsung jawab kekhawatiran budi (soal hp baru) dengan tegas, terus bilang mau ngecek dulu sebelum nyimpulin
+> - yg masih mau gw perbaiki: gw masih suka ngomong sesuatu yg belum gw cek, kayak sheets offline, baru ngaku pas ditanya. harusnya dari awal gw bilang itu perkiraan. terus gw juga sempet keceplosan pake "gw" ke budi, padahal harusnya "saya"
+>
+> 4. tindak lanjut: minggu ini di tugas kelompok atau kepanitiaan wisnight, tiap gw ngasih estimasi waktu atau janji ke orang, gw bilang dasarnya apa atau bilang "ini masih perkiraan". indikatornya di akhir minggu ga ada janji gw yg meleset tanpa gw kabarin dulu
+
+**AI018** — *Tahap F → G: pengungkapan profil, perbandingan dengan dugaan, dan permintaan konfirmasi*
+
+> **▶ TAHAP F: Pengungkapan profil dan refleksi**
+>
+> Profil lengkap Budi (K3-02) ini fiktif dan bukan diagnosis. Aku pisahkan dari dugaanmu yang sudah tersimpan sejak Tahap B dan D.
+>
+> **Profil simulasi Budi**
+> - **Peran:** pengelola usaha dengan pesan pelanggan berulang dan pesanan tercecer.
+> - **Attitude:** hati-hati dan mengutamakan kepastian. Ia menganggap perubahan sebagai ancaman karena takut biaya dan gangguan prosedur.
+> - **Knowledge:** menguasai prosedur lama dan belum memahami alternatifnya. Ia butuh asumsi biaya dan alur pembanding.
+> - **Skill/kesiapan:** operasional baik, tetapi adaptasi baru perlu panduan dan pilot dengan prosedur cadangan.
+> - **Preferensi (fiktif, ISTJ):** menyukai detail, bukti, dan urutan prosedur. Menjunjung komitmen dan standar kerja tertib.
+> - **Respons relasional:** peduli ditunjukkan lewat menghargai tanggung jawab, menepati janji, dan kejelasan prosedur. Hangat tetapi tertahan.
+>
+> **Dugaanmu dibandingkan dengan profil**
+>
+> | Aspek | Dugaanmu (sebelum pengungkapan) | Profil | Catatan |
+> |---|---|---|---|
+> | Attitude | Ragu soal biaya dan takut AI ribet atau tidak cocok | Takut biaya dan gangguan prosedur | **Cocok** untuk biaya dan gangguan. "AI ribet" **meleset**, sesuai revisimu. |
+> | Knowledge | Belum tahu AI bisa bantu apa | Belum paham alternatif, butuh asumsi biaya dan alur pembanding | **Sebagian cocok**. Pembandingnya lebih ke alur dan angka awal, bukan soal AI. |
+> | Skill | Tidak dibahas sebagai hambatan | Perlu pilot dengan prosedur cadangan | **Terlewat di dugaan awal**, tetapi kamu tawarkan di U007–U015 dan terbukti di uji ulang. |
+>
+> Revisimu di Tahap D ("lebih ke attitude yang hati-hati dan butuh bukti") sejalan dengan profil, tetapi hambatan Skill/kesiapan (pilot dengan cadangan) tidak muncul di dugaanmu.
+>
+> **Pengamatan simulator**
+> - Rasa aman, merasa dipahami, kepercayaan, dan keterbukaan Budi naik dari **rendah → sedang-tinggi**. Buktinya: "Saya lebih percaya orang yang bilang 'belum tahu pasti harganya'", "Saya juga lebih tenang karena Anda mengoreksi ucapan sendiri tadi", dan ia menyerahkan pembagian tanggung jawab ke aturan yang bisa ia periksa sendiri.
+> - Kepedulian yang bekerja adalah bantuan konkret (alur, tanggung jawab, pengecekan), bukan basa-basi.
+> - Solusi yang kamu tawarkan akhirnya balasan cepat dan Google Sheets, bukan chatbot AI seperti rencana awalmu. Itu menyesuaikan kebutuhan Budi dan sesuai aturan kasus (jangan mendorong AI bila solusi sederhana cukup).
+> - Klaim tanpa dasar ("satu dua jam", "tidak rugi apa-apa", "sheets offline") ditantang Budi, dan kamu memperbaikinya. Perbaikan terjadi **setelah** ditanya, seperti yang kamu akui sendiri.
+>
+> **Satu koreksi atas refleksimu:** kamu bilang sempat keceplosan memakai "gw" ke Budi. Di transkrip, semua pesanmu ke Budi memakai "saya"; "gw" hanya muncul di jawabanmu padaku (Tahap B, D, F). Jadi poin itu tidak ada buktinya di transkrip dan tidak akan kutulis sebagai kelemahan simulasi.
+>
+> Hasil tujuan dan perubahan ASK yang akan kucatat:
+> - **Tujuan:** tercapai **dalam simulasi**. Budi setuju uji coba 2 minggu, mulai Senin jam 2, dengan ukuran dan tanda berhenti. Ini komitmen simulasi, bukan tindakan nyata, dan pada uji ulang Budi tetap melanjutkan.
+> - **Perubahan ASK (laporan dirimu):** lebih berani mengatakan "belum tahu pasti", belajar bahwa customer seperti Budi butuh alur, tanggung jawab, biaya, dan tanda berhenti, serta lebih rapi memberi langkah konkret.
+> - **Pelajaran:** menandai estimasi sebagai perkiraan sejak awal, bukan setelah ditanya.
+> - **Tindak lanjut:** minggu ini di tugas kelompok atau Wisnight, setiap estimasi atau janji diberi dasar atau label "perkiraan". Indikatornya, di akhir minggu tidak ada janji meleset tanpa kabar lebih dulu. Ini rencana, belum dilaksanakan.
+>
+> **▶ TAHAP G: Konfirmasi**
+>
+> Tolong periksa ringkasan di atas dan koreksi kalau ada yang tidak sesuai: identitas (nama, NIM 18225053, kelas K-01, 15 Oktober 2026, teks, kasus fiktif), tujuan dan hasil, serta refleksimu. Kalau semua sudah benar, ketik **"konfirmasi"** dan aku buatkan `hasil_3a_18225053.qmd`.
+
+**U019** — *Tahap G: konfirmasi*
+
+> konfirmasi
+
+# D) Hasil, Evaluasi, dan Refleksi
+
+## Hasil tujuan dan perubahan SWOT/ASK
+
+**Tujuan: tercapai dalam simulasi** (penilaian mahasiswa pada U018; sesuai bukti transkrip). Budi menyatakan "Saya setuju, kita mulai Senin" (AI012), dengan uji coba 2 minggu, mulai Senin sekitar jam dua siang (AI010), ukuran keberhasilan (pesanan salah/kelewat dibandingkan turus awal, jawaban pertanyaan lebih cepat, spreadsheet lengkap tiap sore), tanda berhenti, serta dua pengecekan pada hari Jumat minggu pertama dan kedua (U010, U012, U013). Pada uji ulang Budi tetap melanjutkan: "Kita lanjut sampai Jumat" (AI017). Namun semua itu merupakan kesepakatan dan komitmen di dalam simulasi chat. Spreadsheet, template balasan, pengajaran kepada Sari dan Doni, turus awal, dan pengecekan Jumat belum dilaksanakan (U018). Komitmen dibedakan dari tindakan.
+
+Catatan hasil: tujuan awal mahasiswa menyebut contoh "chatbot" (U003), tetapi solusi yang disepakati adalah balasan cepat WhatsApp Business dan Google Sheets, tanpa chatbot AI (U007, U012). Ini sesuai aturan kasus untuk tidak mendorong AI bila solusi sederhana memadai, dan tujuan inti (uji coba kecil, jadwal, ukuran) tetap tercapai.
+
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
+|---|---|---|---|---|
+| Kesimpulan SWOT | Mahasiswa menyimpulkan: peluang = customer bisa terbuka bila dihormati dan diberi solusi simpel; ancaman = Budi ragu AI ribet, mahal, atau tidak cocok (U003) | Ancaman customer = biaya dan gangguan prosedur saat ramai; peluang = uji coba kecil dengan buku besar sebagai cadangan, alur jelas, tanggung jawab jelas, ukuran dan tanda berhenti; kelemahan diri = mengucapkan hal yang belum dicek (U014, U018) | U003 → U014, U018 | Laporan diri dan interpretasi; kesimpulan akhir dibentuk setelah simulasi |
+| Attitude | Tidak memaksa perubahan; menghargai cara lama Budi (U004, U005) | Lebih berani menyatakan "belum tau pasti" daripada memberi janji (U018) | U004, U005, U007, U008, U011, U017 | Laporan diri; sebagian didukung perilaku: mengakui harga belum pasti (U007), "satu dua jam" tanpa dasar (U008), "salah ngomong" soal biaya (U011), sheets offline belum dicoba (U017) |
+| Knowledge | Dugaan: Budi ragu karena AI ribet atau belum tahu AI bisa apa (U003) | Customer seperti Budi butuh alur, tanggung jawab, biaya, dan kapan berhenti, bukan AI yang canggih (U014, U018) | U003, U014, U018 | Laporan diri; dicocokkan dengan profil tokoh, bukan dengan customer sebenarnya |
+| Skill | Rencana urutan: kenalan, gali masalah, tanya keraguan, jelaskan solusi sederhana, tawarkan uji coba kecil (U003) | Demonstrasi dalam teks: menjelaskan alur langkah demi langkah (U008), menentukan pemegang tanggung jawab dan cara cek (U009), ukuran dan tanda berhenti (U010), angka awal dan persiapan (U011), rangkuman kesepakatan (U012), langkah konkret pada kendala baru (U015–U017) | U003, U008–U012, U015–U017 | Simulasi dengan tokoh yang diperankan AI; bukan tindakan nyata. Pernyataan tanpa dasar ("satu dua jam", "ga rugi apa2", sheets offline) masih muncul sebelum ditantang |
+
+## Evaluasi stimulus–respons dan diagnosis profil
+
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
+|---|---|---|---|---|---|
+| U004→AI004 | Budi defensif di awal: "Cara sekarang sudah jelas. Mengapa harus berubah?" (AI003) | "saya ga maksa harus berubah kok. saya cuma mau ngerti dulu gimana cara kerja usaha bapak sekarang" | "terima kasih sudah tidak langsung menawarkan macam-macam"; menjelaskan alur kerja; "Memangnya Anda melihat ada yang salah dengan cara itu?" | Rasa aman naik; pengungkapan proses kerja (Knowledge awal) | Mahasiswa mengakui cara lama dan menggali kendala (U005) |
+| U005→AI005 | Budi mengakui masalah tetapi membingkainya sebagai kesalahan prosedur | "ga ada yg salah pak ... pernah ga ada pesanan yg kelewat atau ketuker ... pertanyaan pelanggan yg paling sering ... soal apa pak?" | "Pernah, tapi tidak sering ... Itu salah prosedur, bukan salah caranya"; menyebut empat jenis pertanyaan berulang; "Anda sendiri sebenarnya mau mengusulkan apa?" | Klarifikasi fakta membuka Knowledge; Budi mulai menanyakan usulan | Mahasiswa merangkum dua masalah dan mengusulkan (U006) |
+| U006→AI006 | Budi mengungkap Attitude: biaya dan gangguan saat ramai | Rangkuman dua masalah, usulan template/chatbot sederhana dan spreadsheet, lalu "yg bikin bapak ragu ... apa?" | "Ringkasan Anda tepat ... Pertama biaya ... Kedua, kalau sistem baru itu bermasalah di tengah hari yang ramai"; menantang ukuran "sederhana", biaya, dan risiko | Attitude terungkap; hambatan K (biaya, pembanding) muncul | Mahasiswa menjawab biaya dan cadangan (U007) |
+| U007→AI007 | Budi menerima kejujuran tentang harga; mengangkat kekhawatiran kerja ganda | Biaya awal gratis, "jujur saya belum tau pasti harganya", buku besar tetap dipakai, "sekitar satu dua jam" | "Saya lebih percaya orang yang bilang 'belum tahu pasti harganya' ... Lalu 'satu dua jam' belajar itu dari mana?"; meminta alur pesanan lengkap | Kepercayaan naik; klaim tanpa dasar ditantang | Mahasiswa menjelaskan alur dan mengakui "satu dua jam" perkiraan (U008) |
+| U008→AI008 | Budi menerima alur; menanyakan titik bolong | Alur empat langkah, buku sebagai cadangan, "itu perkiraan saya aja pak, belum ada dasarnya" | "Alurnya jelas, urutannya masuk akal ... Itu membuat saya lebih tenang"; "siapa yang memindahkannya ke spreadsheet, dan kapan?" | Knowledge naik (alur dipahami); S/kesiapan dipertanyakan | Mahasiswa menetapkan tanggung jawab dan pengecekan (U009) |
+| U009→AI009 | Budi menerima pembagian tanggung jawab; menetapkan aturan sendiri | "yg nyatet di buku pas rame, dia juga yg mindahin ke sheets ... tanda centang ... siapa yg paling cocok pegang itu ... bapak yg lebih tau pak. menurut bapak gimana?" | "tanda centang itu cara yang bisa saya periksa sendiri ... Saya suka itu"; menetapkan siapa pun yang mencatat yang memindahkan; "berapa lama? ... ukuran ... tanda berhenti?" | Kesiapan (S) dan kepemilikan Budi naik | Mahasiswa mengusulkan durasi, ukuran, dan tanda berhenti (U010) |
+| U010→AI010 | Budi condong setuju; mengajukan dua koreksi | 2 minggu, tiga ukuran, tiga tanda berhenti, "bapak ga rugi apa2 karena biayanya gratis", tawaran mengajar | "Kalau memang begitu, saya mau mencoba"; "'tidak rugi apa-apa' kurang tepat"; meminta angka pembanding; jadwal Senin sekitar jam dua | Action mendekat; klaim berlebihan ditantang | Mahasiswa mengoreksi diri dan menawarkan turus (U011) |
+| U011→AI011 | Budi menerima koreksi diri dan usulan angka awal | "saya salah ngomong. waktu sari sama doni belajar emang ongkos juga"; turus kasar; persiapan (sheets, template, catatan); meminta daftar harga | "Ya, itu cara yang adil ... Saya juga lebih tenang karena Anda mengoreksi ucapan sendiri tadi"; berjanji mengirim daftar paling lambat Sabtu; meminta rangkuman | Kepercayaan naik; tanggung jawab dibagi | Mahasiswa merangkum kesepakatan (U012) |
+| U012–U013→AI012–AI013 | Budi menyetujui | Rangkuman kesepakatan lengkap; jalur komunikasi dan dua pengecekan | "Rangkuman Anda sesuai ... Saya setuju, kita mulai Senin"; "Sampai Senin jam dua, Pak Razka." | Kesepakatan Action simulasi | Masuk uji ulang |
+
+**Perbandingan dugaan mahasiswa dengan profil Budi (tanpa mengubah dugaan awal):**
+
+| Unsur | Dugaan awal sebelum percakapan (U003) | Revisi mahasiswa (U014) | Profil Budi (AI018) | Penilaian AI |
+|---|---|---|---|---|
+| Attitude | Ragu karena AI ribet, mahal, atau tidak cocok | Ragu soal biaya dan takut sistem error saat ramai; hati-hati dan butuh bukti | Hati-hati, mengutamakan kepastian; takut biaya dan gangguan prosedur | Dugaan awal sebagian cocok (biaya dan gangguan); "AI ribet" meleset; revisi cocok |
+| Knowledge | Belum tahu AI bisa membantu apa | Bukan soal AI; butuh kejelasan alur, tanggung jawab, ukuran, tanda berhenti | Menguasai prosedur lama, belum paham alternatif; butuh asumsi biaya dan alur pembanding | Dugaan awal sebagian cocok; rincian beda; revisi cocok |
+| Skill/kesiapan | Tidak diduga | Tidak disebut sebagai hambatan; Budi disebut siap mengerjakan bagiannya dan minta angka awal | Perlu pilot dengan prosedur cadangan | Terlewat pada dugaan awal dan revisi sebagai hambatan, tetapi ditangani dalam praktik (buku sebagai cadangan, U007, U008) |
+
+Mahasiswa tidak membawa dugaan dari Sesi 2a dan 2b ke Budi; ia menilai ulang dari brief (U003).
+
+## Pengaruh pesan personal dan kualitas relasi
+
+| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+|---|---|---|---|---|
+| U004→AI004 | "saya ga maksa harus berubah kok. saya cuma mau ngerti dulu gimana cara kerja usaha bapak sekarang" | "Ya, terima kasih sudah tidak langsung menawarkan macam-macam." | Awal (catatan simulator): rasa aman rendah, keterbukaan rendah. Setelah giliran ini: rasa aman rendah → sedang | Menghargai cara lama menurunkan defensivitas; belum mengubah keputusan |
+| U005→AI005 | "ga ada yg salah pak, kalo udah jalan bertahun2 berarti emang cocok buat bapak" | "Pernah, tapi tidak sering ... Anda sendiri sebenarnya mau mengusulkan apa?" | Keterbukaan rendah → sedang | Pengakuan terhadap cara lama membuat Budi bersedia membuka masalah dan menanyakan usulan |
+| U006→AI006 | "usulan saya simpel aja pak, ga harus ganti semua" dan "yg bikin bapak ragu ... apa?" | "Ringkasan Anda tepat, dan Anda tidak langsung memaksa. Itu saya hargai." | Keterbukaan sedang → sedang–tinggi. Bukti: Budi menyebut dua keraguan (biaya, gangguan) | Pertanyaan terbuka tentang keraguan membuka hambatan Attitude |
+| U007→AI007 | "jujur saya belum tau pasti harganya, jadi saya ga mau janjiin angka dulu"; buku besar tetap dipakai | "Saya lebih percaya orang yang bilang 'belum tahu pasti harganya' daripada yang langsung menyebut angka. Soal buku besar tetap dipakai, itu menenangkan." | Kepercayaan sedang | Kejujuran tentang batas pengetahuan menaikkan kepercayaan; klaim "satu dua jam" justru ditantang |
+| U008→AI008 | Alur langkah demi langkah dan "itu perkiraan saya aja pak, belum ada dasarnya" | "Alurnya jelas, urutannya masuk akal, dan Anda mengakui bagian yang belum ada dasarnya. Itu membuat saya lebih tenang." | Merasa dipahami sedang → sedang–tinggi; kepercayaan sedang | Kejelasan prosedur dan kejujuran menurunkan kekhawatiran; Budi tetap mengajukan pertanyaan tentang titik bolong |
+| U009→AI009 | "bapak yg lebih tau pak. menurut bapak gimana?" dan tanda centang yang bisa diperiksa Budi | "tanda centang itu cara yang bisa saya periksa sendiri ... Saya suka itu." | Kepercayaan sedang–tinggi | Menghormati pilihan Budi; Budi menetapkan aturannya sendiri (bukan menunjuk satu orang) |
+| U010→AI010 | "bapak ga rugi apa2 karena biayanya gratis" | "'tidak rugi apa-apa' kurang tepat ... Jangan bilang tidak ada ruginya." | Kepercayaan sedang (tidak turun, tetapi Budi menantang klaim) | Klaim berlebihan menghambat; Budi tetap bersedia mencoba |
+| U011→AI011 | "bener pak, saya salah ngomong. waktu sari sama doni belajar emang ongkos juga" | "Ya, itu cara yang adil ... Saya juga lebih tenang karena Anda mengoreksi ucapan sendiri tadi." | Kepercayaan sedang → sedang–tinggi | Koreksi diri memulihkan kepercayaan; Budi memberi tanggung jawab (daftar harga, turus) |
+| U015→AI015 (uji ulang) | "jadi pesanannya ga ilang, aman di buku"; langkah konkret; "gpp pak, besok pagi sebelum buka diselesain dulu" | "Oke, saya tenang kalau pesanannya aman di buku ... Dicatat sebagai kejadian pertama juga saya setuju" | Kepercayaan dipertahankan setelah sempat goyah (Budi menelepon dengan ragu) | Konsistensi pada kesepakatan (buku sebagai cadangan, tanda berhenti) menjaga kepercayaan |
+| U016→AI016 | "saya ga bakal minta bapak beli hp baru. itu di luar kesepakatan"; "saya belum tau pasti penyebabnya apa pak" | "Bagus, Bapak langsung menjawab soal HP baru dengan jelas, jadi saya tidak perlu khawatir soal itu." | Kepercayaan sedang–tinggi; rasa aman sedang–tinggi | Menjawab kekhawatiran biaya secara akurat dan menghormati batas kesepakatan |
+| U017→AI017 | "jujur itu belum saya coba di hp doni pak ... jadi masih perkiraan" | "Terima kasih sudah jujur bahwa itu baru perkiraan." | Status akhir (catatan simulator): rasa aman sedang–tinggi; kepercayaan sedang–tinggi; keterbukaan sedang–tinggi | Kejujuran kembali membantu; rencana pembuktian diterima |
+
+Kepedulian dinilai dari indikator perilaku dalam teks: tidak memaksa perubahan, mengakui cara lama, menggali kendala, bertanya keraguan, mengakui hal yang belum pasti, menjaga buku besar sebagai cadangan, membagi tanggung jawab, memberi ruang Budi menetapkan aturan, mengoreksi ucapan sendiri, menepati kesepakatan pada uji ulang. Ketulusan batin tidak dinilai. Hal yang menghambat dan juga teramati: klaim tanpa dasar ("sekitar satu dua jam", "bapak ga rugi apa2") (U007, U010) dan klaim sheets offline yang baru diakui sebagai perkiraan setelah ditanya (U016, U017). Refleksi mahasiswa menyatakan bahwa kejujuran tentang hal yang tidak diketahui membantu dan klaim tanpa dasar menghambat (U014, U018). Batas inferensi: seluruh respons Budi adalah simulasi AI dan tidak membuktikan respons customer sebenarnya.
+
+## Uji ulang dan pembelajaran
+
+**Stimulus sejenis (AI014):** hipotetis, hari Rabu minggu pertama uji coba. Saat ramai, HP Doni lemot dan spreadsheet tidak terbuka; enam pesanan hanya dicatat di buku dan belum dipindahkan; Sari sibuk menerima telepon; toko tutup jam enam. Budi ragu. Kendala ini terkait Skill/kesiapan (pilot dengan prosedur cadangan) dan Attitude (takut gangguan dan biaya).
+
+| Aspek | Simulasi awal | Uji ulang (3 giliran) |
+|---|---|---|
+| Pembuka | Menghargai cara lama dan bertanya cara kerja (U004, U005) | Menegaskan buku besar memang cadangan dan pesanan aman (U015) |
+| Pertanyaan / langkah | Menggali masalah, keraguan, alur, tanggung jawab (U004–U010) | Tiga langkah konkret (tutup aplikasi, Doni memindahkan 10–15 menit, centang dan dicek Budi), opsi bila belum selesai (U015) |
+| Kekhawatiran biaya | Biaya awal gratis, tidak berjanji angka (U007) | Menolak meminta HP baru, memeriksa penyebab dulu, opsi hp Sari/Budi (U016) |
+| Kejujuran tentang batas | "belum tau pasti harganya", "satu dua jam" perkiraan (U007, U008) | "jujur saya belum tau pasti penyebabnya", "itu belum saya coba ... masih perkiraan" (U016, U017) |
+| Hal yang masih berulang | "bapak ga rugi apa2", "satu dua jam" tanpa dasar (U007, U010) | Klaim sheets offline diucapkan sebelum dicek (U016) |
+
+**Indikator perbaikan teramati:** mahasiswa tidak mengulang klaim berlebihan tentang biaya; menjawab kekhawatiran biaya dengan tegas; langsung menyediakan rencana pembuktian (uji malam ini dan besok di HP Doni) dan alternatif bila gagal (U017); menjaga kesepakatan (buku sebagai cadangan, tanda berhenti belum tercapai) dan mencatat kejadian pertama sheets tidak lengkap (U015). Budi tidak mengulang penolakan awal dan kepercayaannya dipertahankan (profil).
+
+**Keterbatasan:** transfer ke tindakan nyata belum teramati; klaim sheets offline masih diucapkan sebelum dicek dan baru diakui setelah ditanya; uji ulang hanya tiga giliran; tidak ada pengukuran nyata (turus awal, waktu belajar, jumlah pesanan salah); kejadian uji ulang hipotetis.
+
+## Penilaian enam dimensi
+
+Skala 1–4. Deskriptor tingkat skor tidak tercantum dalam paket penugasan yang tersedia, sehingga skor berikut adalah **usulan AI** berdasarkan bukti giliran dan perlu moderasi dosen.
+
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
+|---|---|---|---|
+| Tujuan dan konteks | 4 | U003 "budi mau nyoba uji coba kecil dulu ... selama 2 minggu"; "indikatornya budi setuju uji cobanya, ada jadwal mulai, dan dia tau apa yg bakal diukur"; U003 contoh ukuran "berapa pertanyaan yg kejawab otomatis, pesanan ga ada yg kececer lagi" | Tujuan konkret, dapat diamati dalam percakapan, dan sesuai konteks (customer belum yakin AI, sasaran uji coba). Mahasiswa menyebut contoh chatbot tetapi mampu menyesuaikan solusi kemudian |
+| Persepsi dan validasi profil/status | 3 | U003 dugaan "attitude, mungkin dia ragu AI itu ribet, mahal, atau ga cocok"; pertanyaan validasi "yg bikin ragu soal AI apa?"; U006 "kira2 yg bikin bapak ragu kalo pake teknologi kayak gini apa?"; U014 revisi "hambatannya lebih ke attitude yg hati2 dan butuh bukti, bukan knowledge soal AI" | Dugaan dibedakan dari fakta, divalidasi lewat pertanyaan terbuka, dan direvisi dengan kutipan akurat. Dikurangi karena hambatan Skill/kesiapan (pilot dengan cadangan) tidak muncul pada dugaan awal maupun revisi, dan sebagian dugaan awal (AI ribet) meleset |
+| Pemilihan dan urutan repertoar | 3 | U004 "saya ga maksa harus berubah kok"; U005 pertanyaan masalah; U008 alur; U009 tanggung jawab dan cek; U010 ukuran dan tanda berhenti; U011 angka awal; U012 rangkuman | Urutan menggali, merangkum, menawarkan solusi sederhana, uji coba bertahap dengan cadangan sesuai profil. Dikurangi karena solusi ditawarkan (U006) sebelum keraguan ditanyakan padahal rencana awal menempatkan pertanyaan keraguan lebih dulu (U003), dan karena "sederhana", "satu dua jam", dan "ga rugi apa2" diucapkan tanpa dasar |
+| Eksekusi jelas, peduli dan konsisten | 3 | U008 alur empat langkah; U009 "bapak yg lebih tau pak. menurut bapak gimana?"; U011 "bener pak, saya salah ngomong"; U007 "jujur saya belum tau pasti harganya"; U010 "bapak ga rugi apa2 karena biayanya gratis"; U016 "jujur saya belum tau pasti penyebabnya" | Kejelasan, kejujuran tentang batas, penghormatan terhadap pilihan Budi, dan koreksi diri tampak konsisten. Dikurangi karena klaim tanpa dasar diucapkan lebih dari sekali dan baru dikoreksi setelah ditantang |
+| Evaluasi dan adaptasi | 4 | U014 "pas gw jujur ga tau pasti harga ..."; "memicu keraguan: 'sederhana' tanpa ukuran, 'satu dua jam' tanpa dasar ... 'ga rugi apa2' ... 'berkurang dibanding biasanya' tanpa angka awal"; U015–U017 langkah konkret dan "masih perkiraan" | Evaluasi memetakan stimulus yang efektif dan yang menghambat dengan kutipan respons Budi yang akurat, tanpa dipandu. Pada uji ulang mahasiswa langsung menjawab kekhawatiran biaya, mempertahankan kesepakatan, dan menyiapkan pembuktian dan cadangan |
+| Refleksi dan lesson learned | 3 | U018 "gw lebih berani bilang 'belum tau pasti' daripada ngasih janji"; "gw masih suka ngomong sesuatu yg belum gw cek, kayak sheets offline, baru ngaku pas ditanya"; rencana "gw bilang dasarnya apa atau bilang 'ini masih perkiraan'"; indikator "ga ada janji gw yg meleset tanpa gw kabarin dulu" | Refleksi mencakup hasil tujuan (dengan pembeda komitmen dan tindakan), perubahan ASK, pelajaran, dan tindak lanjut dengan indikator. Dikurangi karena satu klaim kelemahan ("sempet keceplosan pake 'gw' ke budi") tidak ada dalam transkrip dan harus dikoreksi AI (AI018), dan pengaruh preferensi, peran, atau kultur terhadap gaya komunikasi tidak dibahas |
+
+**Nilai usulan AI:** jumlah skor = 4 + 3 + 3 + 3 + 4 + 3 = 20; 20 / 24 × 100 = **83,33**. Ini usulan untuk moderasi dosen. Hasil tujuan (**tercapai dalam simulasi**) dan perubahan ASK dilaporkan terpisah dari nilai proses ini.
+
+## Refleksi dan lesson learned mahasiswa
+
+Isi di bawah ini adalah jawaban mahasiswa; AI hanya mengelompokkan setelah konfirmasi (U019).
+
+- **Dugaan yang dikoreksi:** dugaan "ragu karena AI ribet atau tidak paham AI bisa apa" meleset; Budi tidak bermasalah dengan teknologinya, tetapi butuh kejelasan alur, tanggung jawab, ukuran, dan tanda berhenti (U014). Hambatan "lebih ke attitude yang hati-hati dan butuh bukti, bukan knowledge soal AI" (U014).
+- **Stimulus efektif/tidak efektif dan bukti:** efektif: tidak memaksa dan bertanya cara kerja dulu ("Ya, terima kasih sudah tidak langsung menawarkan macam-macam"), jujur tentang harga dan perkiraan ("Saya lebih percaya orang yang bilang 'belum tahu pasti harganya'"), mengoreksi ucapan sendiri ("Saya juga lebih tenang karena Anda mengoreksi ucapan sendiri tadi"), alur langkah demi langkah ("Alurnya jelas, urutannya masuk akal"), dan menyerahkan pilihan kepada Budi ("Saya suka itu"). Menghambat: "satu dua jam" dan "ga rugi apa2" tanpa dasar, "sederhana" tanpa ukuran, dan ide berjalan bersama buku besar yang dikira menjadi kerja ganda (U014).
+- **Perubahan ASK dirinya:** Attitude: lebih berani mengatakan "belum tau pasti" daripada memberi janji; Knowledge: customer seperti Budi butuh alur, siapa bertanggung jawab, biaya, dan kapan berhenti; Skill: lebih rapi memberi langkah jelas dan rangkuman, dan pada uji ulang langsung memberi langkah konkret (U018).
+- **Pengaruh preferensi/peran/budaya:** tidak dibahas oleh mahasiswa; terlihat dari transkrip penggunaan register sopan "saya/pak" kepada Budi (U004–U017), dicatat sebagai pengamatan AI, bukan jawaban mahasiswa.
+- **Pelajaran yang diterapkan berikutnya:** menjawab kekhawatiran customer secara tegas lalu memeriksa dulu sebelum menyimpulkan; menandai estimasi sebagai perkiraan sejak awal, bukan setelah ditanya (U018).
+- **Menjaga hubungan dan tanggung jawab:** menghargai cara lama customer, jujur tentang batas, membagi tanggung jawab dengan aturan yang bisa diperiksa customer, dan menyiapkan cadangan serta tanda berhenti sehingga customer tidak merasa harus berkomitmen penuh (U003, U008–U012, U015–U017).
+
+## Tindak lanjut dan batas bukti
+
+| Elemen | Isi (dari U018) |
+|---|---|
+| Langkah | Setiap kali memberi estimasi waktu atau janji kepada orang, mahasiswa menyebut dasarnya atau menyatakan "ini masih perkiraan" |
+| Waktu | Minggu ini, dalam tugas kelompok atau kepanitiaan Wisnight |
+| Dukungan | Tidak disebutkan oleh mahasiswa |
+| Indikator | Di akhir minggu tidak ada janji mahasiswa yang meleset tanpa dikabarkan lebih dulu |
+| Rencana cadangan | Tidak disebutkan oleh mahasiswa |
+| Cara evaluasi | Tidak disebutkan oleh mahasiswa selain indikator akhir minggu; belum ada cara pencatatan janji |
+| Hal yang belum ditetapkan | Cara mahasiswa memeriksa indikator (misalnya catatan janji); tindak lanjut nyata terhadap uji coba customer tidak ada karena kasus fiktif |
+
+**Batas bukti:** teks tidak menilai prosodi atau bahasa tubuh; seluruh respons Budi adalah simulasi AI dan tidak membuktikan respons customer sebenarnya; kejadian uji ulang bersifat hipotetis; spreadsheet, template, turus awal, dan pengajaran kepada Sari dan Doni belum dikerjakan secara nyata; klaim fitur offline Google Sheets belum diuji dan tetap perkiraan; tidak ada data biaya atau waktu nyata; rencana tindak lanjut belum dilaksanakan pada saat laporan ini dibuat; perubahan jangka panjang belum dibuktikan; kesiapan Budi adalah status simulasi, bukan kemampuan nyata mahasiswa.
+
+## Bobot dan nilai akhir UTS
+
+| Komponen | Bobot | Nilai komponen |
+|---|---:|---|
+| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
+| Sesi 1 | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 2a | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 2b | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 3a | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 3b | 18% | Jumlah enam skor / 24 × 100 |
+| **Total** | **100%** | |
+
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.
+
+Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia.
+
+Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.
+
+Rubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.
+
+**Status komponen untuk NIM 18225053 (per laporan ini):**
+
+| Komponen | Status |
+|---|---|
+| Makalah pra-UTS (M) | Belum tersedia (nilai dosen) |
+| Sesi 1 (S1) | Usulan AI 70,83 pada laporan Sesi 1 (belum dimoderasi) |
+| Sesi 2a (S2a) | Usulan AI 83,33 pada laporan Sesi 2a (belum dimoderasi) |
+| Sesi 2b (S2b) | Usulan AI 91,67 pada laporan Sesi 2b (belum dimoderasi) |
+| Sesi 3a (S3a) | Usulan AI 83,33 (20/24 × 100), menunggu moderasi dosen |
+| Sesi 3b | Belum dilaksanakan |
+| Ringkasan Kasus 2 | Rata-rata usulan S2a dan S2b = (83,33 + 91,67) / 2 = 87,50; ini ringkasan usulan yang belum dimoderasi dan tidak dihitung lagi sebagai komponen tambahan |
+| Ringkasan Kasus 3 | Belum dapat ditampilkan karena Sesi 3b belum ada |
+| Nilai akhir UTS | **Belum dihitung** |
+
+{{< include "../../includes/uts-penilaian.md" >}}

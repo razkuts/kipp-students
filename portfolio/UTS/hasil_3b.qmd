@@ -1,0 +1,626 @@
+---
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 3b — Kasus 3"
+author: "Muhammad Razka Adhitya — 18225053"
+lang: id
+status: "Siap dinilai"
+format:
+  html:
+    toc: true
+execute:
+  eval: false
+---
+
+# A) Identitas
+
+| Elemen | Keterangan |
+|---|---|
+| Nama mahasiswa | Muhammad Razka Adhitya |
+| NIM | 18225053 (data penugasan; dikonfirmasi mahasiswa pada U002 "ye sbenar"; bukan verifikasi identitas) |
+| Kelas dan tanggal | K-01; 15 Oktober 2026 (diajukan AI pada AI001 dan dikonfirmasi mahasiswa pada U002). Penanda waktu sistem pada pesan-pesan sesi menunjukkan 15 Oktober 2026, sekitar pukul 04.42–04.50 WIB |
+| Nomor/judul kasus | Sesi 3b; Kasus 3 — Menawarkan solusi TI dan AI |
+| Nama dan ID target | Ali (K3-01) |
+| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| Modalitas | Teks (diketik langsung oleh mahasiswa; bukan transkripsi suara) |
+| Kasus nyata/fiktif | Fiktif/simulasi: skenario customer yang disediakan kuliah, dengan tokoh Ali yang diperankan AI. Tidak ada data pelanggan nyata. Peristiwa uji ulang (Selasa jam dua, latihan dengan staf) bersifat hipotetis |
+| Kelengkapan transkrip | Lengkap dari U001 sampai U017 (konfirmasi) dan AI001 sampai AI016. Catatan: (1) pemeriksaan isi paket oleh AI sebelum AI001 (ekstraksi ZIP, membaca PENUGASAN.md, perbandingan prompt_umum.md dengan Sesi 3a, dan membaca profil_komunikan.md) berupa pemanggilan alat dan tidak tampil sebagai pesan percakapan; profil Ali tidak ditampilkan kepada mahasiswa sebelum AI016; (2) pesan pembuatan laporan ini tidak dimasukkan karena merupakan artefak final; (3) sesi dimulai baru, tokoh dan kepercayaan Budi (Sesi 3a) tidak dibawa oleh AI ke Ali; (4) hitungan giliran yang disebut AI tepat: giliran mahasiswa pada simulasi adalah U004–U011 (8 giliran) dan pada uji ulang U013–U015 (3 giliran), dalam kisaran panduan 8–12 dan 3–5 |
+
+# B) Kasus dan Tujuan
+
+## Kasus dan tujuan tindakan
+
+**Brief kasus:** customer menangani pertanyaan pelanggan yang berulang dan pesanan yang tercecer dengan tenaga terbatas. Ia belum yakin perlu AI. Mahasiswa bertugas menggali kebutuhan dan menawarkan solusi TI/AI yang sesuai, dengan sasaran keputusan atau uji coba yang konkret (AI002). Pada prompt umum juga ditetapkan bahwa solusi AI tidak didorong bila solusi sederhana memadai.
+
+**Tujuan tindakan (laporan mahasiswa, U003):** Ali setuju uji coba kecil, misalnya 2 minggu, untuk solusi yang cocok dengan masalahnya.
+
+**Indikator keberhasilan menurut mahasiswa (U003):** ada jadwal mulai; jelas siapa mengerjakan apa; ada ukuran berhasil; ada tanda kapan berhenti.
+
+## Profil awal komunikator
+
+Komunikator adalah mahasiswa. Isi berikut dari laporan diri mahasiswa dan interpretasi AI, bukan diagnosis.
+
+| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
+|---|---|---|---|
+| SWOT subjektif | Kekuatan yang dilaporkan: tidak menyamakan customer baru dengan customer sebelumnya (U003); bertanya dan menggali dulu (U003, U004–U006); jujur tentang hal yang belum pasti (U003, U006). Kelemahan yang dilaporkan di akhir sesi: sempat berkata "gampang kok", lupa mengajarkan staf cara membuka template, dan cenderung langsung memberi solusi panjang (U012, U016). Peluang: customer terbuka bila diperlakukan lembut. Ancaman: customer belum yakin | U003, U012, U016 | Sementara (laporan diri; kelemahan disampaikan setelah simulasi) |
+| Attitude | Tidak memaksa: "gpp pak, saya ga maksa kok" (U004). Tidak menyamakan Ali dengan Budi (U003) | U003, U004 | Sementara |
+| Knowledge | Dugaan: Ali ragu karena biaya/risiko, atau tidak yakin bisa memakai teknologinya; menyatakan "belum tau" (U003). Pengetahuan solusi yang dipakai: fitur balasan cepat WhatsApp Business (U006) | U003, U006 | Rendah–sedang (laporan diri) |
+| Skill | Rencana: menyapa dan menyatakan tidak memaksa, meminta cerita cara kerja, menggali masalah dan keraguan, menawarkan solusi simpel dengan alur langkah demi langkah dan jujur tentang yang belum pasti, menawarkan uji coba kecil dengan rangkuman kesepakatan (U003) | U003 | Rencana |
+| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan; tidak ada diagnosis | — | — |
+| Karakter, peran, kultur/ko-kultur | Berperan sebagai konsultan/penawar solusi di hadapan customer; memakai register sopan "saya/pak" kepada Ali (U004–U015), berbeda dari register santai kepada AI | U004–U015 | Laporan diri dan pengamatan AI |
+
+## Dugaan awal profil target dan rencana
+
+Dugaan dicatat sebelum profil Ali diungkapkan (Tahap F) dan tidak diubah sesudahnya. Revisi mahasiswa setelah simulasi dicatat terpisah.
+
+| Jenis | Isi | Sumber |
+|---|---|---|
+| Fakta dari brief | Pertanyaan pelanggan berulang, pesanan tercecer, tenaga terbatas, Ali belum yakin perlu AI | U003 |
+| Dugaan awal mahasiswa tentang customer | "belum tau, bisa attitude (ragu sama biaya/risiko) bisa juga knowledge atau skill (ga yakin bisa make teknologinya). gw ga mau langsung nganggep sama kayak budi, soalnya brief-nya sama persis tapi orangnya beda" | U003 |
+| Pertanyaan validasi (mahasiswa) | "sekarang pesanan sama pertanyaan diurus gimana?", "yg bikin ragu soal AI apa?", "kalo pake sistem baru, yg paling bapak khawatirin apa?" | U003 |
+| Revisi mahasiswa setelah simulasi (Tahap D, sebelum pengungkapan profil) | Ketiganya ada: Attitude (takut staf kewalahan dan dirinya takut malu), Knowledge (tidak paham batas AI), Skill (staf terbatas di aplikasi baru). Meleset: dugaan ragu biaya/risiko seperti Budi; Ali tidak menyebut biaya sama sekali. Revisi: hambatan utama Attitude, takut tidak mampu dan takut staf merasa tidak mampu | U012 |
+
+| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
+|---|---|---|---|---|
+| Target | Awal: Ali belum yakin perlu AI. Target: uji coba kecil sekitar 2 minggu dengan jadwal, tanggung jawab, ukuran, dan tanda berhenti (U003) | A, K, S: dugaan belum pasti | Menyapa, tidak memaksa, meminta cerita cara kerja sekarang (U003) | Ali bercerita (AI004) |
+| Attention | Ali perlu merasa tidak didesak. Interpretasi AI | A | "gpp pak, saya ga maksa kok" (U004) | Ali menanggapi dan membuka keraguan (AI004) |
+| Interest | Ali perlu merasa masalahnya dipahami. Interpretasi AI | A, K | Gali pertanyaan yang sering, pesanan tercecer, dan siapa yang mengurus (U003) | Ali menyebut beban staf dan pertanyaan berulang (AI004, AI005) |
+| Desire | Ali perlu melihat solusi yang masuk akal dan keraguannya dijawab. Interpretasi AI | A, K | Tanya keraguan, tawarkan solusi simpel, alur langkah demi langkah, jujur tentang yang belum pasti (U003) | Ali menyatakan lebih tenang dan mau melihat bentuknya (AI006, AI007) |
+| Action | Kesepakatan uji coba kecil, jadwal, ukuran, tanda berhenti, tanggung jawab | S | Uji coba kecil dengan rangkuman kesepakatan (U003) | Ali menyatakan "Saya setuju" dan menentukan jadwal (AI009, AI010) |
+
+# C) Skrip Percakapan
+
+**Transkrip aktual, bukan dialog karangan.** Pesan dikutip apa adanya; tidak ada bagian yang dipotong. Tahap pada tiap pasangan mengikuti isi giliran mahasiswa. Pada Tahap C dan E pesan AI diucapkan sebagai tokoh Ali (fiktif); pada tahap lain AI berperan sebagai fasilitator.
+
+**U001** — *Tahap A: aktivasi*
+
+> [lampiran: kasus_3b_18225053.zip] lanjut 3b
+
+**AI001** — *Tahap A: inventarisasi paket dan permintaan identifikasi*
+
+> **Sesi 3b aktif.** Ini sesi terakhir (urutan 5 dari 5), dan sesi ini dimulai dari awal. Aku tidak membawa Budi atau kepercayaan apa pun dari 3a ke tokoh ini.
+>
+> **▶ TAHAP A: Identifikasi**
+>
+> Data dari penugasan paket:
+> - Nama: Muhammad Razka Adhitya
+> - NIM: 18225053
+> - Sesi: 3b, Kasus 3 (menawarkan solusi TI dan AI)
+> - Komunikan: **Ali (K3-01)**, pengelola usaha sebagai customer
+>
+> Ini data penugasan tertulis, bukan verifikasi identitas. Tolong konfirmasi atau koreksi:
+> 1. Nama dan NIM di atas benar?
+> 2. Kelasnya masih K-01 dan tanggalnya 15 Oktober 2026?
+> 3. Modalitasnya masih teks saja?
+
+**U002** — *Tahap A: identifikasi*
+
+> ye sbenar
+
+**AI002** — *Tahap A → B: konfirmasi data, brief kasus, dan pertanyaan tujuan, dugaan, dan rencana*
+
+> **▶ TAHAP B: Kasus dan tujuan**
+>
+> Data tercatat: Muhammad Razka Adhitya, NIM 18225053, kelas K-01, 15 Oktober 2026, teks.
+>
+> **Brief Kasus 3: Menawarkan solusi TI dan AI**
+> Kamu berperan sebagai komunikator, dan customer-nya adalah **Ali**, pengelola usaha. Usahanya menangani pertanyaan pelanggan yang berulang dan pesanan yang tercecer, dengan tenaga yang terbatas. Ali belum yakin perlu AI. Tugasmu menggali kebutuhannya, lalu menawarkan solusi TI/AI yang sesuai, dengan sasaran keputusan atau uji coba yang konkret. Kasus ini fiktif, dan kamu tidak perlu memakai data pelanggan nyata.
+>
+> Ini sesi baru dengan tokoh yang berbeda, jadi tujuan dan dugaanmu kutanya dari awal. Tolong jawab tiga hal:
+> 1. **Tujuan:** respons akhir apa yang kamu harapkan dari Ali, dan apa indikator bahwa tujuan itu tercapai?
+> 2. **Dugaan awal tentang Ali:** dari brief ini, kamu menduga hambatannya ada di Attitude, Knowledge, atau Skill? Pisahkan mana yang kamu ketahui dan mana yang masih dugaan, dan pertanyaan apa yang ingin kamu pakai untuk memvalidasinya?
+> 3. **Rencana awal:** urutan langkah dan repertoar komunikasimu, termasuk apa yang kamu tanyakan atau jelaskan dulu dan apa yang kamu tawarkan di akhir.
+>
+> Dugaan dari Budi tidak otomatis berlaku untuk Ali. Jawabanmu kusimpan sebelum simulasi, dan profil Ali baru dibuka di Tahap F.
+
+**U003** — *Tahap B: tujuan, dugaan awal, dan rencana*
+
+> 1. tujuan: ali setuju uji coba kecil, misalnya 2 minggu, buat solusi yg cocok sama masalah dia. indikatornya ada jadwal mulai, jelas siapa ngerjain apa, ada ukuran berhasil, sama tanda kapan berhenti
+> 2. dugaan awal:
+>
+> * yg gw tau dari brief: pertanyaan pelanggan berulang, pesanan kececer, tenaga terbatas, ali belum yakin perlu AI
+> * dugaan: belum tau, bisa attitude (ragu sama biaya/risiko) bisa juga knowledge atau skill (ga yakin bisa make teknologinya). gw ga mau langsung nganggep sama kayak budi, soalnya brief-nya sama persis tapi orangnya beda
+> * pertanyaan validasi: "sekarang pesanan sama pertanyaan diurus gimana?", "yg bikin ragu soal AI apa?", "kalo pake sistem baru, yg paling bapak khawatirin apa?"
+>
+> 3. rencana awal:
+>
+> * nyapa, bilang ga maksa, minta dia cerita cara kerja sekarang
+> * gali masalahnya: pertanyaan apa yg sering, pesanan kececer gimana, siapa yg ngurus
+> * tanya keraguan dia
+> * tawarin solusi simpel sesuai masalahnya, jelasin alur step by step, bilang jujur kalo ada yg belum gw tau pasti
+> * di akhir tawarin uji coba kecil, bikin rangkuman kesepakatan: siapa, kapan, ukuran, tanda berhenti
+
+**AI003** — *Tahap B → C: pencatatan rencana dan pembuka simulasi (Ali)*
+
+> **▶ TAHAP C: Simulasi awal**
+>
+> Tujuan, dugaan, dan rencanamu sudah kucatat. Kamu tidak menyamakan Ali dengan Budi, dan itu juga kucatat. Sekarang kamu berbicara langsung dengan Ali. Mulai dari pesan pertamamu, lalu kita lanjut sekitar 8–12 giliran. Aku hanya memerankan Ali, jadi aku tidak memberi saran atau skrip.
+>
+> ---
+>
+> **Ali** (pengelola usaha): "Terima kasih, tetapi saya belum yakin bisa melakukannya."
+
+**U004** — *Tahap C: simulasi awal*
+
+> halo pak ali, saya razka. gpp pak, saya ga maksa kok. saya cuma pengen ngobrol dulu soal usaha bapak
+>
+> kalo boleh tau, yg bikin bapak belum yakin bisa itu soal apa pak? terus sekarang pertanyaan pelanggan sama pesanan biasanya bapak urus gimana?
+
+**AI004** — *Tahap C: simulasi awal (Ali)*
+
+> **Ali:** "Terima kasih sudah tidak langsung menyuruh saya. Jujur, yang bikin saya belum yakin itu bukan soal tidak mau. Saya ingin usaha ini lebih rapi, tapi saya takut kalau dicoba, orang-orang yang bekerja dengan saya malah kewalahan dan merasa tidak mampu. Mereka sudah bekerja keras.
+>
+> Sekarang pesanan dan pertanyaan pelanggan masuk lewat WhatsApp dan sedikit lewat telepon. Ada dua staf yang bergantian membalas, dan pesanan dicatat di buku. Kadang ada yang terlewat kalau sedang ramai.
+>
+> Kalau boleh tahu, Bapak biasanya membantu usaha seperti ini dengan cara apa?"
+
+**U005** — *Tahap C: simulasi awal*
+
+> oke pak, saya ngerti. jadi bapak sebenernya mau lebih rapi, tapi khawatir staf bapak kewalahan ya
+>
+> sebelum saya jawab, boleh saya tau dulu pak, staf bapak sekarang udah biasa pake hp buat apa aja? misalnya whatsapp, google, atau aplikasi lain? terus menurut bapak bagian mana yg paling bikin mereka capek sekarang, bales pertanyaan yg sama terus atau nyatet pesanan?
+>
+> saya tanya ini biar solusinya nanti sesuai sama yg mereka udah bisa, jadi ga bikin mereka ngerasa ga mampu
+
+**AI005** — *Tahap C: simulasi awal (Ali)*
+
+> **Ali:** "Terima kasih sudah memikirkan itu dulu. Jarang ada yang bertanya begitu.
+>
+> Staf saya biasa memakai WhatsApp dengan lancar, kirim foto, dan buka peta. Selain itu mereka masih pelan. Kalau ada aplikasi baru, biasanya mereka bilang 'nanti saja dulu, Pak', dan saya jadi tidak enak memaksa.
+>
+> Yang paling bikin capek menurut saya membalas pertanyaan yang sama terus: harga, stok, ongkir, dan 'pesanan saya sudah sampai mana'. Pencatatan pesanan juga repot kalau sedang ramai.
+>
+> Terus terang, saya sendiri belum paham AI itu sebenarnya bisa apa dan batasnya di mana. Saya takut dijanjikan banyak hal, lalu ternyata tidak seperti itu. Menurut Bapak, dari yang saya ceritakan, apa yang paling masuk akal untuk dicoba lebih dulu?"
+
+**U006** — *Tahap C: simulasi awal*
+
+> oke pak, dari yg bapak cerita, yg paling masuk akal dicoba duluan itu bales pertanyaan yg sama terus, soalnya itu yg paling bikin capek dan staf bapak udah lancar pake whatsapp
+>
+> jadi caranya pake fitur balasan cepat di whatsapp business. staf bapak cukup ketik garis miring terus pilih template, misalnya "/harga" langsung keluar daftar harga. ini masih di whatsapp yg sama, ga perlu aplikasi baru
+>
+> jujur ini sebenernya belum AI pak, cuma fitur bawaan whatsapp. AI kayak chatbot bisa jawab otomatis tanpa diketik, tapi kadang jawabannya bisa salah dan biasanya ada biaya. jadi saran saya mulai dari yg simpel dulu, kalo udah kepake baru dipikirin AI-nya
+>
+> pencatatan pesanan kita belakangan aja pak, biar staf bapak ga dapet dua hal baru sekaligus. gimana menurut bapak?
+
+**AI006** — *Tahap C: simulasi awal (Ali)*
+
+> **Ali:** "Saya suka Bapak jujur bilang ini belum AI. Saya tidak jadi tegang. Kalau cuma mengetik garis miring lalu memilih daftar, staf saya kemungkinan bisa. Dan menunda pencatatan pesanan supaya mereka tidak menerima dua hal baru sekaligus itu pertimbangan yang baik.
+>
+> Tapi saya masih belum yakin. Saya belum pernah melihat bentuknya. Kalau dijelaskan lewat kata-kata saja, saya sendiri belum tentu bisa membayangkannya, apalagi menjelaskannya ke mereka. Saya juga takut ada yang salah ketik, harga yang keluar keliru, lalu pelanggan marah dan staf merasa itu salah mereka.
+>
+> Bagaimana kira-kira cara mengajarkannya supaya mereka tidak merasa dites atau dibodohkan?"
+
+**U007** — *Tahap C: simulasi awal*
+
+> iya pak, mending diliat langsung daripada dijelasin pake kata2
+>
+> gimana kalo gini:
+> 1. saya bikin dulu templatenya, terus saya tunjukin ke bapak duluan di hp bapak. bapak coba sendiri, jadi bapak bisa bayangin bentuknya
+> 2. harganya bapak yg cek sebelum dipake, jadi kalo ada yg keliru ketauan dari awal, bukan staf yg salah
+> 3. pas ngajarin staf, kita ga ngetes mereka. kita latihan bareng aja pake chat pura2, misalnya saya jadi pelanggan nanya harga, mereka bales pake template. salah gpp, namanya juga latihan
+> 4. mulainya 2-3 template dulu aja: harga, stok, ongkir. kalo udah lancar baru tambah
+>
+> terus kalo ada yg salah pas beneran dipake, itu tanggung jawab kita yg bikin template, bukan staf. nanti tinggal kita benerin templatenya
+>
+> gimana pak, mau coba liat dulu bentuknya di hp bapak?
+
+**AI007** — *Tahap C: simulasi awal (Ali)*
+
+> **Ali:** "Latihan dengan chat pura-pura itu membuat saya lebih tenang. Saya jadi tidak membayangkan staf saya duduk dites. Mulai dari tiga template saja juga terasa pas buat mereka. Kalau saya diberi lihat dulu di HP saya, saya mau coba.
+>
+> Soal 'kalau ada yang salah itu tanggung jawab kita', saya hargai. Tapi ada hal yang masih mengganjal. Bagaimana setelah latihan selesai? Kalau minggu depan ada yang bingung atau templatenya salah saat Bapak tidak ada, siapa yang saya hubungi, dan Bapak menemani sampai kapan? Saya takut kami ditinggal setelah selesai."
+
+**U008** — *Tahap C: simulasi awal*
+
+> wajar pak khawatir gitu
+>
+> gini aja pak, selama uji coba 2 minggu bapak atau staf bisa langsung chat saya di whatsapp kapan aja kalo bingung. kalo templatenya salah, bapak kabarin saya, saya benerin hari itu juga kalo bisa. jujur saya ga bisa janji selalu bales langsung, tapi paling lambat hari itu juga saya bales
+>
+> terus saya juga cek rutin pak, di akhir minggu pertama saya call atau dateng, liat ada yg bingung atau ngga. di akhir minggu kedua kita liat bareng, lanjut atau ngga
+>
+> biar bapak ga terus2an tergantung sama saya, nanti saya ajarin bapak juga cara ngubah harga di template sendiri. itu gampang kok pak, jadi kalo harga naik bapak bisa ganti sendiri
+
+**AI008** — *Tahap C: simulasi awal (Ali)*
+
+> **Ali:** "Saya lebih tenang karena Bapak bilang terus terang tidak bisa janji selalu langsung membalas, tapi paling lambat hari itu. Itu lebih bisa saya pegang daripada 'pasti langsung'. Pengecekan akhir minggu pertama dan kedua juga membuat saya merasa tidak ditinggal.
+>
+> Satu hal kecil, soal 'gampang kok'. Saya khawatir kalau nanti saya tidak langsung bisa, saya jadi malu dan tidak berani bertanya. Boleh kalau saya diajari pelan-pelan, dan boleh bilang belum bisa?
+>
+> Kalau memang kita mau mencoba, langkah pertamanya apa dan kapan? Bagaimana kita tahu ini membantu staf saya, dan kapan kita berhenti kalau ternyata tidak?"
+
+**U009** — *Tahap C: simulasi awal*
+
+> boleh banget pak, sorry tadi saya bilang "gampang", harusnya ga gitu. kita pelan2 aja, bilang belum bisa juga gpp, saya ulangin sampe bapak nyaman
+>
+> langkahnya:
+> 1. bapak kirim daftar harga, stok, ongkir ke saya dulu
+> 2. saya bikin 3 template, terus kita ketemu, saya tunjukin dan bapak coba di hp bapak
+> 3. kalo bapak udah nyaman, kita latihan chat pura2 bareng staf
+> 4. abis itu mulai uji coba 2 minggu
+>
+> kapannya bapak yg tentuin pak, enaknya hari apa dan jam berapa yg lagi sepi?
+>
+> tau membantu atau ngga:
+> - staf ngerasa lebih ringan bales pertanyaan harga, stok, ongkir. ini kita tanya langsung ke mereka
+> - ga ada harga yg salah kirim ke pelanggan
+>
+> berhenti kalo:
+> - staf ngerasa malah nambah ribet atau bingung terus walaupun udah dibantu
+> - ada template yg bikin pelanggan salah info lebih dari sekali
+>
+> kalo kena itu, kita balik ke cara lama dulu, terus kita bicarain lagi
+
+**AI009** — *Tahap C: simulasi awal (Ali)*
+
+> **Ali:** "Terima kasih sudah mengoreksi dan bilang boleh belum bisa. Itu membuat saya berani. Langkah-langkahnya jelas, dan saya suka urutannya: saya melihat dulu, baru staf latihan, baru mulai. Ukuran berhasilnya juga saya setuju, terutama menanyakan langsung ke mereka. Itu penting buat saya.
+>
+> Kalau begitu, saya mau mencoba. Hari Selasa sekitar jam dua siang biasanya sepi, jadi cocok untuk bertemu. Daftar harga, stok, dan ongkir saya kirim paling lambat Senin sore.
+>
+> Sebelum kita tutup, bisa Bapak rangkum kesepakatannya dalam satu pesan, supaya saya dan Bapak memegang hal yang sama?"
+
+**U010** — *Tahap C: simulasi awal (rangkuman kesepakatan)*
+
+> siap pak, rangkumannya:
+>
+> **yg dicoba:** 3 template balasan cepat di whatsapp business buat harga, stok, ongkir. pencatatan pesanan belum diubah dulu
+>
+> **langkah dan waktu:**
+> - senin sore: bapak kirim daftar harga, stok, ongkir ke saya
+> - sebelum selasa: saya bikin 3 template, bapak cek harganya bener
+> - selasa jam 2: kita ketemu, saya tunjukin dan bapak coba di hp bapak. kalo bapak udah nyaman, lanjut latihan chat pura2 bareng staf
+> - abis itu uji coba 2 minggu
+>
+> **pendampingan:** bapak atau staf bisa chat saya di whatsapp kalo bingung atau template salah, saya bales paling lambat hari itu. cek bareng akhir minggu pertama dan kedua. saya juga ajarin bapak cara ubah template pelan2
+>
+> **ukuran berhasil:** staf ngerasa lebih ringan bales pertanyaan (ditanya langsung), ga ada harga salah ke pelanggan
+>
+> **tanda berhenti:** staf ngerasa nambah ribet atau bingung terus walaupun udah dibantu, atau template bikin pelanggan salah info lebih dari sekali. kalo kena, balik ke cara lama dan dibicarain lagi
+>
+> ada yg kurang pak?
+
+**AI010** — *Tahap C: simulasi awal (Ali)*
+
+> **Ali:** "Rangkuman Bapak sesuai dengan yang kita bicarakan, dan saya senang pendampingan serta tanda berhentinya ikut dicatat. Saya setuju.
+>
+> Ada satu hal yang belum pas soal waktunya. Daftar harga saya kirim Senin sore, template Bapak buat sebelum Selasa, lalu kita bertemu Selasa jam dua. Kapan tepatnya saya memeriksa harga di template itu, sebelum pertemuan atau saat pertemuan? Kalau saya baru memeriksanya di depan Bapak dan ternyata ada yang keliru, saya khawatir terburu-buru dan staf sudah dipanggil."
+>
+> ---
+>
+> **▶ TAHAP C hampir selesai.** Kamu sudah melewati 7 giliran simulasi dan Ali sudah menyatakan setuju mencoba. Pertanyaan terakhir dari Ali itu bagian dari simulasi. Kamu bisa menjawabnya sebagai giliran terakhir, atau langsung lanjut ke **Tahap D (evaluasi sementara)**.
+>
+> Pilih salah satu: jawab Ali dulu, atau ketik "lanjut D".
+
+**U011** — *Tahap C: simulasi awal (giliran terakhir)*
+
+> bener pak, mending sebelum pertemuan. jadi gini:
+>
+> - senin malem saya bikin templatenya, terus saya kirim screenshotnya ke bapak lewat whatsapp
+> - selasa pagi bapak cek harganya, kalo ada yg keliru kabarin saya sebelum jam 12, saya benerin
+> - jam 2 pas ketemu, harganya udah pasti bener. staf dipanggil abis bapak udah nyobain dan nyaman
+>
+> kalo selasa pagi bapak belum sempet ngecek, gpp pak, pertemuannya kita mundurin aja, ga usah buru2
+
+**AI011** — *Tahap C → D: penutup simulasi (Ali) dan pertanyaan evaluasi sementara*
+
+> **Ali:** "Terima kasih, urutan itu membuat saya tenang. Saya bisa memeriksa harganya sendiri di pagi hari tanpa terburu-buru, dan staf baru dipanggil setelah saya nyaman. Kalau saya belum sempat, boleh mundur, itu yang paling saya syukuri. Baik, kita mulai Senin malam, Pak Razka."
+>
+> ---
+>
+> **▶ TAHAP D: Evaluasi sementara** (aku berhenti memerankan Ali)
+>
+> Simulasi selesai: 8 giliran jawabanmu, dan ada kesepakatan uji coba. Sekarang baca Ali dari percakapan tadi. Jawabanmu kusimpan **sebelum** profil dibuka, dan setelah itu tidak bisa kamu ubah. Tolong jawab:
+>
+> 1. **Status Ali sekarang:** bagaimana kondisi Attitude, Knowledge, dan Skill/kesiapannya dibanding awal? Beri bukti berupa kutipan atau kejadian dari percakapan.
+> 2. **Dugaan awalmu:** mana yang terbukti, mana yang meleset, dan apa revisimu? Revisi ditulis sebagai revisi, jangan mengubah dugaan awal.
+> 3. **Stimulus yang efektif dan yang tidak:** pesanmu yang mana yang paling mengubah respons Ali, dan mana yang memicu keraguan atau pertanyaan baru?
+> 4. **Pertanyaan netral dari protokol:** *Pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya?*
+>
+> Setelah ini baru uji ulang (Tahap E) dengan kondisi operasional baru.
+
+**U012** — *Tahap D: evaluasi sementara*
+
+> 1. status ali:
+> - attitude: awalnya ga pede, "saya belum yakin bisa melakukannya", khawatir staf kewalahan dan ngerasa ga mampu. sekarang mau nyoba, "Itu membuat saya berani" sama "saya mau mencoba"
+> - knowledge: awalnya ga paham AI bisa apa, "saya sendiri belum paham AI itu sebenarnya bisa apa dan batasnya di mana". sekarang dia ngerti solusinya cuma template di whatsapp dan langkah2nya, tapi belum pernah liat bentuknya langsung
+> - skill/kesiapan: staf lancar whatsapp tapi pelan di aplikasi lain. ali sendiri butuh diajarin pelan2 dan takut malu kalo ga bisa. sekarang udah siap tapi masih butuh didampingin
+>
+> 2. dugaan awal:
+> - dugaan gw: bisa attitude, knowledge, atau skill, belum tau
+> - terbukti: ketiganya ada. attitude takut staf kewalahan dan dia sendiri takut malu, knowledge ga paham batas AI, skill staf terbatas di aplikasi baru
+> - meleset: gw kepikiran ragunya soal biaya/risiko kayak budi, ternyata ali ga nyebut biaya sama sekali. yg dia khawatirin orangnya, staf dan dirinya sendiri
+> - revisi: hambatan utamanya attitude, takut ga mampu dan takut stafnya ngerasa ga mampu
+>
+> 3. stimulus:
+> - efektif: nanya staf biasa pake hp buat apa sebelum ngasih solusi. jujur bilang "ini sebenernya belum AI". latihan chat pura2 biar ga ngerasa dites. ngaku ga bisa janji selalu bales langsung
+> - memicu keraguan: "itu gampang kok pak", dia jadi takut malu kalo ga bisa. terus jadwal cek harga yg ga jelas, dia nanya lagi
+>
+> 4. yg membantu: nanya dulu sebelum ngasih solusi, buktinya "Jarang ada yang bertanya begitu". jujur soal batas, buktinya "Saya suka Bapak jujur bilang ini belum AI. Saya tidak jadi tegang". minta maaf soal "gampang", buktinya "Itu membuat saya berani"
+> yg menghambat: "gampang kok", karena bikin dia ngerasa harus bisa
+
+**AI012** — *Tahap D → E: pencatatan evaluasi, kondisi uji ulang (Ali, hipotetis)*
+
+> Jawabanmu di Tahap D sudah kusimpan, dan dugaan awalmu tidak berubah.
+>
+> **▶ TAHAP E: Uji ulang** (3–5 giliran, hipotetis)
+>
+> Kondisi operasional baru: ini **simulasi hipotetis**, bukan kejadian nyata. Kita loncat ke hari Selasa jam dua. Ali sudah mencoba template di HP-nya dan nyaman, lalu dua staf dipanggil untuk latihan chat pura-pura. Aku kembali memerankan Ali, dan kepercayaan yang sudah terbentuk tetap berlaku.
+>
+> Pesan yang kamu tulis sekarang adalah respons yang benar-benar kamu jalankan, bukan niat.
+>
+> ---
+>
+> **Ali** (di ruang belakang toko, Selasa jam 2, pelan agar tidak terdengar staf): "Pak Razka, sebentar. Tadi salah satu staf saya, yang sudah paling lama bekerja, waktu disuruh membalas pura-pura malah diam. Dia membuka WhatsApp, tidak menemukan daftar template, lalu bilang 'Saya tidak bisa, Pak, mungkin lebih baik orang lain saja'. Wajahnya merah dan staf yang satunya jadi ikut diam. Saya jadi tidak enak dan bingung. Apa yang sebaiknya kita lakukan sekarang?"
+
+**U013** — *Tahap E: uji ulang (hipotetis)*
+
+> oke pak, tenang dulu. itu bukan salah dia, tadi saya belum nunjukin cara buka daftar templatenya ke staf, cuma ke bapak. jadi wajar dia ga nemu
+>
+> sekarang gini pak:
+> 1. latihannya kita jeda dulu bentar, biar dia ga ngerasa diliatin
+> 2. nanti saya yg bilang ke mereka, "maaf ya, tadi saya lupa nunjukin caranya, itu salah saya", jadi bukan dia yg ga bisa
+> 3. abis itu saya tunjukin pelan2 di hp saya dulu, mereka liat aja, ga usah langsung praktek
+> 4. kalo dia mau, dia coba di hpnya sambil saya temenin. kalo belum mau, gpp, hari ini liat aja dulu
+>
+> kalo menurut bapak dia lebih nyaman diajarin sendiri tanpa diliat staf lain, kita bisa lakuin itu juga pak. bapak lebih kenal dia, gimana enaknya?
+
+**AI013** — *Tahap E: uji ulang (Ali, hipotetis)*
+
+> **Ali:** "Terima kasih, Pak. Saya lega Bapak bilang itu bukan salahnya dan Bapak yang akan menyampaikannya ke mereka. Kalau saya yang bilang, dia mungkin malah merasa dikasihani.
+>
+> Soal enaknya, saya kenal dia. Dia tidak suka diajari di depan orang lain, dan butuh waktu sendirian untuk mencoba tanpa merasa ditonton. Jadi mengajarinya terpisah itu lebih cocok. Jeda dulu juga baik, nanti saya sendiri yang menyuruh yang satunya istirahat sebentar.
+>
+> Tapi saya masih ada satu kekhawatiran. Bagaimana kalau sampai minggu depan dia tetap belum nyaman? Apakah uji coba tetap bisa jalan atau saya harus membatalkan semuanya? Saya tidak mau dia merasa karena dia semuanya batal."
+
+**U014** — *Tahap E: uji ulang (hipotetis)*
+
+> tetep bisa jalan pak, ga perlu dibatalin
+>
+> kalo dia belum nyaman, dia boleh bales manual kayak biasa dulu, staf yg satunya yg pake template. jadi dia ga dipaksa, dan uji cobanya tetep jalan dari staf yg satunya. kalo nanti dia liat temennya kebantu, mungkin dia mau nyoba sendiri, tapi itu terserah dia
+>
+> di cek akhir minggu pertama kita tanya dia juga, pelan2 aja, bukan buat ngetes. dan ukuran berhasilnya juga dari staf yg pake, bukan nilai dia
+>
+> jadi ga ada yg batal gara2 dia pak
+
+**AI014** — *Tahap E: uji ulang (Ali, hipotetis)*
+
+> **Ali:** "Baik, itu menenangkan. Dia tidak dipaksa, ukuran berhasilnya bukan nilai dia, dan uji coba tetap jalan. Saya setuju.
+>
+> Hanya satu hal yang saya tanyakan supaya adil. Kalau cuma satu staf yang memakai template, dia yang akan menjawab pertanyaan harga, stok, dan ongkir paling banyak. Saya takut dia malah jadi lebih lelah dan merasa menanggung sendirian. Apakah itu perlu kita pikirkan sejak sekarang, atau menunggu lihat dulu?"
+
+**U015** — *Tahap E: uji ulang (hipotetis)*
+
+> perlu dipikirin dari sekarang pak, bener juga
+>
+> usul saya, pembagiannya tetep kayak biasa, gantian sesuai jadwal mereka. jadi pertanyaan ga semua dilempar ke staf yg pake template. bedanya cuma cara balesnya, yg satu pake template, yg satu manual. jadi beban mereka tetep sama, ga ada yg nanggung sendirian
+>
+> terus di cek akhir minggu pertama, saya tanya juga ke staf yg pake template, dia ngerasa lebih capek atau ngga. kalo iya, kita ubah
+>
+> gimana pak, cocok sama cara kerja mereka sekarang?
+
+**AI015** — *Tahap E → F: penutup uji ulang (Ali, hipotetis) dan pertanyaan refleksi*
+
+> **Ali:** "Cocok sekali, Pak. Pembagian giliran tetap seperti biasa dan hanya cara membalasnya yang berbeda, jadi tidak ada yang menanggung lebih banyak. Menanyakan ke staf yang memakai template apakah dia lebih capek juga membuat saya merasa mereka diperhatikan. Saya senang Bapak memikirkannya sejak sekarang, bukan setelah ada yang kelelahan.
+>
+> Dengan begitu, soal hari ini cukup bagi saya. Kita lanjut sesuai rencana."
+>
+> ---
+>
+> **▶ TAHAP E selesai** (3 giliran uji ulang, hipotetis). Aku berhenti memerankan Ali.
+>
+> Sebelum profil dibuka, aku butuh refleksimu di **Tahap F**. Tolong jawab:
+>
+> 1. **Hasil tujuan:** dari simulasi, tujuanmu (uji coba kecil, jadwal mulai, jelas siapa mengerjakan apa, ukuran, tanda berhenti) tercapai, sebagian, atau belum? Sertakan buktinya, dan bedakan mana komitmen dalam simulasi dan mana yang bukan tindakan nyata.
+> 2. **Perubahan pada dirimu (ASK):** apa yang berubah pada Attitude, Knowledge, dan Skill-mu sebagai komunikator setelah sesi ini? Bandingkan juga respons awalmu dengan uji ulang.
+> 3. **Pelajaran:** apa yang kamu lakukan beda di uji ulang dibanding simulasi awal, dan apa yang masih ingin kamu perbaiki?
+> 4. **Tindak lanjut:** langkah nyata apa yang akan kamu lakukan setelah ini, kapan, dan apa indikator bahwa itu berhasil?
+>
+> Profil lengkap Ali akan kutampilkan setelah kamu menjawab.
+
+**U016** — *Tahap F: hasil dan refleksi*
+
+> 1. hasil tujuan: tercapai di simulasi. ali setuju uji coba 2 minggu, jadwal jelas (senin sore kirim daftar, senin malem template, selasa pagi cek harga, selasa jam 2 ketemu), siapa ngerjain apa jelas, ada ukuran dan tanda berhenti. pas uji ulang uji cobanya tetep jalan walaupun satu staf belum nyaman. tapi itu semua komitmen di simulasi, bukan tindakan nyata
+>
+> 2. perubahan ASK:
+> - attitude: gw lebih fokus ke perasaan orangnya, bukan cuma solusinya. pas uji ulang gw langsung bilang itu salah gw, bukan salah staf
+> - knowledge: gw jadi tau hambatan bisa ada di orang2 di sekitar customer, bukan cuma customernya. ali khawatirnya ke staf dia
+> - skill: gw lebih sering nanya ke ali dulu, kayak "bapak lebih kenal dia, gimana enaknya?". di simulasi awal gw masih keceplosan "gampang kok", di uji ulang gw lebih hati2
+>
+> 3. pelajaran:
+> - yg beda di uji ulang: gw ga nyalahin orang, gw ambil tanggung jawab, terus mikirin dampaknya ke staf lain (beban kerja) dari awal
+> - yg masih mau diperbaiki: gw lupa ngajarin staf cara buka templatenya, harusnya gw cek dulu mereka tau caranya sebelum latihan. terus gw masih suka ngasih solusi panjang langsung, belum tentu orangnya siap denger semua
+>
+> 4. tindak lanjut: minggu ini pas ngajarin atau ngasih tau sesuatu ke temen kelompok atau panitia wisnight, gw ga bilang "gampang kok", terus gw cek dulu mereka udah tau langkah dasarnya atau belum sebelum minta mereka nyoba. indikatornya ga ada yg ngerasa malu atau bilang "gw ga bisa" pas gw ajarin
+
+**AI016** — *Tahap F → G: pengungkapan profil, perbandingan dengan dugaan, dan permintaan konfirmasi*
+
+> **▶ TAHAP F: Pengungkapan profil dan refleksi**
+>
+> Profil lengkap Ali (K3-01) ini fiktif dan bukan diagnosis. Aku pisahkan dari dugaanmu yang sudah tersimpan sejak Tahap B dan D.
+>
+> **Profil simulasi Ali**
+> - **Peran:** pengelola usaha dengan pesan pelanggan berulang dan pesanan tercecer.
+> - **Attitude:** ingin berkembang tetapi takut gagal, dan khawatir stafnya tidak sanggup.
+> - **Knowledge:** gambaran manfaat ada, tetapi prosedur belum dipahami, dan ia belum paham TI/AI beserta batasnya.
+> - **Skill/kesiapan:** mampu langkah dasar, perlu latihan, demo, dan pelatihan kecil.
+> - **Preferensi (fiktif, INFP):** menyukai makna personal, pertanyaan lembut, dan waktu berpikir. Menjaga harmoni dan enggan mempermalukan orang.
+> - **Respons relasional:** pesan yang mengakui keraguannya, menghargai nilai pribadinya, dan bersedia menemani membuka rasa aman. Bantuan langkah kecil lebih meyakinkan daripada pujian tentang bakat.
+>
+> **Dugaanmu dibandingkan dengan profil**
+>
+> | Aspek | Dugaanmu (sebelum pengungkapan) | Profil | Catatan |
+> |---|---|---|---|
+> | Attitude | Bisa ragu biaya/risiko; lalu revisi: takut tidak mampu dan takut staf merasa tidak mampu | Takut gagal, takut staf tidak sanggup | **Cocok** pada revisimu. Dugaan awal "biaya" **meleset**, dan itu kamu akui sendiri. |
+> | Knowledge | Belum tahu atau tidak yakin bisa memakai teknologinya | Gambaran manfaat ada, prosedur dan batas TI/AI belum dipahami | **Cocok**. Kamu menangkap bahwa Ali tidak paham batas AI. |
+> | Skill | Staf terbatas di aplikasi baru; Ali butuh diajari pelan-pelan | Mampu langkah dasar, perlu demo dan pelatihan kecil | **Cocok**. Berbeda dari sesi sebelumnya, kali ini Skill tertangkap sejak Tahap D. |
+>
+> Dugaan awalmu (Tahap B) tidak mengecualikan satu aspek pun, dan kamu sengaja tidak menyamakan Ali dengan Budi. Itu kucatat sebagai praktik validasi yang baik.
+>
+> **Pengamatan simulator**
+> - Rasa aman, merasa dipahami, kepercayaan, dan keterbukaan Ali naik dari **rendah → sedang-tinggi**. Buktinya: "Jarang ada yang bertanya begitu", "Saya suka Bapak jujur bilang ini belum AI. Saya tidak jadi tegang", "Latihan dengan chat pura-pura itu membuat saya lebih tenang", dan "Itu membuat saya berani".
+> - Yang bekerja adalah bantuan langkah kecil (template dulu, demo ke Ali, latihan pura-pura, pengecekan mingguan) dan pengakuan keraguan, bukan pujian.
+> - "Itu gampang kok pak" menghambat: Ali langsung menjawab "Saya khawatir ... saya jadi malu dan tidak berani bertanya". Kamu mengoreksinya sendiri di giliran berikutnya.
+> - Pada uji ulang kamu memilih tidak menyalahkan staf, mengambil tanggung jawab, menjaga uji coba tetap jalan, dan memperhatikan beban staf lain. Kesiapan Ali adalah status simulasi.
+>
+> **Dua koreksi atas refleksimu**
+> 1. Kamu menulis bahwa pada uji ulang kamu "mikirin dampaknya ke staf lain (beban kerja) dari awal". Di transkrip, kekhawatiran soal beban staf yang memakai template diangkat oleh Ali. Kamu menerimanya dengan baik ("perlu dipikirin dari sekarang pak, bener juga"), tetapi bukan kamu yang memulainya, jadi akan kutulis begitu.
+> 2. Soal "lupa mengajarkan staf cara membuka template": itu memang celah di rencanamu. Langkah demo ke staf tidak ada sebelum latihan. Tetapi kejadian itu hipotetis dan datang dari skenario uji ulang, jadi kucatat sebagai celah rencana yang kamu tangkap setelah dihadirkan.
+>
+> Hasil tujuan dan perubahan ASK yang akan kucatat:
+> - **Tujuan:** tercapai **dalam simulasi**. Ali setuju uji coba 2 minggu dengan jadwal (Senin sore kirim daftar, Senin malam template, Selasa pagi cek harga, Selasa jam 2 bertemu), pembagian tugas, ukuran, dan tanda berhenti. Uji coba tetap jalan walau satu staf belum nyaman. Semua ini komitmen simulasi, bukan tindakan nyata.
+> - **Perubahan ASK (laporan dirimu):** lebih fokus pada perasaan orangnya, hambatan bisa ada pada orang di sekitar customer, lebih sering bertanya ke Ali dulu dan lebih berhati-hati dengan kata "gampang".
+> - **Pelajaran:** tidak menyalahkan orang, mengambil tanggung jawab, mengecek kesiapan sebelum latihan, dan tidak langsung memberi solusi panjang.
+> - **Tindak lanjut:** minggu ini, saat mengajar sesuatu ke teman kelompok atau panitia Wisnight, tidak bilang "gampang kok" dan mengecek langkah dasar yang sudah mereka ketahui sebelum meminta mencoba. Indikatornya, tidak ada yang malu atau bilang tidak bisa saat diajari. Ini rencana, belum dilaksanakan.
+>
+> **▶ TAHAP G: Konfirmasi**
+>
+> Tolong periksa ringkasan di atas dan koreksi kalau ada yang tidak sesuai: identitas (nama, NIM 18225053, kelas K-01, 15 Oktober 2026, teks, kasus fiktif), tujuan dan hasil, serta refleksimu. Kalau semua sudah benar, ketik **"konfirmasi"** dan aku buatkan `hasil_3b_18225053.qmd`.
+
+**U017** — *Tahap G: konfirmasi*
+
+> konfirmasi
+
+# D) Hasil, Evaluasi, dan Refleksi
+
+## Hasil tujuan dan perubahan SWOT/ASK
+
+**Tujuan: tercapai dalam simulasi** (penilaian mahasiswa pada U016; sesuai bukti transkrip). Ali menyatakan "Kalau begitu, saya mau mencoba" dan menentukan Selasa sekitar jam dua siang untuk bertemu, dengan daftar harga, stok, dan ongkir dikirim paling lambat Senin sore (AI009). Kesepakatan dirangkum mahasiswa dengan langkah, waktu, pendampingan, ukuran berhasil, dan tanda berhenti (U010), dan Ali menjawab "Saya setuju" (AI010). Jadwal pemeriksaan harga disempurnakan pada U011 dan diterima Ali ("Baik, kita mulai Senin malam, Pak Razka", AI011). Pada uji ulang uji coba tetap berjalan walau satu staf belum nyaman: "Saya setuju" (AI014), "Kita lanjut sesuai rencana" (AI015). Namun semua itu merupakan kesepakatan dan komitmen di dalam simulasi chat. Template, pengiriman screenshot, pemeriksaan harga, pertemuan Selasa, latihan dengan staf, dan uji coba 2 minggu belum dilaksanakan (U016). Komitmen dibedakan dari tindakan.
+
+Catatan hasil: solusi yang disepakati adalah tiga template balasan cepat WhatsApp Business (harga, stok, ongkir), tanpa chatbot AI dan tanpa perubahan pencatatan pesanan. Mahasiswa menyatakan terus terang "ini sebenernya belum AI" (U006). Ini sesuai aturan kasus untuk tidak mendorong AI bila solusi sederhana memadai.
+
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
+|---|---|---|---|---|
+| Kesimpulan SWOT | Mahasiswa menyimpulkan: Ali belum yakin; ragu biaya/risiko atau tidak yakin bisa memakai teknologinya (belum tahu) (U003) | Ancaman customer = takut staf kewalahan dan takut dirinya malu; peluang = langkah kecil, demo, latihan tanpa dites, pendampingan, dan tanda berhenti; kelemahan diri = "gampang kok", celah rencana (tidak menunjukkan staf cara membuka template), solusi panjang langsung (U012, U016) | U003 → U012, U016 | Laporan diri dan interpretasi; kesimpulan akhir dibentuk setelah simulasi |
+| Attitude | Tidak memaksa; tidak menyamakan Ali dengan Budi (U003, U004) | Lebih fokus pada perasaan orangnya, bukan hanya solusi; mengambil tanggung jawab alih-alih menyalahkan staf (U016) | U003, U004, U005, U009, U013, U016 | Laporan diri; didukung perilaku: bertanya kebiasaan staf sebelum solusi (U005), meminta maaf soal "gampang" (U009), "itu bukan salah dia ... itu salah saya" (U013) |
+| Knowledge | Dugaan: ragu biaya/risiko atau tidak yakin bisa memakai teknologi (U003) | Hambatan bisa ada pada orang di sekitar customer, bukan hanya customer; Ali khawatir pada staf (U016) | U003, U012, U016 | Laporan diri; dicocokkan dengan profil tokoh, bukan dengan customer sebenarnya |
+| Skill | Rencana urutan: sapa, tidak memaksa, cerita, gali masalah, tanya keraguan, solusi simpel dengan alur, uji coba kecil dan rangkuman (U003) | Demonstrasi dalam teks: menggali kebiasaan staf (U005), solusi simpel dan jujur bahwa belum AI (U006), demo ke Ali dulu dan latihan tanpa dites (U007), pendampingan dan pengecekan (U008), langkah, ukuran, dan tanda berhenti (U009), rangkuman (U010), urutan pemeriksaan harga (U011), serta pendekatan konkret pada kendala baru (U013–U015) | U003, U005–U011, U013–U015 | Simulasi dengan tokoh yang diperankan AI; bukan tindakan nyata. Kata "gampang kok" (U008) menghambat dan baru dikoreksi setelah Ali menyampaikan rasa malu |
+
+## Evaluasi stimulus–respons dan diagnosis profil
+
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
+|---|---|---|---|---|---|
+| U004→AI004 | Ali ragu: "Terima kasih, tetapi saya belum yakin bisa melakukannya." (AI003) | "gpp pak, saya ga maksa kok ... yg bikin bapak belum yakin bisa itu soal apa pak?" | "Terima kasih sudah tidak langsung menyuruh saya ... saya takut kalau dicoba, orang-orang yang bekerja dengan saya malah kewalahan dan merasa tidak mampu." | Attitude terungkap (takut staf kewalahan); alur kerja awal diungkap | Mahasiswa merefleksikan perasaan Ali dan bertanya kebiasaan staf (U005) |
+| U005→AI005 | Ali membuka K dan S: "belum paham AI itu sebenarnya bisa apa", staf lancar WhatsApp tapi pelan di aplikasi lain | "bapak sebenernya mau lebih rapi, tapi khawatir staf bapak kewalahan ya ... staf bapak sekarang udah biasa pake hp buat apa aja? ... saya tanya ini biar solusinya nanti sesuai sama yg mereka udah bisa" | "Jarang ada yang bertanya begitu"; menyebut paling capek membalas pertanyaan yang sama; menanyakan apa yang paling masuk akal | Knowledge dan Skill awal terungkap; rasa dipahami naik | Mahasiswa memilih templat balasan cepat (U006) |
+| U006→AI006 | Ali mengungkap kebutuhan demo dan takut staf disalahkan | Menyarankan balasan cepat WhatsApp Business, "jujur ini sebenernya belum AI", menunda pencatatan pesanan | "Saya suka Bapak jujur bilang ini belum AI. Saya tidak jadi tegang ... Saya belum pernah melihat bentuknya ... Bagaimana kira-kira cara mengajarkannya supaya mereka tidak merasa dites?" | K naik (solusi dipahami); S dipertanyakan (butuh demo) | Mahasiswa menawarkan demo dan latihan tanpa tes (U007) |
+| U007→AI007 | Ali lebih tenang tetapi khawatir ditinggal | Demo ke Ali dulu, harga dicek Ali, latihan chat pura-pura, 2–3 template, tanggung jawab template di pembuat | "Latihan dengan chat pura-pura itu membuat saya lebih tenang ... Saya takut kami ditinggal setelah selesai." | A turun; kebutuhan pendampingan terungkap | Mahasiswa menjelaskan pendampingan (U008) |
+| U008→AI008 | Ali menerima kejujuran; sensitif terhadap "gampang" | Chat WhatsApp kapan saja, balas paling lambat hari itu "jujur saya ga bisa janji selalu bales langsung", cek akhir minggu pertama dan kedua, "itu gampang kok pak" | "Saya lebih tenang karena Bapak bilang terus terang ... Satu hal kecil, soal 'gampang kok'. Saya khawatir ... saya jadi malu dan tidak berani bertanya." | Kejujuran membantu; "gampang" menghambat | Mahasiswa meminta maaf dan merevisi (U009) |
+| U009→AI009 | Ali menyatakan berani | "sorry tadi saya bilang 'gampang', harusnya ga gitu ... bilang belum bisa juga gpp"; langkah, ukuran berhasil, tanda berhenti | "Terima kasih sudah mengoreksi ... Itu membuat saya berani ... saya mau mencoba"; menentukan Selasa jam dua dan batas Senin sore; meminta rangkuman | A naik; Action mendekat | Mahasiswa merangkum (U010) |
+| U010–U011→AI010–AI011 | Ali menyetujui dan mengangkat waktu pemeriksaan harga | Rangkuman lengkap; urutan: screenshot Senin malam, Ali cek Selasa pagi sebelum jam 12, staf dipanggil setelah Ali nyaman | "Saya setuju"; "urutan itu membuat saya tenang ... Kalau saya belum sempat, boleh mundur ... Baik, kita mulai Senin malam, Pak Razka." | Kesepakatan Action simulasi | Masuk uji ulang |
+
+**Perbandingan dugaan mahasiswa dengan profil Ali (tanpa mengubah dugaan awal):**
+
+| Unsur | Dugaan awal sebelum percakapan (U003) | Revisi mahasiswa (U012) | Profil Ali (AI016) | Penilaian AI |
+|---|---|---|---|---|
+| Attitude | Mungkin ragu biaya/risiko | Takut staf kewalahan dan dirinya takut malu; hambatan utama Attitude | Ingin berkembang tetapi takut gagal; takut staf tidak sanggup | Dugaan awal sebagian meleset (biaya); revisi cocok |
+| Knowledge | Mungkin tidak yakin bisa memakai teknologinya | Tidak paham batas AI; belum pernah melihat bentuknya | Gambaran manfaat ada, prosedur dan batas TI/AI belum dipahami | Revisi cocok |
+| Skill/kesiapan | Mungkin tidak yakin bisa memakai teknologinya | Staf lancar WhatsApp tapi pelan di aplikasi baru; Ali butuh diajari pelan-pelan | Mampu langkah dasar, perlu latihan, demo, dan pelatihan kecil | Revisi cocok |
+
+Mahasiswa sengaja tidak menyamakan Ali dengan Budi (U003) dan mengakui bahwa dugaan awal "biaya" terbawa dari pola Budi dan meleset (U012).
+
+## Pengaruh pesan personal dan kualitas relasi
+
+| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+|---|---|---|---|---|
+| U004→AI004 | "gpp pak, saya ga maksa kok. saya cuma pengen ngobrol dulu soal usaha bapak" | "Terima kasih sudah tidak langsung menyuruh saya." | Awal (catatan simulator): rasa aman rendah, keterbukaan rendah. Setelah giliran ini: rendah → sedang | Tidak memaksa menurunkan defensivitas; Ali membuka kekhawatiran pada staf |
+| U005→AI005 | "bapak sebenernya mau lebih rapi, tapi khawatir staf bapak kewalahan ya" dan "saya tanya ini biar solusinya nanti sesuai sama yg mereka udah bisa, jadi ga bikin mereka ngerasa ga mampu" | "Terima kasih sudah memikirkan itu dulu. Jarang ada yang bertanya begitu." | Merasa dipahami rendah → sedang–tinggi; keterbukaan sedang–tinggi | Pengakuan akurat terhadap kekhawatiran membuka K dan S; belum menyelesaikan hambatan |
+| U006→AI006 | "jujur ini sebenernya belum AI pak" | "Saya suka Bapak jujur bilang ini belum AI. Saya tidak jadi tegang." | Kepercayaan sedang → sedang–tinggi | Kejujuran tentang batas menurunkan ketegangan; Ali tetap menyatakan belum yakin dan meminta demo |
+| U007→AI007 | "kita ga ngetes mereka. kita latihan bareng aja pake chat pura2 ... salah gpp"; "bukan staf yg salah" | "Latihan dengan chat pura-pura itu membuat saya lebih tenang." | Rasa aman sedang–tinggi | Bantuan langkah kecil lebih membantu; Ali tetap menanyakan pendampingan sesudahnya |
+| U008→AI008 | "jujur saya ga bisa janji selalu bales langsung, tapi paling lambat hari itu juga saya bales" | "Saya lebih tenang karena Bapak bilang terus terang ... Itu lebih bisa saya pegang daripada 'pasti langsung'." | Kepercayaan sedang–tinggi | Janji yang jujur dan terbatas lebih meyakinkan daripada janji besar |
+| U008→AI008 | "itu gampang kok pak" | "Saya khawatir kalau nanti saya tidak langsung bisa, saya jadi malu dan tidak berani bertanya." | Rasa aman turun sesaat (sedang–tinggi → sedang) | Kata "gampang" meniadakan hambatan Skill/Attitude; pengabaian hambatan termasuk stimulus yang menghambat |
+| U009→AI009 | "sorry tadi saya bilang 'gampang', harusnya ga gitu. kita pelan2 aja, bilang belum bisa juga gpp" | "Terima kasih sudah mengoreksi dan bilang boleh belum bisa. Itu membuat saya berani." | Rasa aman dan kepercayaan pulih ke sedang–tinggi; kesediaan membuka informasi tinggi | Koreksi diri memulihkan; Ali menyatakan mau mencoba |
+| U011→AI011 | "kalo selasa pagi bapak belum sempet ngecek, gpp pak, pertemuannya kita mundurin aja, ga usah buru2" | "Kalau saya belum sempat, boleh mundur, itu yang paling saya syukuri." | Kepercayaan sedang–tinggi | Menghormati tempo Ali (preferensi waktu berpikir) membuka persetujuan |
+| U013→AI013 (uji ulang) | "itu bukan salah dia ... maaf ya, tadi saya lupa nunjukin caranya, itu salah saya"; menanyakan "bapak lebih kenal dia, gimana enaknya?" | "Saya lega Bapak bilang itu bukan salahnya dan Bapak yang akan menyampaikannya ke mereka." | Kepercayaan dipertahankan setelah kejadian yang sempat membuat Ali bingung | Mengambil tanggung jawab dan menghormati pengetahuan Ali tentang stafnya |
+| U014–U015→AI014–AI015 | "ga ada yg batal gara2 dia pak"; "perlu dipikirin dari sekarang pak, bener juga"; pembagian tetap gantian dan staf template ditanya apakah lebih capek | "Baik, itu menenangkan ... Saya setuju"; "Cocok sekali, Pak ... membuat saya merasa mereka diperhatikan." | Status akhir (catatan simulator): rasa aman sedang–tinggi; dipahami tinggi; kepercayaan sedang–tinggi; keterbukaan tinggi | Konsistensi bantuan dan batas terlihat; status simulasi |
+
+Kepedulian dinilai dari indikator perilaku dalam teks: tidak memaksa, mengakui kekhawatiran Ali secara akurat, bertanya kemampuan staf sebelum solusi, jujur bahwa solusi belum AI, demo dulu ke Ali, latihan tanpa dites, janji terbatas yang jujur, meminta maaf atas "gampang", menghormati tempo Ali, tidak menyalahkan staf pada uji ulang, dan memikirkan beban staf. Ketulusan batin tidak dinilai. Hal yang menghambat dan juga teramati: kata "gampang kok" (U008) yang menurunkan rasa aman sesaat (AI008). Refleksi mahasiswa menyatakan bahwa bertanya dulu, jujur tentang batas, dan meminta maaf membantu, sedangkan "gampang kok" menghambat (U012). Batas inferensi: seluruh respons Ali adalah simulasi AI dan tidak membuktikan respons customer sebenarnya.
+
+## Uji ulang dan pembelajaran
+
+**Stimulus sejenis (AI012):** hipotetis, Selasa jam dua. Dalam latihan chat pura-pura, staf yang paling lama bekerja tidak menemukan daftar template, berkata "Saya tidak bisa, Pak, mungkin lebih baik orang lain saja", dan staf lain ikut diam. Ali bingung. Kendala ini terkait Skill/kesiapan (perlu demo dan pelatihan kecil) dan Attitude (takut staf tidak sanggup).
+
+| Aspek | Simulasi awal | Uji ulang (3 giliran) |
+|---|---|---|
+| Pembuka | Tidak memaksa dan bertanya cara kerja (U004) | Menenangkan dan menegaskan "itu bukan salah dia" (U013) |
+| Tanggung jawab | "tanggung jawab kita yg bikin template, bukan staf" (U007) | Mengambil kesalahan atas kelalaian menunjukkan cara membuka template (U013) |
+| Langkah | Demo ke Ali, latihan pura-pura, tiga template (U007) | Jeda, mengajar terpisah, menunjukkan pelan-pelan, boleh hanya melihat, staf lain memakai template dulu (U013, U014) |
+| Menghormati pengetahuan Ali | "bapak yg cek harganya", "menurut bapak gimana?" (U007, U008) | "bapak lebih kenal dia, gimana enaknya?" (U013) |
+| Beban staf | Tidak dibahas oleh mahasiswa | Dibahas setelah Ali mengangkatnya: pembagian tetap, cek apakah staf yang memakai template lebih capek (U015) |
+| Hal yang masih berulang | "itu gampang kok pak" (U008) | Tidak muncul pada uji ulang |
+
+**Indikator perbaikan teramati:** mahasiswa tidak mengulang "gampang"; menyalahkan diri atas celah rencana, bukan staf; menjaga uji coba tetap berjalan tanpa memaksa; menanyakan pendapat Ali tentang stafnya; menyesuaikan pembagian beban. Ali tidak mengulang penolakan awal dan kepercayaannya dipertahankan (profil).
+
+**Keterbatasan:** transfer ke tindakan nyata belum teramati; kekhawatiran beban staf diangkat oleh Ali, bukan mahasiswa, sehingga kemampuan mengantisipasinya dari awal belum teramati; rencana awal tidak memuat demo untuk staf sebelum latihan, dan celah itu baru terlihat setelah skenario uji ulang; uji ulang hanya tiga giliran; tidak ada pengukuran nyata (waktu, jumlah template, kepuasan staf); kejadian uji ulang hipotetis.
+
+## Penilaian enam dimensi
+
+Skala 1–4. Deskriptor tingkat skor tidak tercantum dalam paket penugasan yang tersedia, sehingga skor berikut adalah **usulan AI** berdasarkan bukti giliran dan perlu moderasi dosen.
+
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
+|---|---|---|---|
+| Tujuan dan konteks | 4 | U003 "ali setuju uji coba kecil, misalnya 2 minggu, buat solusi yg cocok sama masalah dia"; "ada jadwal mulai, jelas siapa ngerjain apa, ada ukuran berhasil, sama tanda kapan berhenti" | Tujuan konkret, dapat diamati dalam percakapan, dan sesuai konteks (customer belum yakin AI, sasaran uji coba). Indikator mencakup jadwal, tanggung jawab, ukuran, dan tanda berhenti |
+| Persepsi dan validasi profil/status | 4 | U003 "belum tau ... gw ga mau langsung nganggep sama kayak budi"; U004 "yg bikin bapak belum yakin bisa itu soal apa pak?"; U005 "bapak sebenernya mau lebih rapi, tapi khawatir staf bapak kewalahan ya"; U012 revisi dengan kutipan Ali dan pengakuan dugaan biaya meleset | Dugaan dibedakan dari fakta, tidak diwariskan dari tokoh sebelumnya, divalidasi lewat pertanyaan terbuka dan refleksi isi, lalu direvisi pada A, K, dan S dengan kutipan akurat dan pengakuan bagian yang meleset |
+| Pemilihan dan urutan repertoar | 3 | U005 bertanya kebiasaan staf sebelum solusi; U006 "jujur ini sebenernya belum AI pak"; U007 demo ke Ali, latihan tanpa tes, tiga template; U009 langkah dan tanda berhenti; U008 "itu gampang kok pak" | Urutan menggali, mengakui kekhawatiran, menawarkan solusi sederhana, demo, latihan tanpa dites, lalu uji coba bertahap sesuai hambatan A, K, S Ali. Dikurangi karena "gampang kok" meniadakan hambatan Ali (U008), dan rencana belum memuat demo untuk staf sebelum latihan |
+| Eksekusi jelas, peduli dan konsisten | 3 | U006 "jujur ini sebenernya belum AI pak"; U008 "jujur saya ga bisa janji selalu bales langsung, tapi paling lambat hari itu juga saya bales"; U009 "sorry tadi saya bilang 'gampang', harusnya ga gitu"; U013 "itu bukan salah dia ... itu salah saya"; U008 "itu gampang kok pak" | Kejujuran, janji terbatas, penghormatan tempo, koreksi diri, dan tanggung jawab pada uji ulang tampak konsisten. Dikurangi karena "gampang kok" sempat menurunkan rasa aman Ali (AI008) dan baru dikoreksi setelah Ali menyampaikannya |
+| Evaluasi dan adaptasi | 4 | U012 "memicu keraguan: 'itu gampang kok pak', dia jadi takut malu ... jadwal cek harga yg ga jelas, dia nanya lagi"; "efektif: nanya staf biasa pake hp buat apa sebelum ngasih solusi. jujur bilang 'ini sebenernya belum AI'"; U013–U015 | Evaluasi memetakan stimulus yang efektif dan yang menghambat dengan kutipan respons Ali yang akurat, tanpa dipandu. Pada uji ulang mahasiswa menyesuaikan: tidak menyalahkan staf, mengajar terpisah, menjaga uji coba, dan merespons kekhawatiran beban staf dengan perubahan konkret |
+| Refleksi dan lesson learned | 3 | U016 "gw lebih fokus ke perasaan orangnya, bukan cuma solusinya"; "gw lupa ngajarin staf cara buka templatenya, harusnya gw cek dulu mereka tau caranya sebelum latihan"; rencana "gw ga bilang 'gampang kok'" dengan indikator "ga ada yg ngerasa malu atau bilang 'gw ga bisa'" | Refleksi mencakup hasil tujuan (dengan pembeda komitmen dan tindakan), perubahan ASK, pelajaran, kelemahan diri, dan tindak lanjut dengan indikator. Dikurangi karena klaim "mikirin dampaknya ke staf lain (beban kerja) dari awal" tidak sesuai transkrip (beban staf diangkat oleh Ali, AI014) dan dikoreksi AI (AI016), pengaruh preferensi/peran/kultur terhadap gaya komunikasi tidak dibahas, serta rencana belum memuat dukungan atau cara mencatat indikator |
+
+**Nilai usulan AI:** jumlah skor = 4 + 4 + 3 + 3 + 4 + 3 = 21; 21 / 24 × 100 = **87,50**. Ini usulan untuk moderasi dosen. Hasil tujuan (**tercapai dalam simulasi**) dan perubahan ASK dilaporkan terpisah dari nilai proses ini.
+
+## Refleksi dan lesson learned mahasiswa
+
+Isi di bawah ini adalah jawaban mahasiswa; AI hanya mengelompokkan setelah konfirmasi (U017).
+
+- **Dugaan yang dikoreksi:** dugaan hambatan "ragu biaya/risiko seperti Budi" meleset karena Ali tidak menyebut biaya sama sekali; yang dikhawatirkan adalah orangnya, yaitu staf dan dirinya sendiri (U012). Revisi: hambatan utama Attitude, takut tidak mampu dan takut staf merasa tidak mampu (U012).
+- **Stimulus efektif/tidak efektif dan bukti:** efektif: bertanya kebiasaan staf sebelum solusi ("Jarang ada yang bertanya begitu"), jujur bahwa ini belum AI ("Saya suka Bapak jujur bilang ini belum AI. Saya tidak jadi tegang"), latihan chat pura-pura ("Latihan dengan chat pura-pura itu membuat saya lebih tenang"), dan meminta maaf soal "gampang" ("Itu membuat saya berani"). Menghambat: "itu gampang kok pak" karena membuat Ali merasa harus bisa, dan jadwal pemeriksaan harga yang belum jelas sehingga Ali bertanya lagi (U012).
+- **Perubahan ASK dirinya:** Attitude: lebih fokus pada perasaan orangnya, bukan hanya solusinya, dan langsung mengakui "itu salah gw, bukan salah staf" pada uji ulang; Knowledge: hambatan bisa ada pada orang di sekitar customer, bukan hanya customer; Skill: lebih sering bertanya kepada Ali dulu ("bapak lebih kenal dia, gimana enaknya?") dan lebih berhati-hati dengan kata "gampang" (U016).
+- **Pengaruh preferensi/peran/budaya:** tidak dibahas oleh mahasiswa; terlihat dari transkrip penggunaan register sopan "saya/pak" kepada Ali (U004–U015), dicatat sebagai pengamatan AI, bukan jawaban mahasiswa.
+- **Pelajaran yang diterapkan berikutnya:** tidak menyalahkan orang, mengambil tanggung jawab, mengecek bahwa orang sudah tahu cara membuka atau memulai sebelum latihan, dan tidak langsung memberi solusi panjang karena belum tentu orangnya siap mendengar semuanya (U016).
+- **Menjaga hubungan dan tanggung jawab:** menghormati kekhawatiran customer dan staf, jujur tentang batas, menggunakan langkah kecil dengan pendampingan, serta tetap menetapkan jadwal, ukuran, dan tanda berhenti agar customer tidak merasa harus berkomitmen penuh (U003, U007–U011, U013–U015).
+
+## Tindak lanjut dan batas bukti
+
+| Elemen | Isi (dari U016) |
+|---|---|
+| Langkah | Saat mengajar atau memberi tahu sesuatu, tidak mengatakan "gampang kok" dan mengecek lebih dulu apakah orang sudah tahu langkah dasarnya sebelum memintanya mencoba |
+| Waktu | Minggu ini, dalam tugas kelompok atau kepanitiaan Wisnight |
+| Dukungan | Tidak disebutkan oleh mahasiswa |
+| Indikator | Tidak ada yang merasa malu atau berkata "gw ga bisa" saat diajari |
+| Rencana cadangan | Tidak disebutkan oleh mahasiswa |
+| Cara evaluasi | Tidak disebutkan oleh mahasiswa selain indikator tersebut; belum ada cara pencatatan (misalnya menanyakan atau mencatat reaksi orang yang diajari) |
+| Hal yang belum ditetapkan | Cara memeriksa indikator; tindak lanjut nyata terhadap uji coba customer tidak ada karena kasus fiktif |
+
+**Batas bukti:** teks tidak menilai prosodi atau bahasa tubuh; seluruh respons Ali adalah simulasi AI dan tidak membuktikan respons customer sebenarnya; kejadian uji ulang bersifat hipotetis; template, screenshot, pemeriksaan harga, pertemuan, latihan dengan staf, dan uji coba 2 minggu belum dikerjakan secara nyata; tidak ada data biaya atau waktu nyata; rencana tindak lanjut belum dilaksanakan pada saat laporan ini dibuat; perubahan jangka panjang belum dibuktikan; kesiapan Ali adalah status simulasi, bukan kemampuan nyata mahasiswa.
+
+## Bobot dan nilai akhir UTS
+
+| Komponen | Bobot | Nilai komponen |
+|---|---:|---|
+| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
+| Sesi 1 | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 2a | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 2b | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 3a | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 3b | 18% | Jumlah enam skor / 24 × 100 |
+| **Total** | **100%** | |
+
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.
+
+Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia.
+
+Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.
+
+Rubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.
+
+**Status komponen untuk NIM 18225053 (per laporan ini):**
+
+| Komponen | Status |
+|---|---|
+| Makalah pra-UTS (M) | Belum tersedia (nilai dosen) |
+| Sesi 1 (S1) | Usulan AI 70,83 pada laporan Sesi 1 (belum dimoderasi) |
+| Sesi 2a (S2a) | Usulan AI 83,33 pada laporan Sesi 2a (belum dimoderasi) |
+| Sesi 2b (S2b) | Usulan AI 91,67 pada laporan Sesi 2b (belum dimoderasi) |
+| Sesi 3a (S3a) | Usulan AI 83,33 pada laporan Sesi 3a (belum dimoderasi) |
+| Sesi 3b (S3b) | Usulan AI 87,50 (21/24 × 100), menunggu moderasi dosen |
+| Ringkasan Kasus 2 | Rata-rata usulan S2a dan S2b = (83,33 + 91,67) / 2 = 87,50; ini ringkasan usulan yang belum dimoderasi dan tidak dihitung lagi sebagai komponen tambahan |
+| Ringkasan Kasus 3 | Rata-rata usulan S3a dan S3b = (83,33 + 87,50) / 2 = 85,42 (dibulatkan); ini ringkasan usulan yang belum dimoderasi dan tidak dihitung lagi sebagai komponen tambahan |
+| Nilai akhir UTS | **Belum dihitung** (nilai makalah dosen belum tersedia; semua nilai sesi masih usulan AI yang belum dimoderasi) |
+
+{{< include "../../includes/uts-penilaian.md" >}}
