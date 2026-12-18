@@ -18,8 +18,99 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Attention evidence dan solution hypothesis
 
-{{< include ../includes/evidence-template.md >}}
+Masalah yang sudah dikonfirmasi pada Minggu 5 dan diuji pada Minggu 6: koordinator kelompok menanggung penyatuan dan penagihan tugas sendirian, tanpa kesepakatan di awal, dan merasa tidak enak menagih. Pada Minggu 6, Rian (anggota kelompok) menyatakan tidak tahu tenggat internal, dan Kak Bayu (asisten) menyatakan catatan kontribusi per orang adalah hal yang bisa mereka lihat saat penilaian. Nama-nama adalah nama samaran.
+
+**Solution hypothesis:** lembar kesepakatan satu halaman di awal tugas kelompok, berisi pembagian bagian, tenggat internal, format file, dan checklist yang diisi anggota sendiri, tanpa aplikasi baru.
+
+| Problem | Mechanism | Expected benefit | Value bagi target |
+|---|---|---|---|
+| Tenggat internal tidak jelas bagi anggota | Tenggat tiap bagian tertulis di lembar kesepakatan | Anggota tahu kapan bagiannya harus selesai | Nara tidak perlu menagih satu per satu |
+| Format file berbeda-beda | Format disepakati di awal | Penyatuan tidak perlu mengerjakan ulang | Nara tidak perlu begadang merapikan |
+| Mengingatkan terasa seperti menagih | Checklist status diisi tiap anggota sendiri | Status terlihat tanpa ditanya | Mengingatkan tidak lagi jadi tugas pribadi Nara |
+
+**Fitur yang saya pangkas:** aplikasi atau bot pengingat otomatis dan sistem poin atau ranking kontribusi, karena tidak ada evidence bahwa target membutuhkannya dan keduanya menambah beban atau kekakuan.
+
+## Konteks performance
+
+**Tanggal dan setting:** [ISI TANGGAL], [ISI MEDIA: tatap muka, chat, atau telepon]. Saya menyampaikan satu pitch kepada Nara.
+
+**Persons dan relationship:** Nara (nama samaran), rekan mahasiswa yang menjadi koordinator de facto di kelompok kuliah, narasumber wawancara Minggu 5.
+
+**Objective dan initial state:** Saya ingin melihat apakah solusi ini terhubung dengan masalah Nara dan menumbuhkan minat. Initial state: Nara problem aware, dan pitch Minggu 6 sudah menggeser fokus ke rasa tidak enak menagih.
+
+## Pitch dan demonstration
+
+**Pitch (berdasarkan draf yang disusun Claude, 85 kata):**
+
+> "Kemarin kamu cerita begadang menyatukan tugas karena dua bagian belum masuk, dan nggak enak harus menagih. Gimana kalau di awal tugas kelompok kita bikin kesepakatan satu halaman? Isinya: siapa mengerjakan bagian apa, tenggat internal tiap bagian, format file, dan satu cara mengingatkan yang disepakati bersama, misalnya checklist yang dicentang tiap orang sendiri. Jadi mengingatkan bukan lagi tugas kamu pribadi, dan anggota tahu kapan bagiannya harus selesai. Ini tidak menjamin semua tepat waktu, dan butuh anggota mau menyepakatinya. Menurutmu cocok kita coba di tugas kelompok berikutnya?"
+
+[ISI: jika kalimat yang Anda ucapkan berbeda dari draf di atas, ganti dengan kalimat yang benar-benar diucapkan.]
+
+**Demonstration:** [ISI: apa yang Anda tunjukkan kepada Nara (misalnya halaman kesepakatan di Docs/Sheets), atau tulis bahwa tidak ada demonstrasi dan pitch disampaikan lisan.]
+
+## Respons dan state assessment
+
+**Respons Nara:**
+
+> "Idenya bagus sih, terutama bagian deadline internal sama format file. Soalnya masalah kemarin bukan cuma orang telat ngumpulin, tapi formatnya juga beda-beda. Cuma kalau ada anggota yang nggak disiplin, checklist-nya juga nggak terlalu membantu. Menurut gue jangan terlalu banyak kolom, cukup nama, bagian tugas, deadline, sama status. Gue tertarik buat nyobain di tugas kelompok berikutnya."
+
+| Aspek | Hasil |
+|---|---|
+| Hidden concern | Anggota kelompok mungkin tidak disiplin mengisi checklist. |
+| Sinyal Interest | Bersedia mencoba solusi di tugas kelompok berikutnya. |
+| Fitur yang disukai | Tenggat internal, pembagian tugas, dan format file. |
+| Masukan | Checklist harus sederhana dan tidak terlalu banyak kolom. |
+| State sesudah | Interest: ia menghubungkan solusi dengan masalahnya dan bersedia mencoba, tetapi belum ada komitmen waktu atau implementasi. |
+
+## Hidden concern dan adaptation
+
+Concern utama Nara bukan pada solusinya sendiri, melainkan pada apakah anggota akan benar-benar mengisi checklist. Fitur yang paling ia hargai justru yang paling sederhana (tenggat dan format), bukan checklist.
+
+**Adaptasi:** Checklist saya sederhanakan menjadi empat kolom: nama, tugas, tenggat, dan status. Keputusan: solusi dipertahankan, checklist disederhanakan. Efektivitasnya belum teruji karena baru satu orang yang ditanya dan solusi belum dipakai di tugas kelompok nyata.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Nara menilai solusi dari pengalaman nyatanya dan menyebut dua hal konkret (tenggat dan format), bukan sekadar "bagus". |
+| Objective & state | Tujuan: menumbuhkan Interest. Respons menunjukkan Interest ("tertarik buat nyobain"), tetapi bukan komitmen. |
+| Repertoire & language | Pitch menghubungkan kembali dengan cerita Nara, menawarkan mekanisme sederhana tanpa aplikasi, menyebut batas ("tidak menjamin semua tepat waktu"), dan menutup dengan pertanyaan. |
+| Response & adaptation | Hidden concern soal kedisiplinan anggota dan masukan soal kolom mengubah desain checklist. |
+| Agreement/action | Nara bersedia mencoba di tugas berikutnya. Belum ada tanggal atau tugas yang disepakati. |
+| Relationship outcome | Nara terbuka memberi masukan dan keberatan, bukan hanya menyetujui. |
+
+## Evidence, AI, dan feedback
+
+- Catatan respons Nara dan tabel hasil di atas.
+- Dua versi checklist: sebelum dan sesudah masukan Nara.
+- Respons Nara berasal dari percakapan saya dengannya, bukan dari AI.
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Claude (Anthropic) menyusun solution hypothesis, matriks detoks fitur, draf pitch, dan halaman ini dari catatan saya.
+- **Prompt atau instruksi penting:** Meminta draf solusi berdasarkan masalah dan respons dari Minggu 5 dan 6.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Draf pitch saya gunakan sebagai dasar. Respons Nara, hidden concern, perubahan checklist, dan keputusan berasal dari saya setelah bertemu Nara. Dua fitur (aplikasi pengingat dan sistem poin) dipangkas.
+- **Pemeriksaan accuracy, privacy, dan authority:** Nama disamarkan. Efektivitas solusi tidak diklaim karena belum diuji.
+- **Apa yang tetap saya pelajari sebagai manusia:** Fitur yang paling dihargai target adalah yang paling sederhana, dan keberatan nyata biasanya soal perilaku orang lain, bukan soal solusinya.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Masukan Nara: checklist jangan terlalu banyak kolom, dan kedisiplinan anggota bisa menjadi hambatan.
+
+**Adaptation/replay:** Checklist disederhanakan menjadi nama, tugas, tenggat, dan status. Versi baru belum diuji ulang ke Nara.
+
+**Next practice:** Mencoba lembar kesepakatan di tugas kelompok berikutnya, dan menanyakan keraguan target sebelum demonstrasi, bukan menunggu mereka menyebutkannya.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | — | — |
+| Objective & State | — | — |
+| Repertoire, Language & AI | — | — |
+| Response & Adaptation | — | — |
+| Agreement, Action & Relationship | — | — |
+
+**Total:** — / 20

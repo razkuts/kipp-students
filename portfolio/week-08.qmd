@@ -2,7 +2,7 @@
 title: "Portfolio Minggu 8 — UTS KIPP"
 week: 8
 status: "Siap dinilai"
-self_score: "—"
+self_score: "85,00"
 assessor_score: "—"
 description: "Paper MBTI/PASK dan lima laporan chatbox UTS (Sesi 1, 2a, 2b, 3a, 3b)."
 categories: [Assessment, UTS]
@@ -37,11 +37,11 @@ categories: [Assessment, UTS]
 
 | Komponen | Penilaian diri | Usulan AI (belum dimoderasi) | Nilai resmi |
 |---|---|---|---|
-| Sesi 1 | — | 70,83 | — |
-| Sesi 2a | — | 83,33 | — |
-| Sesi 2b | — | 91,67 | — |
-| Sesi 3a | — | 83,33 | — |
-| Sesi 3b | — | 87,50 | — |
+| Sesi 1 | 85,00 | 70,83 | — |
+| Sesi 2a | 85,00 | 83,33 | — |
+| Sesi 2b | 85,00 | 91,67 | — |
+| Sesi 3a | 85,00 | 83,33 | — |
+| Sesi 3b | 85,00 | 87,50 | — |
 | Paper | — | — | — |
 
 Nilai akhir UTS resmi: Belum dihitung.

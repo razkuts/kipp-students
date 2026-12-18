@@ -18,8 +18,119 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 - Problem/opportunity pitch serta evidence.
 - Response, state sesudah pitch, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Target map
 
-{{< include ../includes/evidence-template.md >}}
+Masalah yang saya bawa sama dengan Minggu 5: koordinator kelompok yang menanggung penyatuan tugas dan merasa tidak enak menagih. Semua nama di bawah adalah nama samaran.
+
+| Peran | Siapa | Relevansi | State awal (tebakan saya) |
+|---|---|---|---|
+| Pengguna | Nara, teman sekelas yang menjadi koordinator de facto | Menanggung beban menyatukan dan menagih | Problem aware |
+| Pelaksana | Rian, teman satu kelompok Basdat yang bagiannya sering telat | Pihak yang ditagih | Mungkin belum sadar |
+| Pengambil keputusan | Kak Bayu, asisten mata kuliah | Bisa mengatur format dan penilaian tugas kelompok | Belum tahu |
+
+## Konteks performance
+
+**Tanggal dan setting:** 19 November 2026, secara tatap muka. Saya menyampaikan satu pitch kepada masing-masing dari tiga orang.
+
+**Persons dan relationship:** Tiga orang di atas, semuanya dalam lingkup kuliah. Nama asli tidak dicantumkan.
+
+**Objective dan initial state:** Saya ingin membuat tiap orang mengakui bahwa masalah penyatuan dan penagihan tugas kelompok relevan bagi dirinya. Initial state: masing-masing orang bisa berada di state yang berbeda terhadap masalah ini.
+
+## Pitch dan respons
+
+Setiap pitch memakai formula observasi → dampak → periksa dengan batas 45 kata. Jumlah kata dihitung dari teks pitch.
+
+### 1. Nara (Pengguna)
+
+**Pitch awal (29 kata):**
+
+> "Minggu lalu kamu begadang sampai jam 2 menyatukan tugas Basdat karena dua bagian belum masuk. Akibatnya kamu mengantuk saat kuis. Apakah ini masih jadi hal yang ingin kamu kurangi?"
+
+**Respons:**
+
+> "Iya sih masih. Tapi sebenernya bukan begadangnya doang yang gue males. Gue males jadi orang yang nagih, kayak jadi galak gitu."
+
+**State sesudah:** Problem aware, tetapi ragu bahwa solusinya hanya soal mengatur waktu. Menurut respons ini, masalahnya lebih ke peran sosial.
+
+**Adaptasi:** Pitch awal terlalu fokus ke begadang. Saya menggesernya ke rasa tidak enak menagih dan bertanya langsung mana yang ingin dikurangi.
+
+**Pitch revisi (30 kata):**
+
+> "Minggu lalu kamu begadang sampai jam 2 menyatukan tugas karena dua bagian belum masuk, dan harus terus mengingatkan. Yang ingin kamu kurangi itu begadangnya, atau rasa tidak enak saat menagih?"
+
+### 2. Rian (Pelaksana)
+
+**Pitch awal (32 kata):**
+
+> "Dalam satu wawancara, seorang koordinator bilang harus begadang menyatukan tugas karena dua bagian belum masuk dan formatnya berbeda. Nilai satu kelompok ikut terdampak. Apakah kamu juga pernah merasa tenggat mepet seperti itu?"
+
+**Respons** (agak defensif):
+
+> "Eh bentar, gue tuh bukan nggak mau ngerjain. Gue nggak tau deadline internalnya kapan, nggak ada yang bilang jelas. Taunya cuma deadline dosen."
+
+**State sesudah:** Sadar ada masalah, tetapi dari sisi lain: ia merasa kekurangan informasi, bukan merasa telat.
+
+**Adaptasi:** Kalimat yang berkesan "menagih" membuatnya defensif. Saya menghapusnya dan membuka dengan pengalaman bingungnya soal kapan bagiannya harus selesai.
+
+**Pitch revisi (29 kata):**
+
+> "Seorang koordinator cerita ia menyatukan tugas sendirian karena ada bagian belum masuk. Salah satu sebabnya, tenggat internal tidak jelas bagi semua anggota. Pernahkah kamu bingung kapan bagianmu harus selesai?"
+
+### 3. Kak Bayu (Pengambil keputusan)
+
+**Pitch awal (33 kata):**
+
+> "Dari satu wawancara mahasiswa, tugas kelompok sering berakhir dengan satu orang menyatukan dan menagih sendirian karena tidak ada kesepakatan di awal. Ini baru satu cerita, bukan data. Apakah Bapak/Ibu juga melihat pola ini?"
+
+**Respons:**
+
+> "Hmm, wajar sih itu. Tapi kami nggak bisa ngatur internal kelompok. Kalau ada catatan kontribusi per orang, itu baru bisa kami lihat pas nilai."
+
+**State sesudah:** Aware, tetapi bukan prioritas baginya. Ia tertarik hanya jika masalahnya berkaitan dengan penilaian.
+
+**Adaptasi:** Pertanyaan "apakah Bapak/Ibu melihat pola ini" terlalu terbuka. Saya menggantinya dengan pertanyaan soal pencatatan kontribusi dan penilaian, yang ia anggap relevan.
+
+**Pitch revisi (25 kata):**
+
+> "Dari satu wawancara mahasiswa, koordinator kelompok sering menanggung penyatuan tugas sendirian. Ini satu cerita, bukan data. Apakah kontribusi anggota selama ini dicatat, dan memengaruhi penilaian?"
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Tiga orang punya peran dan kepentingan berbeda: Nara peduli peran sosialnya sebagai penagih, Rian merasa kekurangan informasi tenggat, Kak Bayu hanya tertarik pada hal yang menyentuh penilaian. |
+| Objective & state | Saya menebak state awal tiga orang, lalu mengubah penilaian state tiap orang setelah mendengar responsnya. Nara tetap problem aware tetapi bergeser fokusnya, Rian sadar dari sisi lain, Kak Bayu aware tetapi bukan prioritas. |
+| Repertoire & language | Pitch ringkas dengan observasi, dampak, dan pertanyaan periksa. Pitch ke Kak Bayu menyebut "satu cerita, bukan data" untuk membatasi klaim. |
+| Response & adaptation | Tiga respons mengubah pitch saya: dari begadang ke rasa tidak enak menagih (Nara), dari "ditagih" ke bingung tenggat (Rian), dari pertanyaan terbuka ke soal pencatatan kontribusi dan penilaian (Kak Bayu). |
+| Agreement/action | Tidak ada kesepakatan formal dalam catatan saya. Yang diperoleh adalah informasi tentang cara masing-masing memandang masalah. |
+| Relationship outcome | Ketiganya mau menanggapi. Rian sempat defensif dan saya mengubah pendekatan. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Claude (Anthropic) menyusun draf awal target map dan tiga pitch awal, dan menyusun halaman ini dari catatan saya.
+- **Prompt atau instruksi penting:** Meminta draf target map dan pitch berdasarkan masalah dari Minggu 5, lalu menyusun hasil dari catatan saya.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Tiga pitch awal saya sampaikan sesuai draf. Seluruh respons, penilaian state, adaptasi, pitch revisi, dan refleksi berasal dari saya setelah bertemu ketiga orang.
+- **Pemeriksaan accuracy, privacy, dan authority:** Nama disamarkan. Saya menyatakan sampel hanya satu wawancara pada pitch ke pengambil keputusan.
+- **Apa yang tetap saya pelajari sebagai manusia:** Membaca respons orang dan mengubah bingkai pitch saat bingkai saya sendiri yang keliru.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Respons langsung dari tiga target (lihat bagian Pitch dan respons).
+
+**Adaptation/replay:** Tiga pitch direvisi berdasarkan respons masing-masing. Pitch revisi belum diuji ulang ke target.
+
+**Refleksi:** Dua dari tiga pitch saya meleset karena saya membingkai masalah dari sudut pandang saya sendiri (soal tagih-menagih), bukan sudut pandang mereka. Rian bahkan tidak merasa dirinya "yang ditagih". Dari sini terlihat asumsi awal saya ("anggota malas") masih menempel di pitch.
+
+**Next practice:** Sebelum menyusun pitch, bertanya satu pertanyaan terbuka tentang bagaimana orang itu memandang masalahnya, lalu membingkai pitch dari sudut pandangnya, bukan dari sudut pandang saya.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | — |
+| Objective & State | 3 | — |
+| Repertoire, Language & AI | 3 | — |
+| Response & Adaptation | 3 | — |
+| Agreement, Action & Relationship | 3 | — |
+
+**Total:** 15 / 20

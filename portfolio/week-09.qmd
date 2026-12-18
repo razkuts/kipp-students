@@ -18,8 +18,98 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 - Feature–benefit–value–outcome chain.
 - Risk, evidence threshold, response, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** [ISI TANGGAL], [ISI MEDIA: tatap muka, chat, atau telepon]. Percakapan dengan satu orang.
+
+**Persons dan relationship:** Rian (nama samaran), teman satu kelompok Basdat, yang pada Minggu 6 menyatakan tidak tahu tenggat internal kelompok.
+
+**Objective dan initial state:** Saya ingin membangun desired state bersama Rian dan menguji apakah lembar kesepakatan satu halaman layak ia pertimbangkan. Initial state: pada Minggu 6, Rian sadar ada masalah dari sisi lain (kurang informasi tenggat). Saya belum tahu desired state-nya sendiri.
+
+## Current dan desired state
+
+| Elemen | Rumusan target, bukan asumsi saya |
+|---|---|
+| Current state | Dari Minggu 6: Rian tidak tahu tenggat internal kelompok dan hanya tahu tenggat dari dosen. |
+| Desired state | "Semua orang harus tahu tanggung jawab masing-masing dan deadline-nya jelas. Jadi nggak ada yang bingung harus ngapain." |
+| Value | Tidak ada yang bingung harus mengerjakan apa. |
+| Hal yang harus dipertahankan | Fleksibilitas komunikasi: "Jangan sampai semuanya terlalu formal." |
+| Acceptable risk / concern | Takut menjadi kerjaan tambahan, apalagi jika anggota malas memperbarui checklist. |
+
+## Feature–benefit–value–outcome chain
+
+`Lembar kesepakatan satu halaman (pembagian tugas, tenggat internal, format file, checklist)` → anggota tahu bagian dan tenggatnya → tidak ada yang bingung harus mengerjakan apa → koordinator tidak perlu menagih satu per satu dan penyatuan tugas lebih lancar.
+
+Setiap panah adalah hipotesis, bukan fakta. Belum ada uji coba di tugas kelompok nyata.
+
+## Percakapan dan response
+
+> **Saya:** "Kalau tugas kelompok berikutnya berjalan lancar, menurut lu kondisinya kayak gimana?"
+> **Rian:** "Menurut gue semua orang harus tahu tanggung jawab masing-masing dan deadline-nya jelas. Jadi nggak ada yang bingung harus ngapain."
+>
+> **Saya:** "Apa yang harus nggak boleh hilang dari cara kelompok lu sekarang?"
+> **Rian:** "Fleksibilitas komunikasi sih. Jangan sampai semuanya terlalu formal."
+>
+> **Demo solusi:** Saya menjelaskan lembar kesepakatan satu halaman yang berisi pembagian tugas, tenggat internal, format file, dan checklist. [ISI: bagaimana disampaikan, lisan saja atau menunjukkan contoh lembar]
+>
+> **Saya:** "Apa yang bikin lu ragu buat nyoba ini?"
+> **Rian:** "Takutnya malah jadi kerjaan tambahan. Apalagi kalau anggota kelompoknya malas update checklist."
+
+| Aspek | Hasil |
+|---|---|
+| Desired state | Pembagian tugas jelas, tenggat diketahui semua anggota. |
+| Hal yang dipertahankan | Fleksibilitas komunikasi. |
+| Keberatan | Checklist berpotensi menambah pekerjaan. |
+| Hidden concern | Tidak semua anggota disiplin. |
+| Sinyal minat | Cukup tertarik, tetapi belum berkomitmen mencoba. |
+| State sesudah | Interest yang condong ke Desire (ia merumuskan desired state sendiri dan menyebut manfaat), tetapi belum ada komitmen. |
+
+## Risk, evidence threshold, dan adaptation
+
+**Tangga bukti yang saya gunakan:** Tingkat 1 (penjelasan mekanisme lembar kesepakatan). [ISI: tingkat bukti kedua yang Anda tunjukkan, misalnya contoh lembar (Tingkat 2), atau tulis bahwa hanya ada Tingkat 1.]
+
+**Keterbatasan bukti:** Belum ada uji coba di tugas kelompok nyata. Solusi belum dipakai siapa pun, dan efektivitasnya belum terbukti.
+
+**Risiko yang disebut target:** Tambahan beban administrasi dan anggota yang tidak disiplin memperbarui checklist.
+
+**Adaptation:** Checklist dibuat sesederhana mungkin dan disesuaikan agar tetap fleksibel, tidak formal. Keputusan: solusi dipertahankan, checklist disederhanakan.
+
+**Evidence threshold (apa yang akan meyakinkan):** Lembar dipakai di satu tugas kelompok dan checklist terisi tanpa menjadi beban tambahan menurut anggota. [ISI jika Rian menyebut ukuran lain]
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Rian terbuka menyebut desired state sendiri dan keberatannya, dan menghargai fleksibilitas komunikasi. |
+| Objective & state | Tujuan: dari Interest menuju Desire. Rian menyebut desired state dan manfaat, tetapi belum berkomitmen. |
+| Repertoire & language | Dua pertanyaan terbuka sebelum demo (desired state, hal yang dipertahankan), lalu satu pertanyaan tentang keraguan. |
+| Response & adaptation | Keberatan soal beban tambahan dan kedisiplinan membuat saya menyederhanakan checklist. |
+| Agreement/action | Tidak ada kesepakatan formal. Rian cukup tertarik, belum berkomitmen. |
+| Relationship outcome | Rian terbuka menyatakan keberatan; tidak ada tanda tekanan dalam catatan saya. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Claude (Anthropic) menyusun draf matriks jembatan batin, daftar pertanyaan percakapan, dan antisipasi keberatan, dan menyusun halaman ini dari catatan saya.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Tiga pertanyaan pembuka dari draf saya gunakan. Seluruh jawaban Rian, keberatan, hidden concern, dan keputusan perubahan berasal dari saya setelah bertemu Rian. AI tidak menyusun respons Rian.
+- **Pemeriksaan accuracy, privacy, dan authority:** Nama disamarkan. Tidak ada klaim efektivitas.
+- **Apa yang tetap saya pelajari sebagai manusia:** Target menilai solusi dari beban yang ia bayangkan, bukan dari manfaat yang saya tekankan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Keberatan Rian: beban tambahan dan kedisiplinan anggota; ia ingin fleksibilitas dipertahankan.
+
+**Adaptation/replay:** Checklist dibuat sesederhana mungkin. Belum diuji ulang ke Rian.
+
+**Next practice:** Mencoba lembar di satu tugas kelompok nyata dan mencatat hasilnya, supaya klaim berikutnya bisa bertumpu pada data, bukan hanya penjelasan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | — | — |
+| Objective & State | — | — |
+| Repertoire, Language & AI | — | — |
+| Response & Adaptation | — | — |
+| Agreement, Action & Relationship | — | — |
+
+**Total:** — / 20

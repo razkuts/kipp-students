@@ -18,8 +18,118 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 - Transcript/paraphrase serta problem impact dan constraint.
 - Shared problem statement yang dikonfirmasi partner.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 5](../examples/week-05.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Initial assumption dan rencana discovery
+
+Sebelum wawancara, saya menulis asumsi awal: *"Masalah utamanya anggota kelompok pada males dan nggak kontribusi, jadi narasumber capek ngerjain sendirian."*
+
+Pertanyaan discovery yang saya pakai, berurutan:
+
+1. Ceritakan kegiatan sehari-hari saat ada tugas kelompok (pembuka).
+2. Ceritakan terakhir kali hal itu terjadi (kejadian konkret).
+3. Apa akibatnya terhadap waktu, uang, atau mood (dampak).
+4. Siapa lagi yang terdampak.
+5. Kalau masalah ini selesai, kondisinya seperti apa (kondisi ideal).
+6. Apa yang membuat sulit diperbaiki (kendala).
+7. Sekarang diakali dengan cara apa (workaround).
+
+## Konteks performance
+
+**Tanggal dan setting:** [ISI TANGGAL WAWANCARA]. Wawancara sekitar 15 menit tentang kerja kelompok kuliah. Narasumber meminta wawancara tidak dilakukan di kantin karena berisik. [ISI TEMPAT ATAU MEDIA WAWANCARA]
+
+**Persons dan relationship:** Narasumber, dengan nama samaran **Nara**, adalah rekan mahasiswa yang sering menjadi koordinator kelompok tanpa ditunjuk. Nama asli tidak dicantumkan.
+
+**Objective dan initial state:** Saya ingin memahami masalah kerja kelompok dari sudut pandang Nara sebelum mengusulkan apa pun. Initial state: saya berasumsi masalahnya adalah anggota yang malas dan tidak berkontribusi.
+
+## Evidence
+
+::: {.evidence-block}
+**Izin wawancara (chat):** *"Nar, gue lagi tugas kuliah, boleh wawancara sekitar 15 menit soal kerja kelompok? Nama lu gue samarin, dan boleh gue catat sambil rekam suara?"* Nara menjawab: *"Boleh, tapi jangan di kantin ya, berisik."*
+
+**Transkrip (disingkat):**
+
+> **Pembuka**
+> **Saya:** Nar, ceritain dong, biasanya lu ngapain aja kalau ada tugas kelompok?
+> **Nara:** Biasanya sih awalnya bikin grup WA dulu, terus bagi-bagi tugas. Tapi ujung-ujungnya gue yang jadi koordinator, padahal nggak pernah ditunjuk jadi ketua.
+>
+> **1. Kejadian**
+> **Saya:** Ceritain terakhir kali itu kejadian. Apa yang terjadi?
+> **Nara:** Minggu lalu, tugas Basdat. Deadline Jumat jam 23.59. Kamis malam, dua orang belum kirim bagiannya. Satu bilang "bentar lagi", satu cuma di-read doang. Akhirnya gue begadang sampai jam 2 buat nyatuin file, terus ngerjain ulang bagian si satu orang itu karena formatnya beda semua.
+>
+> **2. Dampak**
+> **Saya:** Habis itu apa akibatnya? Kena ke waktu, uang, atau mood?
+> **Nara:** Waktu sama mood sih. Jumat paginya gue ngantuk banget, hampir nggak bisa fokus pas kuis. Mood-nya juga jelek, jadi males ngomong sama anak-anak itu.
+>
+> **3. Terdampak**
+> **Saya:** Siapa lagi yang kena?
+> **Nara:** Anggota yang rajin kena juga, soalnya mereka ikut cemas nungguin. Terus nilai satu kelompok kan sama, jadi kalau hasilnya jelek, semuanya kena.
+>
+> **4. Kondisi ideal**
+> **Saya:** Kalau masalah ini beres, kondisinya kayak gimana?
+> **Nara:** Ya semua tahu bagiannya apa, kapan harus kelar, dan nggak ada yang ngilang pas mepet. Terus gue nggak perlu ngecek satu-satu kayak nagih utang.
+>
+> **5. Kendala**
+> **Saya:** Apa yang bikin susah dibenerin: waktu, biaya, aturan, atau skill?
+> **Nara:** Kayaknya bukan skill sih. Lebih ke nggak enak negur. Namanya temen sekelas, takut dianggap sok ngatur. Terus jadwal kita juga beda-beda, ada yang kerja part-time.
+>
+> **Workaround**
+> **Saya:** Sekarang lu ngakalin pakai cara apa?
+> **Nara:** Gue pasang deadline internal, dua hari sebelum deadline asli. Terus gue chat satu-satu, bukan di grup, biar nggak malu-maluin. Tapi capek juga.
+>
+> **Probing**
+> **Saya:** Maksud lu "nggak enak negur" itu gimana?
+> **Nara:** Ya misal ada yang telat, gue mau bilang tegas tapi takut dia tersinggung. Jadi gue cuma nanya "udah sampai mana?" berkali-kali, padahal maksudnya nagih.
+> **Saya:** Seberapa sering kejadiannya?
+> **Nara:** Hampir tiap tugas kelompok. Terakhir ya minggu lalu itu.
+
+**Parafrase dan konfirmasi di akhir wawancara:**
+
+> **Saya:** Jadi gue simpulin ya. "Mahasiswa yang jadi koordinator kelompok butuh cara supaya semua anggota jelas bagiannya dan selesai tepat waktu tanpa harus ditagih satu-satu, karena kalau nggak, dia begadang dan mood-nya jelek, dengan batasan nggak enak negur teman dan jadwal anggota yang beda-beda. Bener gitu? Ada yang gue salah tangkep?"
+> **Nara:** Hampir. Bukan "ditagih satu-satu", tapi "diingetin tanpa kelihatan nagih". Gue nggak masalah ngingetin, masalahnya gue nggak mau kelihatan galak. Terus "jadwal beda" itu bukan alasan utama sih, lebih ke nggak ada kesepakatan di awal.
+
+**Shared problem statement yang dikonfirmasi Nara:**
+
+> "Mahasiswa yang jadi koordinator de facto di kerja kelompok butuh cara supaya semua anggota jelas bagiannya dan selesai tepat waktu, tanpa terkesan menagih, karena kalau nggak, dia begadang dan kehilangan fokus untuk kegiatan lain, dengan batasan nggak ada kesepakatan di awal dan rasa nggak enak negur teman."
+
+**Kata yang diubah Nara:** "ditagih satu-satu" menjadi "diingetin tanpa kelihatan nagih", dan "jadwal anggota yang beda" diganti "nggak ada kesepakatan di awal".
+
+**Keterbatasan evidence:** Ini satu wawancara dengan satu orang, sehingga belum membuktikan seberapa umum masalahnya. Transkrip di atas disingkat dari catatan wawancara; kutipan yang tampil tidak diubah artinya.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Nara adalah koordinator de facto yang peduli pada hubungan pertemanan: ia menahan diri menegur karena takut dianggap sok ngatur atau galak. Ia tidak pernah menyebut anggota "malas". |
+| Objective & state | Tujuan saya memahami masalah sebelum mengusulkan apa pun. Asumsi awal saya ("anggota malas") ternyata meleset: yang ia keluhkan adalah rasa tidak enak menagih dan tidak adanya kesepakatan di awal. |
+| Repertoire & language | Pertanyaan terbuka berurutan (kejadian, dampak, pihak terdampak, kondisi ideal, kendala, workaround), satu pertanyaan klarifikasi ("nggak enak negur itu gimana?"), satu pertanyaan frekuensi, dan parafrase penutup. Bahasa santai (gue/lu) sesuai hubungan kami. |
+| Response & adaptation | Nara mengoreksi dua frasa pada parafrase saya, dan saya mengganti keduanya di rumusan akhir. Kelemahan saya: probing atas "nggak enak negur" baru saya lakukan di akhir, bukan saat ia mengatakannya. |
+| Agreement/action | Problem statement disetujui Nara secara lisan setelah dikoreksi. Tidak ada tindak lanjut lain yang disepakati dalam catatan saya. |
+| Relationship outcome | Nara bersedia diwawancarai, bercerita terbuka tentang pengalaman terakhirnya, dan mengoreksi rumusan saya secara langsung. |
+
+## Penggunaan AI
+
+- **Alat dan peran AI:** Claude (Anthropic) menyiapkan panduan wawancara (urutan pertanyaan, probing, cara menutup dengan parafrase) dan menyusun halaman portfolio ini dari catatan saya.
+- **Prompt atau instruksi penting:** Meminta AI membuat panduan wawancara, lalu menyusun hasil dari catatan wawancara yang saya tulis sendiri.
+- **Bagian output yang digunakan, diubah, atau ditolak:** Urutan pertanyaan dari panduan saya pakai. Wawancara, jawaban Nara, asumsi awal, rumusan masalah, dan refleksi berasal dari saya sendiri. AI tidak menjalankan atau mengarang bagian wawancara.
+- **Pemeriksaan accuracy, privacy, dan authority:** Nama narasumber disamarkan dan data pribadi yang tidak perlu tidak dimasukkan. Rumusan masalah akhir sudah dikoreksi dan disetujui Nara.
+- **Apa yang tetap saya pelajari sebagai manusia:** Menahan asumsi sendiri dan menggali pernyataan kunci saat itu juga, bukan nanti.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Nara mengoreksi parafrase saya: bukan "ditagih satu-satu" tetapi "diingetin tanpa kelihatan nagih", dan "jadwal beda" bukan alasan utama, melainkan tidak adanya kesepakatan di awal.
+
+**Adaptation/replay:** Dua frasa tersebut saya ganti di rumusan akhir. Dalam refleksi, saya juga mencatat bahwa saya sempat terbawa asumsi awal dan hampir menyimpulkan "anggota malas", padahal Nara tidak pernah mengatakannya.
+
+**Next practice:** Saat narasumber mengucapkan kalimat inti (seperti "nggak enak negur"), langsung gali saat itu juga dengan pertanyaan klarifikasi, bukan melanjutkan ke pertanyaan berikutnya.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | — |
+| Objective & State | 3 | — |
+| Repertoire, Language & AI | 3 | — |
+| Response & Adaptation | 3 | — |
+| Agreement, Action & Relationship | 3 | — |
+
+**Total:** 15 / 20

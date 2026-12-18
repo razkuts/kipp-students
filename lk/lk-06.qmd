@@ -33,7 +33,7 @@ Sebelum menulis, ingat kembali dua formula utama untuk memperoleh perhatian seca
 Pilihlah satu masalah atau peluang nyata yang ada di sekitar kampus Anda saat ini (misalnya: antrean kantin, pemborosan makanan, sistem parkir, birokrasi surat izin, atau pengelolaan sampah). Deskripsikan masalah tersebut dalam satu kalimat yang jernih dan berbasis fakta objektif, bukan penilaian karakter atau generalisasi.
 
 *   *Draf Masalah Kampus Anda:*
-    `_________________________________________________________________________________________________________________`
+    Koordinator kelompok tugas kuliah menanggung penyatuan dan penagihan tugas sendirian karena tidak ada kesepakatan pembagian tugas dan tenggat di awal, sehingga ia begadang dan merasa tidak enak menagih teman.
 
 ---
 
@@ -42,10 +42,10 @@ Identifikasi tiga pribadi spesifik yang mewakili tiga peran berbeda terkait masa
 
 | Dimensi Analisis | Pihak 1: Pengguna (User) | Pihak 2: Pelaksana (Operator) | Pihak 3: Pengambil Keputusan (Decision Maker) |
 | :--- | :--- | :--- | :--- |
-| **Siapa Perannya?** *(Contoh: Mahasiswa, staf kasir, kepala sarpras)* | | | |
-| **Apa Tujuannya?** *(Apa yang ingin dicapainya terkait situasi ini?)* | | | |
-| **Apa Hambatan/Kendala utamanya?** *(Otoritas, waktu, biaya, tenaga?)* | | | |
-| **Di Mana Keadaan TAIDA Awalnya?** *(Belum sadar / baru memperhatikan?)* | | | |
+| **Siapa Perannya?** *(Contoh: Mahasiswa, staf kasir, kepala sarpras)* | Nara, teman sekelas yang menjadi koordinator de facto kelompok | Rian, teman satu kelompok Basdat yang bagiannya sering telat | Kak Bayu, asisten mata kuliah |
+| **Apa Tujuannya?** *(Apa yang ingin dicapainya terkait situasi ini?)* | Semua anggota jelas bagiannya dan selesai tepat waktu tanpa terkesan menagih | Mengetahui kapan bagiannya harus selesai (menurut responsnya) | Penilaian tugas kelompok berjalan adil (tujuan ini saya simpulkan dari responsnya) |
+| **Apa Hambatan/Kendala utamanya?** *(Otoritas, waktu, biaya, tenaga?)* | Rasa tidak enak menegur teman, belum ada kesepakatan di awal | Tenggat internal tidak dikomunikasikan jelas | Tidak bisa mengatur internal kelompok; hanya bisa melihat catatan kontribusi saat menilai |
+| **Di Mana Keadaan TAIDA Awalnya?** *(Belum sadar / baru memperhatikan?)* | Problem aware (tebakan awal) | Mungkin belum sadar (tebakan awal) | Belum tahu (tebakan awal) |
 
 ---
 
@@ -55,23 +55,20 @@ Tuliskan pitch perhatian khusus untuk masing-masing pihak menggunakan salah satu
 #### **Pitch untuk Pihak 1: Pengguna (User)**
 *   *Gokus Relevansi:* Kenyamanan langsung, waktu, kemudahan, atau kepastian [226].
 *   *Draf Pitch (Maks. 45 kata):*
-    `_________________________________________________________________________________________________________________`
-    `_________________________________________________________________________________________________________________`
-*   *Jumlah Kata:* ______ kata (Wajib $\le$ 45 kata) [218].
+    Minggu lalu kamu begadang sampai jam 2 menyatukan tugas karena dua bagian belum masuk, dan harus terus mengingatkan. Yang ingin kamu kurangi itu begadangnya, atau rasa tidak enak saat menagih?
+*   *Jumlah Kata:* 30 kata (Wajib $\le$ 45 kata)
 
 #### **Pitch untuk Pihak 2: Pelaksana (Operator)**
 *   *Fokus Relevansi:* Beban kerja harian, proses kerja, kejelasan instruksi, atau kendala teknis lapangan [230, 240].
 *   *Draf Pitch (Maks. 45 kata):*
-    `_________________________________________________________________________________________________________________`
-    `_________________________________________________________________________________________________________________`
-*   *Jumlah Kata:* ______ kata (Wajib $\le$ 45 kata) [218].
+    Seorang koordinator cerita ia menyatukan tugas sendirian karena ada bagian belum masuk. Salah satu sebabnya, tenggat internal tidak jelas bagi semua anggota. Pernahkah kamu bingung kapan bagianmu harus selesai?
+*   *Jumlah Kata:* 29 kata (Wajib $\le$ 45 kata)
 
 #### **Pitch untuk Pihak 3: Pengambil Keputusan (Decision Maker)**
 *   *Fokus Relevansi:* Kebijakan, efisiensi anggaran, reputasi organisasi, risiko, atau dampak jangka panjang [230].
 *   *Draf Pitch (Maks. 45 kata):*
-    `_________________________________________________________________________________________________________________`
-    `_________________________________________________________________________________________________________________`
-*   *Jumlah Kata:* ______ kata (Wajib $\le$ 45 kata) [218].
+    Dari satu wawancara mahasiswa, koordinator kelompok sering menanggung penyatuan tugas sendirian. Ini satu cerita, bukan data. Apakah kontribusi anggota selama ini dicatat, dan memengaruhi penilaian?
+*   *Jumlah Kata:* 25 kata (Wajib $\le$ 45 kata)
 
 ---
 
@@ -88,11 +85,11 @@ Mintalah rekan Anda memberikan umpan balik menggunakan format kalimat berikut (h
 > **"Ketika Anda menyampaikan bagian [sebutkan kalimat Anda], saya mengamati respons nonverbal/verbal saya berupa [sebutkan responsnya]. Hal itu menunjukkan bahwa perhatian saya [terbangun/terganggu/bingung] karena [sebutkan alasannya]. Saya menyarankan Anda untuk [rekomendasi perbaikan]."** [242]
 
 *   *Catatan Umpan Balik Rekan 1 (untuk Pitch Pengguna):*
-    `_________________________________________________________________________________________________________________`
+    Nara (Pengguna): "Iya sih masih. Tapi sebenernya bukan begadangnya doang yang gue males. Gue males jadi orang yang nagih, kayak jadi galak gitu." Ini respons target sungguhan, bukan simulasi rekan.
 *   *Catatan Umpan Balik Rekan 2 (untuk Pitch Pelaksana):*
-    `_________________________________________________________________________________________________________________`
+    Rian (Pelaksana): "Eh bentar, gue tuh bukan nggak mau ngerjain. Gue nggak tau deadline internalnya kapan, nggak ada yang bilang jelas. Taunya cuma deadline dosen." Ia terlihat agak defensif.
 *   *Catatan Umpan Balik Rekan 3 (untuk Pitch Pengambil Keputusan):*
-    `_________________________________________________________________________________________________________________`
+    Kak Bayu (Pengambil keputusan): "Hmm, wajar sih itu. Tapi kami nggak bisa ngatur internal kelompok. Kalau ada catatan kontribusi per orang, itu baru bisa kami lihat pas nilai."
 
 ---
 
@@ -101,6 +98,15 @@ Setelah menerima umpan balik dan merevisi draf Anda, jawablah pertanyaan berikut
 1.  **Analisis Respons:** Isyarat verbal atau nonverbal apa yang paling jelas menunjukkan bahwa perhatian lawan bicara Anda telah diperoleh? [220]
 2.  **Koreksi Asumsi:** Asumsi awal apa yang Anda miliki tentang salah satu pihak yang ternyata keliru setelah Anda melakukan simulasi atau mendengar tanggapan mereka? [247]
 3.  **Pelajaran Etika:** Bagaimana Anda memastikan bahwa upaya Anda mendapatkan perhatian tidak berubah menjadi interupsi bising yang memaksakan kehendak atau memanipulasi emosi mereka? [212, 217]
+
+---
+
+
+**Jawaban refleksi:**
+
+1. **Analisis respons:** Isyarat yang paling jelas bahwa perhatian terbangun adalah ketika orangnya langsung membalas dengan sudut pandangnya sendiri: Nara menyebut rasa tidak enak menagih, dan Rian membantah dan menjelaskan bahwa ia kurang informasi tenggat. Kak Bayu bereaksi ketika pitch menyentuh penilaian.
+2. **Koreksi asumsi:** Saya mengira masalahnya soal begadang dan "anggota malas". Rian ternyata tidak merasa dirinya yang ditagih; ia merasa kurang informasi. Nara lebih terganggu oleh peran sosial sebagai penagih daripada oleh begadangnya.
+3. **Pelajaran etika:** Saya tidak menekan siapa pun untuk setuju. Saya menyatakan batas evidence ("satu cerita, bukan data") pada pitch ke Kak Bayu, dan saya mengubah kalimat yang membuat Rian defensif. Dalam pitch ke Rian dan Kak Bayu saya hanya menyebut "seorang koordinator" dan "satu wawancara mahasiswa", tanpa menyebut nama atau identitas Nara.
 
 ---
 
