@@ -5,11 +5,14 @@ title: "Review, Uji Pengguna, dan Revisi"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** C-P01 (06.04.01), [PR #35](https://github.com/azral1962/kipp-triune-academic-commons/pull/35). Hasil validasi (`check_artifacts.py`, `check_portal.py`): [ISI].
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Review lintas tim | [ISI: reviewer, tanggal, komentar substantif di PR #35] | [ISI] | [ISI tautan komentar] |
+| Uji paket oleh Tim 12 | Dua penguji Tim 12 (U03–U04) menguji Agent Package pada 6 Desember 2026. Agent Package menolak memilihkan solusi ketika diminta "pilihkan saja". Uji prompt P-P01 dilakukan pada 4 Desember 2026. | Bagian solusi diuji dan diperbaiki oleh Tim 12 (P-P02). Perbaikan dari putaran 1: menambah kolom faktor koreksi jam (default 1,5) dan alternatif B (tenggat internal dan kontrak kelompok). | [ISI tautan catatan uji] |
+| Uji pengguna di luar tim | [ISI: tugas, minimal 2 pengguna di luar tim, hasil dan batas uji. Menurut paper, belum ada uji case oleh pengguna dari luar tim selain uji Agent Package oleh dua penguji Tim 12.] | [ISI] | [ISI] |
 
 Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+
+**Deklarasi AI untuk paper:** AI generatif dipakai untuk menyusun draf paper dari file C-P01 dan catatan wawancara, serta memeriksa kutipan Buehler dkk. (1994) dan Belton dan Stewart (2002) terhadap halaman sumbernya. Angka dalam paper dicocokkan manual dengan C-P01. Pengujian memakai satu model AI, dan skor decision matrix adalah penilaian tim, bukan pengukuran. [ISI: alat AI, bagian yang dipakai atau ditolak, dan pemeriksaan manusia versi Anda sendiri.]

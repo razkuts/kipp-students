@@ -5,7 +5,17 @@ status: "Belum dimulai"
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:**
+
+- **Mahasiswa:** Muhammad Razka Adhitya, NIM 18225053 (kelas K-01).
+- **Tim dan tema:** Tim 11 (bekerja berpasangan dengan Tim 12), Tema 06 "AI untuk Pemecahan Masalah Akademik".
+- **Repo resmi:** [kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons).
+- **Artefak saya:** case study C-P01 (06.04.01), [PR #35](https://github.com/azral1962/kipp-triune-academic-commons/pull/35).
+- **Anggota lain Tim 11 dan NIM:** [ISI]
+- **Periode:** [ISI tanggal mulai] sampai showcase 7 Desember 2026.
+- **Status:** [ISI: PR #35 sudah di-merge atau masih menunggu, sesuai kenyataan]
+
+**Bukti terlampir:** [Paper TAIDA C-P01](bukti/Paper_TAIDA_C-P01.pdf) dan [slide TAIDA C-P01](bukti/Slide_TAIDA_C-P01.pdf).
 
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)

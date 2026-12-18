@@ -5,6 +5,20 @@ title: "Showcase dan Hasil"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+**Tautan artefak/katalog dan bahan atau bukti showcase:** [PR #35 (C-P01)](https://github.com/azral1962/kipp-triune-academic-commons/pull/35), [slide TAIDA C-P01](bukti/Slide_TAIDA_C-P01.pdf), dan [paper TAIDA C-P01](bukti/Paper_TAIDA_C-P01.pdf). Showcase dilaksanakan 7 Desember 2026.
+
+**Ringkasan slide (TAIDA):**
+
+| Tahap | Isi |
+|---|---|
+| Target | Tugas besar dimulai H-14 atau lebih awal, jam kerja minggu puncak paling banyak 25 jam, dan paling banyak dua malam tidur kurang dari enam jam. Kondisi awal: mulai sekitar H-6, minggu puncak 38 jam, lima malam tidur kurang dari enam jam. |
+| Attention | Tiga masalah untuk mahasiswa tingkat 1–2: beban tugas menumpuk, salah paham tentang sebab (tenggat adalah kendala, akar masalahnya perkiraan jam yang optimis), dan satu kasus utuh siklus PUDAL. |
+| Intent / Interest | Mengubah yang bisa dikendalikan mahasiswa (kapan melihat semua tenggat, kapan mulai, seberapa jujur memperkirakan jam), bukan tenggat pengampu. AI berperan sebagai penanya dan pengkritik, keputusan tetap pada mahasiswa. |
+| Design / Desire | Satu siklus PUDAL dengan satu kegagalan. Alternatif A (peta beban kerja semester dan cek mingguan 15 menit) unggul pada 10 dari 10 variasi bobot. Batas: angka putaran 1–2 berstatus ilustrasi, belum ada uji case dari luar tim, skor adalah penilaian tim. |
+| Action | 45 menit di awal semester, lalu 15 menit tiap minggu: kumpulkan semua tenggat, koreksi jam perkiraan dengan faktor 1,5, dan perbarui mingguan. Untuk tugas kelompok: pembagian tertulis, bagian anggota H-7, penggabungan H-3. |
+
+**Peran II, CI, dan AI:** [ISI: peran kecerdasan individual (kontribusi Anda), kolektif (kerja Tim 11 dan 12), dan artifisial (AI sebagai penanya dan pengkritik).]
+
+**Pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut:** [ISI]
 
 Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.

@@ -5,10 +5,10 @@ title: "Penugasan dan Kontribusi"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
 
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:** Tim 11 (dengan Tim 12), Tema 06, [repo kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons), periode [ISI] sampai 7 Desember 2026.
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| C-P01 (06.04.01), case study "Dari Kewalahan ke Rencana yang Bisa Diuji" | Catatan wawancara tiga calon pengguna (R01–R03, 3 Desember 2026) dan 40 catatan kendala. Rata-rata 3,7 tugas besar jatuh tempo dalam tujuh hari yang sama, pengerjaan dimulai sekitar H-6, dan jam nyata rata-rata 1,6 kali jam perkiraan. Tiga penyebab teratas menjelaskan 27 dari 40 catatan (67,5%): perkiraan waktu terlalu optimis (11), tenggat tersebar di banyak kanal (9), dan tidak ada tenggat internal kelompok (7). | Razka: penulis case study C-P01 dan paper TAIDA. Tim 11 memegang tahap memahami masalah (K-P01, S-P01, P-P01); Tim 12 memegang tahap memilih dan menguji solusi (K-P02, S-P02, P-P02). Peran anggota lain: [ISI] | [PR #35](https://github.com/azral1962/kipp-triune-academic-commons/pull/35). Issue: [ISI tautan] | [ISI: status PR #35 dan kendala]. Angka putaran 1 dan 2 berstatus kasus ilustrasi, bukan bukti lapangan. Status data R01–R03 dan putaran 1–2 menurut paper masih menunggu konfirmasi tim. |
 
 Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.

@@ -7,9 +7,9 @@ title: "Refleksi Individual"
 
 Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
 
-## [Nama — NIM]
+## Muhammad Razka Adhitya — 18225053
 
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi:** Penulis case study C-P01 ([PR #35](https://github.com/azral1962/kipp-triune-academic-commons/pull/35)) serta paper dan slide TAIDA untuk C-P01. [ISI: keputusan dan pekerjaan Anda sendiri yang dapat ditelusuri, dan tautan Issue atau komentar.]
+- **Komunikasi dan kolaborasi:** [ISI: satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda. Contoh dari bahan yang ada: kegagalan putaran 1 yang mengembalikan tim ke tahap Understand, dan Agent Package yang menolak memilihkan solusi. Tulis hanya jika Anda mengalaminya.]
+- **Integritas AI:** AI generatif dipakai untuk membantu menyusun draf paper dari file C-P01 dan catatan wawancara, dan memeriksa dua kutipan terhadap halaman sumbernya. Angka dalam paper dicocokkan manual dengan C-P01.
+- **Pembelajaran:** [ISI: apa yang berubah pada Anda dan satu langkah perbaikan yang dapat diperiksa. Di paper tertulis bagian "Refleksi Triune Intelligence" masih memuat catatan TODO untuk Anda menyesuaikannya dengan refleksi pribadi.]
